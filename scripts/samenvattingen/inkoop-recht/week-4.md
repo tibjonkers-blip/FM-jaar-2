@@ -133,6 +133,14 @@ Overige gronden in art. 2.33 t/m 2.36. Procedure (art. 2.37): onderhandelen, een
 
 Geen officiële procedure, maar vooraf aan de aanbesteding. Geeft inzicht in de markt en het proces. Let ook hier op objectiviteit, transparantie en gelijkheid.
 
+**Toelichting** (gangbare invulling, niet van de slide). Een marktconsultatie is een verkenning: je vraagt marktpartijen om informatie vóórdat je de aanbestedingsstukken definitief maakt. Dat kan met een schriftelijke vragenlijst, een informatiebijeenkomst of gesprekken met een aantal partijen. Je wilt weten wat de markt kan leveren, welke eisen realistisch en proportioneel zijn, en welke procedure en contractvorm passen. In de Aanbestedingswet staat de marktconsultatie in **art. 2.51 Aw**; dat artikel staat niet op de slide, dus controleer het in je wettenbundel. PIANOo heeft er een handreiking over.
+
+Het risico: een partij die meedenkt, mag daardoor geen voorsprong krijgen. Daarom deel je informatie uit de consultatie later met alle inschrijvers, geef je iedereen dezelfde kans om mee te doen en maak je een verslag. Zo bewaak je gelijkheid (art. 1.8 Aw) en transparantie (art. 1.9 Aw).
+
+**FM-voorbeeld:** een hogeschool wil meubilair niet meer kopen maar als dienst afnemen, met hergebruik van bestaande meubels. Dat is nieuw voor de inkoper. In een marktconsultatie hoort de hogeschool van een aantal leveranciers welk percentage hergebruik haalbaar is en welke looptijd past. Zo voorkomt de hogeschool eisen die niemand kan waarmaken (evenredigheid, art. 1.10 Aw).
+
+**In een casusantwoord:** adviseer een marktconsultatie als de opdracht nieuw, complex of innovatief is en de dienst de markt nog niet kent. Noem erbij dat gelijkheid en transparantie ook in deze fase gelden.
+
 ### Rechtsbescherming
 
 **Boven de drempel**: art. 2.127 e.v. en 4.15 e.v. Aw. **Onder de drempel of bij uitgezonderde opdrachten**: deze artikelen naar analogie, op grond van de algemene beginselen van behoorlijk bestuur (waaronder het fair-playbeginsel), met een Alcatel-termijn van **15 dagen**.

@@ -84,6 +84,19 @@ Zes kenmerken:
 5. **Culturele intelligentie**: aandacht voor andermans cultuur.
 6. **Effectieve samenwerking**: anderen empoweren, oog voor psychologische veiligheid, focus op teamcohesie.
 
+De kenmerken staan op de slide; hoe ze er bij een facilitair leidinggevende uitzien, is mijn eigen uitwerking.
+
+| Kenmerk | Zo ziet het eruit in een facilitair team |
+| --- | --- |
+| Zichtbare betrokkenheid | Je loopt ook mee in de avondploeg van de schoonmaak, niet alleen met het dagteam |
+| Nederigheid | Je zegt in het teamoverleg dat het nieuwe rooster slecht uitpakte en vraagt hoe het beter kan |
+| Bewustzijn van vooroordelen | Je merkt dat je klussen vooral aan dezelfde mensen geeft en verdeelt ze bewust anders |
+| Nieuwsgierigheid naar anderen | Je vraagt een collega die weinig zegt in het overleg zelf om een idee, in plaats van aan te nemen dat er geen idee is |
+| Culturele intelligentie | Je houdt bij het plannen van een teamuitje of rooster rekening met bijvoorbeeld religieuze feestdagen |
+| Effectieve samenwerking | Je zorgt dat iedereen een fout kan melden zonder afgerekend te worden, zodat problemen vroeg op tafel komen |
+
+**Bij een mondelinge vraag** ("Wat doe jij als inclusief leidinggevende?"): kies twee of drie kenmerken, geef bij elk concreet gedrag en leg uit waarom het helpt, bijvoorbeeld omdat het het wij-zij-denken doorbreekt of omdat mensen zich veilig voelen om mee te denken. Alleen de zes kenmerken opnoemen is te mager.
+
 ### De businesscase van diversiteit
 
 | Interne organisatie | Wisselwerking | Externe omgeving |
@@ -151,6 +164,31 @@ Antwoordmodel: In principe gelden ziektedagen niet als vakantiedagen, aldus art.
 ### Opzegverboden
 
 De werkgever mag niet opzeggen **tijdens** of **wegens** bijvoorbeeld ziekte, zwangerschap, dienstplicht, lidmaatschap van de OR of een vakbond, of weigeren op zondag te werken (art. 7:670). Daarnaast zijn er opzegverboden vanwege gelijke behandeling (7:646 lid 14, 7:648 lid 4, 7:649 lid 4) en wegens overgang van onderneming (7:670 lid 8, zie week 3). Uitzonderingen: art. 7:670a.
+
+**Toelichting** (aanvulling op de slide, gecontroleerd met de wettekst). Het verschil tussen **tijdens** en **wegens** is de kern:
+
+| Soort | Wat het betekent | Voorbeelden |
+| --- | --- | --- |
+| **Tijdens**-verbod | Zolang de situatie duurt, mag de werkgever niet opzeggen, ook niet om een heel andere reden | Ziekte (de eerste twee jaar), zwangerschap en bevallingsverlof, dienstplicht, lidmaatschap van de OR |
+| **Wegens**-verbod | Opzeggen mag wel, maar niet **vanwege** die omstandigheid | Vakbondslidmaatschap of -activiteiten, weigeren op zondag te werken, opnemen van zorg- of ouderschapsverlof, overgang van onderneming, een beroep op gelijke behandeling |
+
+**Uitzonderingen, art. 7:670a lid 2 BW.** De verboden van art. 7:670 lid 1 t/m 4 en lid 10 (vooral de tijdens-verboden) gelden niet als de opzegging gebeurt:
+
+- a. met **schriftelijke instemming** van de werknemer;
+- b. **tijdens de proeftijd**;
+- c. **op staande voet** (art. 7:677 lid 1);
+- d. wegens **beëindiging van de werkzaamheden van de onderneming** (maar niet bij een zwangere werknemer of tijdens bevallingsverlof);
+- e. in de situatie van art. 7:669 lid 4, als de opzegging geen verband houdt met de omstandigheid van het opzegverbod.
+
+Lid 1 regelt een aparte uitzondering bij ziekte: het verbod geldt niet als de werknemer zonder goede reden weigert mee te werken aan re-integratie, de werkgever daar schriftelijk voor heeft gewaarschuwd en de loonbetaling heeft stopgezet.
+
+**Ziek na de ontslagaanvraag.** Het ziekteverbod geldt niet als de ziekte pas begon **nadat het UWV het verzoek om toestemming had ontvangen** (art. 7:670 lid 1 sub a BW). Zo kan een werknemer een lopende procedure niet blokkeren door zich ziek te melden. Staat dit niet in je literatuur, vraag het dan na bij de docent.
+
+**FM-voorbeeld:** een facilitaire dienst reorganiseert en vraagt het UWV om toestemming om een receptiemedewerker te ontslaan (a-grond). Twee weken nadat het UWV de aanvraag heeft ontvangen, meldt de medewerker zich ziek. Het opzegverbod geldt dan niet. Was de ziekmelding een dag vóór de ontvangst geweest, dan mag de werkgever niet opzeggen zolang de ziekte duurt (met een maximum van twee jaar), ook niet met toestemming van het UWV.
+
+**Gevolg van opzeggen in strijd met een opzegverbod:** de werknemer kan via art. 7:681 BW de opzegging laten vernietigen of een billijke vergoeding vragen.
+
+**Bij een mondelinge vraag** ("Mag de werkgever deze zieke medewerker ontslaan?"): 1. welke route kiest de werkgever? 2. geldt er een opzegverbod, tijdens of wegens (art. 7:670)? 3. is er een uitzondering (art. 7:670a)? 4. wat is het gevolg als de werkgever toch opzegt (art. 7:681)?
 
 ### 3. Opzegging
 

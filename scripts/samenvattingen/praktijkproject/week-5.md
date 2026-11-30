@@ -137,6 +137,23 @@ De training begint met reflectie op hoe je buddy presenteerde tijdens de reviewm
 
 De drie vragen bij Advies sluiten precies aan op week 2 (keuze), week 4 (implementatie) en week 5 (borging). Kritische noot: in de beoordelingscriteria staat de structuur als probleem (en gevolgen), oorzaak, advies. PROA maakt van "gevolgen" een apart blok Risico. Dat is dezelfde opbouw, alleen scherper.
 
+### Zo verwerk je de modellen uit het project in PROA
+
+Eigen uitwerking, niet van de slides. Het criterium "theorie en modellen in de analyse" (20%) vraagt om modellen die **geïntegreerd** zijn toegepast. Laat dus per blok zien welk model je conclusie draagt, in plaats van de modellen los op te sommen.
+
+| Blok | Modellen uit periode 1 en 2 | Wat je laat zien |
+| --- | --- | --- |
+| Probleem | DMAGIC (Define), klantwaarde (week 1) | Voor wie is het een probleem en welke waarde gaat verloren? |
+| Risico | Meetgegevens uit de Measure-fase, KPI's met nulmeting | Hoe groot is het probleem in cijfers: doorlooptijd, klachten, kosten? |
+| Oorzaak | Ishikawa, 5 Why, VA/BNVA/NVA (week 2) | Welke oorzaak is de kern, en welke stappen voegen geen waarde toe? |
+| Advies: welke oplossing? | Impact/Effort-matrix (week 1), PUGH-matrix (week 2) | Waarom deze richting en niet een andere? |
+| Advies: invoering | Stakeholderanalyse, 20-60-20 en Kotter-light (week 3), RACI en FMEA-light (week 4) | Wie moet meedoen, wie doet wat en wat kan misgaan? |
+| Advies: grip op resultaat | SMART-succescriteria (week 4), borgingsplan en PDCA (week 5) | Hoe weet de opdrachtgever over een jaar dat het werkt? |
+
+**Voorbeeld van één slide in het Oorzaak-blok:** het huidige meldproces getekend als swimlane, met de stappen die geen waarde toevoegen in een andere kleur, en één kopregel als boodschap: "40% van de stappen voegt geen waarde toe voor de melder". (Het getal is verzonnen; gebruik je eigen meting.) Zo combineer je een model, je eigen data en de regel "één boodschap per slide".
+
+**Verwacht in de vragenronde** de vraag waarom je juist dit model koos. Heb per model één zin klaar: "We gebruikten de PUGH-matrix omdat we drie richtingen op meerdere criteria tegelijk wilden vergelijken."
+
 ### Aansluiten op je doelgroep
 
 Beantwoord vooraf over de ontvanger (vaak de opdrachtgever):
