@@ -118,6 +118,8 @@ A("Aw2", "2.44", "Raamovereenkomst",
   "procedure, de concurrentiegerichte dialoog, de mededingingsprocedure met onderhandeling, de onderhandelingsprocedure zonder aankondiging, het "
   "innovatiepartnerschap en de procedure voor sociale en specifieke diensten (oefentoets vraag 3).", [2, 4, 7])
 A("Aw2", "2.48", "Dynamisch aankoopsysteem", "Het dynamisch aankoopsysteem; wordt in Nederland zelden gebruikt.", [4])
+A("Aw2", "2.51", "Marktconsultatie", "Een verkenning van de markt vóór de aanbesteding; gelijkheid en transparantie gelden ook hier.", [4],
+  let="Niet op de slide; toegevoegd bij de uitleg in de samenvatting. Controleer het artikel in je wettenbundel.")
 A("Aw2", "2.66", "Stukken elektronisch beschikbaar", "Voorbeeld van een grond om de termijn te verlengen (volgens de slide +5 dagen).", [4])
 A("Aw2", "2.71", "Minimumtermijnen",
   "Lid 1: openbare procedure 45 dagen. Lid 2: verzoeken tot deelneming 30 dagen. Lid 3: concurrentiegerichte dialoog 30 dagen. Lid 4: "

@@ -56,6 +56,25 @@ De juridische details van de Europese procedures volgen in Recht week 4.
 - Twee andere methoden: **laagste prijs** en **laagste kosten op basis van kosteneffectiviteit**, zoals TCO.
 - De aanbestedende dienst moet **vooraf** gedetailleerd duidelijk maken hoe er gegund wordt.
 
+**Toelichting.** EMVI is de paraplu: het wettelijke gunningscriterium (art. 2.114 lid 1 Aw). Daaronder kies je een van drie methoden (art. 2.114 lid 2 Aw). Het uitgangspunt is de beste prijs-kwaliteitverhouding (lid 3); kies je toch voor laagste prijs of laagste kosten, dan moet je dat motiveren (lid 4). Het relatieve gewicht van de gunningscriteria maak je vooraf bekend (art. 2.115 lid 4 Aw). Zo weet elke inschrijver waarop hij beoordeeld wordt; dat is het transparantiebeginsel in de praktijk.
+
+| Methode | Wanneer logisch? | FM-voorbeeld |
+| --- | --- | --- |
+| Laagste prijs | Gestandaardiseerd product, de kwaliteit ligt al vast in de eisen | Kopieerpapier, standaard kantoorartikelen |
+| Laagste kosten (bijvoorbeeld TCO) | De aanschafprijs zegt weinig, gebruiks- en onderhoudskosten wegen zwaar | Een klimaatinstallatie of liften met jaren onderhoud |
+| Beste prijs-kwaliteitverhouding | De kwaliteit van de uitvoering maakt het verschil | Schoonmaak, catering, beveiliging |
+
+**Rekenvoorbeeld BPKV** (gangbare invulling, niet van de slide). Een schoonmaakcontract met een weging van 60% kwaliteit en 40% prijs. Prijspunten = laagste prijs / eigen prijs × 40; kwaliteitspunten = cijfer / 10 × 60.
+
+| Inschrijver | Prijs | Prijspunten | Kwaliteit (cijfer) | Kwaliteitspunten | Totaal |
+| --- | --- | --- | --- | --- | --- |
+| A | €400.000 | 36 | 7,0 | 42 | **78** |
+| B | €360.000 | 40 | 5,0 | 30 | 70 |
+
+A wint, ondanks de hogere prijs. Er bestaan meer scoringsmethoden (bijvoorbeeld met fictieve kortingen op de prijs); welke methode geldt, staat altijd in de aanbestedingsdocumenten.
+
+**In een casusantwoord:** noem EMVI met art. 2.114 Aw, kies de methode en motiveer die vanuit het soort opdracht, en zeg dat de weging vooraf bekend moet zijn (art. 2.115 lid 4 Aw). Adviseer je laagste prijs bij een dienst als schoonmaak, verwacht dan de kritische vraag hoe je de kwaliteit borgt. Het antwoord ligt dan in harde eisen in het programma van eisen en in KPI's in de SLA (zie hieronder).
+
 ### Best Value Procurement (prestatie-inkoop)
 
 Bij Best Value Procurement (BVP) worden inschrijvingen gewaardeerd volgens het principe: de meeste waarde voor de laagste prijs. De kwaliteit van de levering en het waarmaken van wat beloofd is, staan boven de transactieprijs, binnen het budget. Het resultaat is volgens de slide een **lagere TCO, een lager leveringsrisico en een beter totaalresultaat**.

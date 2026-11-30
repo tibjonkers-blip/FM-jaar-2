@@ -8,6 +8,8 @@ Na het contracteren begint het echte werk: zorgen dat je krijgt wat is afgesprok
 
 Twee voorbeelden van de slide: **Lidl** richt het inkoopbeleid op **kostenleiderschap** (beperkt assortiment, lage prijzen, efficiënte logistiek). **ASML** zoekt bij leveranciers vooral **innovatie**. Hoe je contracten managet, hangt dus af van wat de organisatie wil bereiken.
 
+Vertaald naar FM (eigen voorbeeld): een organisatie die op kosten stuurt, zoals een callcenter met krappe marges, contracteert schoonmaak en catering scherp op prijs en stuurt op een paar harde KPI's. Een organisatie die zich onderscheidt met haar werkomgeving, zoals een advieskantoor dat talent wil binden, zoekt een cateraar die meedenkt over nieuwe concepten en stuurt meer op de relatie en op innovatie. Hetzelfde soort contract vraagt dan om ander contractmanagement. Begin een casusantwoord dus met de vraag wat de strategie van de organisatie is.
+
 ### Wat is contractmanagement?
 
 Een contract is een **belofte voor een prestatie**. De vraag "contractmanager in de hangmat?" op de slide bedoelt: met een getekend contract ben je niet klaar.
@@ -31,6 +33,16 @@ Goed contractbeheer is cruciaal om:
 
 Contractmanagement geeft **grip op uitgaven**, helpt **risico's beheersen**, draagt bij aan **waardecreatie**, stemt af op **klantverwachtingen** en bevordert **duurzaamheid**.
 
+De vijf voordelen staan op de slide; de uitleg en de voorbeelden hieronder zijn mijn eigen toelichting.
+
+| Voordeel | Wat het in de praktijk betekent | FM-voorbeeld van wat misgaat zonder contractmanagement |
+| --- | --- | --- |
+| Grip op uitgaven | Je weet welke contracten lopen, wat ze kosten en wanneer ze aflopen, en er wordt niet buiten de contracten om ingekocht | Een liftonderhoudscontract wordt stilzwijgend met vijf jaar verlengd, omdat niemand de opzegdatum bewaakte |
+| Risico's beheersen | Je ziet op tijd dat een leverancier onder de norm presteert of dat een contract afloopt | Een beveiliger loopt structureel minder rondes dan afgesproken en niemand merkt het tot er wordt ingebroken |
+| Waardecreatie | Je verbetert samen met de leverancier in plaats van alleen te controleren | De cateraar past met verkoopdata het assortiment aan en verlaagt zo de voedselverspilling |
+| Klantverwachtingen | De normen in de SLA sluiten aan op wat de interne klant echt nodig heeft | Dezelfde reactietijd voor een storing in de serverruimte als voor een kapotte lamp in de kantine |
+| Duurzaamheid | Duurzaamheidsafspraken uit de aanbesteding worden ook gemeten en nagekomen | De schoonmaker beloofde elektrische bedrijfsauto's, maar niemand vraagt er ooit naar |
+
 ### De vijf pijlers van succesvol contractmanagement (NEVI)
 
 | Pijler | Waar gaat het over? | Kernaspecten | Best practices |
@@ -42,6 +54,23 @@ Contractmanagement geeft **grip op uitgaven**, helpt **risico's beheersen**, dra
 | 5. **Leveranciersmanagement en -ontwikkeling** | Samenwerkingsrelaties met leveranciers verkennen, starten, onderhouden en ontwikkelen | Nauwe samenwerking met loyaliteit, balans binnen de grenzen van de aanbestedingsregels, focus op leveranciers met hoge waardekans, rationalisering van het leveranciersbestand | Aandacht richten op waardecreatie met de juiste leveranciers, samenwerking en innovatie in de keten, gezamenlijke doelen, contracten gericht op samenwerking en flexibiliteit, dit al in de aanbestedingsfase meenemen |
 
 **Koppeling met week 3:** pijler 3 is waar je KPI's en SLA's gebruikt. Een contract zonder meetbare afspraken kun je niet managen.
+
+### Zo gebruik je de vijf pijlers in een casusantwoord
+
+Eigen uitwerking, niet van de slides. Een typische vraag: *"De facilitaire dienst van een ziekenhuis krijgt veel klachten over de schoonmaak. Het contract loopt nog drie jaar. Geef een onderbouwd advies."*
+
+1. **Diagnose**: zoek in de casus per pijler naar signalen. Noem alleen de pijlers waarvoor de casus aanwijzingen geeft.
+2. **Advies**: geef per zwakke pijler één concrete maatregel.
+3. **Koppeling**: verbind de maatregel met het doel van de organisatie (hier: hygiëne en patiëntveiligheid) en, waar het kan, met een KPI met norm.
+
+| Pijler | Signaal in de casus | Concrete maatregel |
+| --- | --- | --- |
+| Governance | Klachten komen bij drie verschillende mensen terecht, niemand voelt zich eigenaar | Eén contractmanager aanwijzen die eindverantwoordelijk is, rollen vastleggen |
+| Contractadministratie | Niemand weet precies welke schoonmaakfrequenties zijn afgesproken | Contract en bijlagen centraal vastleggen, inclusief frequenties, normen en opzegdata |
+| Prestatiemanagement | Er wordt niet gemeten, er zijn alleen klachten | Periodieke kwaliteitsmetingen met een vooraf afgesproken norm, besproken in een vast overleg, met een verbeterplan als de norm niet wordt gehaald |
+| Relatiemanagement | Alleen contact als het misgaat | Vast overleg op operationeel niveau (wekelijks), tactisch (per kwartaal) en strategisch (jaarlijks) |
+
+**Let op:** een opsomming van alle vijf pijlers zonder koppeling aan de casus scoort laag. De beoordelaar wil zien dat je het model als bril gebruikt om de casus te analyseren, niet dat je het model kunt opzeggen.
 
 ### Opdrachten in de les
 

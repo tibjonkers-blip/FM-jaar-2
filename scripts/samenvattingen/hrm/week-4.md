@@ -228,6 +228,15 @@ In de les bespraken jullie in duo's het verschil. De slide geeft het antwoord ni
 1. **Ontwikkeling binnen de huidige functie**: welke talenten worden benut, welke kennis ontbreekt, welke vaardigheden kun je versterken?
 2. **Ontwikkeling op langere termijn**: ambities, loopbaanmogelijkheden, duurzame inzetbaarheid en doorstroom.
 
+**FM-voorbeeld** (eigen uitwerking): een ervaren receptiemedewerker.
+
+| Doel | Wat je bespreekt | Mogelijke afspraak |
+| --- | --- | --- |
+| Binnen de huidige functie | Het nieuwe bezoekersregistratiesysteem levert nog fouten op; de medewerker is sterk in gastvrijheid maar onzeker met de software | Binnen zes weken een training bij de leverancier volgen en daarna zelf twee nieuwe collega's inwerken |
+| Op langere termijn | De medewerker wil meer coördineren en minder achter de balie staan | Het komende half jaar het rooster van de receptie maken, met een evaluatie in het volgende ontwikkelgesprek |
+
+Let op het verschil: het eerste doel gaat over beter worden in het huidige werk, het tweede over groeien naar iets nieuws. Een goed ontwikkelgesprek raakt beide. Maak elke afspraak **SMART**: "je gaat je verder ontwikkelen in de software" is geen afspraak, "voor 1 maart training gevolgd en twee collega's ingewerkt" wel.
+
 ### Voorbereiding
 
 | Over de medewerker | Over de organisatie |

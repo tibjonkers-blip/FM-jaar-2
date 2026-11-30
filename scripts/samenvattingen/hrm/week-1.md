@@ -23,6 +23,20 @@ Als facility manager zit je vooral op het **operationele niveau**, met invloed o
 
 AI en digitalisering, krappe arbeidsmarkt, duurzame inzetbaarheid en welzijn, hybride werken en employee experience, loontransparantie, skillsgericht werken, en veranderende regels rond flexwerk en zzp.
 
+De slide geeft alleen de opsomming. De uitleg en de FM-voorbeelden hieronder zijn gangbare invulling; controleer actuele details (zoals invoeringsdata van wetten) als je ze in het mondeling noemt.
+
+| Ontwikkeling | Wat houdt het in? | Wat betekent het voor jou als facility manager? |
+| --- | --- | --- |
+| AI en digitalisering | Taken worden geautomatiseerd of ondersteund door software en AI | Een FMIS of meldportaal verandert het werk van de servicedesk; medewerkers hebben andere vaardigheden nodig |
+| Krappe arbeidsmarkt | Meer vacatures dan geschikte kandidaten | Schoonmakers, beveiligers en technici zijn moeilijk te vinden; behouden wordt net zo belangrijk als werven |
+| Duurzame inzetbaarheid en welzijn | Medewerkers gezond, gemotiveerd en inzetbaar houden tot hun pensioen | Fysiek zwaar werk (schoonmaak, logistiek) vraagt om aandacht voor belasting en afwisseling |
+| Hybride werken en employee experience | Werken op kantoor en thuis, en aandacht voor hoe medewerkers hun werk beleven | Minder bezetting maar hogere eisen aan de werkplek; de werkomgeving wordt een middel om mensen te binden |
+| Loontransparantie | Een Europese richtlijn verplicht werkgevers tot meer openheid over beloning en loonverschillen | Functies en salarisschalen moeten uitlegbaar zijn, ook in je eigen facilitaire team |
+| Skillsgericht werken | Werven en ontwikkelen op vaardigheden in plaats van op diploma's | Een gastvrije horecamedewerker zonder FM-diploma kan een prima receptiemedewerker worden |
+| Flexwerk en zzp | Strengere regels en handhaving rond schijnzelfstandigheid en flexcontracten | Kritisch kijken of een zzp'er in je team niet eigenlijk een werknemer is (koppeling met art. 7:610 BW, arbeidsrecht les 1) |
+
+**Bij een mondelinge vraag**: koppel een ontwikkeling aan een stap uit de HR-cyclus. Bijvoorbeeld: de krappe arbeidsmarkt raakt werving en selectie (breder werven, skillsgericht selecteren) én behoud (ontwikkelen en belonen).
+
 ### Michigan versus Harvard
 
 |  | Michigan-model (HR-cyclus van Fombrun) | Harvard-model |
@@ -90,6 +104,17 @@ De kolom met herkenningswoorden is mijn eigen geheugensteun, geen tekst van de s
 ### Waar staat het arbeidsrecht?
 
 In veel regelingen (Arbowet, Arbeidstijdenwet, gelijkebehandelingswetgeving). Voor dit vak zijn vooral van belang: **Boek 7 BW**, de **Wet arbeid en zorg (WAZO)** en de **Algemene wet gelijke behandeling**.
+
+**Toelichting** (eigen uitleg, niet van de slide). Het arbeidsrecht van één medewerker komt uit meerdere lagen. Je leest ze van boven naar beneden:
+
+| Laag | Voorbeeld | Hoe verhoudt het zich tot de rest? |
+| --- | --- | --- |
+| De wet | Boek 7 BW, WAZO, Awgb, Arbowet, Arbeidstijdenwet | Dwingend recht gaat altijd voor; van aanvullend recht mag je afwijken (zie de tabel hierboven) |
+| De cao | De cao voor de schoonmaak- of de beveiligingsbranche | Mag alleen afwijken waar de wet dat toestaat (bijvoorbeeld driekwartdwingend recht) |
+| De arbeidsovereenkomst | Functie, uren, loon, bijzondere bedingen | Mag niet ten nadele van de werknemer afwijken van een cao die op de werkgever van toepassing is |
+| Personeelsreglement en instructies | Huisregels, roosterafspraken, werkinstructies | Moet passen binnen alle lagen erboven |
+
+**Waarom dit voor een FM'er telt:** veel facilitaire medewerkers vallen onder een eigen branche-cao, zeker bij uitbestede diensten. Weet dus welke cao geldt voordat je iets toezegt over uren, toeslagen of verlof. De Arbowet en de Arbeidstijdenwet raken je direct: als leidinggevende ben je verantwoordelijk voor een veilige werkplek en voor roosters die binnen de rusttijden blijven, bijvoorbeeld bij avond- en nachtschoonmaak.
 
 ### De arbeidsovereenkomst: art. 7:610 BW
 

@@ -30,9 +30,33 @@ FM-voorbeeld uit de notities: "we zetten het nieuwe meldsysteem aan" is geen pla
 3. Bewaak afhankelijkheden: activiteit 2 kan pas starten als activiteit 1 klaar is.
 4. Reken terug vanaf de wensdatum. Te laat? Kort in of voer activiteiten parallel uit.
 
+**Uitgewerkt voorbeeld** (eigen uitwerking bij de casus hieronder): het nieuwe meldportaal moet in week 12 organisatiebreed live. Je rekent terug:
+
+| Week | Activiteit | Mijlpaal | Hangt af van |
+| --- | --- | --- | --- |
+| 1-4 | Portaal inrichten, meldcategorieën en SLA's vastleggen (met de baliemedewerkers) | Week 4: testomgeving gereed | Werkende koppeling met het FMIS (randvoorwaarde) |
+| 3-5 | Werkinstructie schrijven | | Ingericht portaal |
+| 5 | Training servicedesk en pilotafdeling | Week 5: training afgerond | Werkinstructie |
+| 6-9 | Pilot op één afdeling, wekelijks meten | Week 6: pilot gestart | Training |
+| 10 | Evaluatie pilot tegen de succescriteria | Week 10: go/no-go | Meetgegevens uit de pilot |
+| 11-12 | Communicatie en uitrol | Week 12: organisatiebreed live | Go-besluit |
+
+Communicatie kan parallel aan het inrichten lopen; de training kan pas als de werkinstructie klaar is. Precies dat soort afhankelijkheden laat zien dat je planning realistisch is. **In je adviespresentatie**: toon de planning als een eenvoudige tijdlijn met de mijlpalen gemarkeerd, niet als een volle Gantt-chart. Het criterium "concreet, samenhangend advies" vraagt om fasering, middelen en risico's; deze tabel levert de fasering.
+
 ### Verantwoordelijkheden met RACI, nu concreet
 
 In week 3 maakte je een RACI op hoofdlijnen; nu maak je hem concreet per activiteit en per afdeling. Uit de notities: gedeelde eindverantwoordelijkheid is in de praktijk niemands verantwoordelijkheid. Kijk ook naar wie je in het team zet (denkers en doeners) en betrek mensen uit de organisatie van de opdrachtgever.
+
+**Concreet per activiteit** (eigen uitwerking bij de casus hieronder; R = Responsible, A = Accountable, C = Consulted, I = Informed):
+
+| Activiteit | Coördinator facilitaire dienst | FMIS-beheerder | ICT | Baliemedewerkers | Afdelingshoofden |
+| --- | --- | --- | --- | --- | --- |
+| Meldcategorieën vastleggen | A | R | I | C | I |
+| Koppeling FMIS testen | A | C | R | I | I |
+| Training geven | A | R | I | C | I |
+| Go/no-go-besluit | A | C | C | C | I |
+
+Controleer je RACI met drie vragen: heeft elke regel precies één A? Heeft elke regel minstens één R? En staan er niet overal C's, waardoor elke beslissing eindeloos overleg vraagt?
 
 ### Succescriteria SMART maken
 
@@ -40,6 +64,20 @@ In week 3 maakte je een RACI op hoofdlijnen; nu maak je hem concreet per activit
 - Sterk: "binnen 8 weken wordt 80% van de meldingen via het nieuwe portaal ingediend".
 
 Uit de notities: zonder vooraf afgesproken succescriteria wordt elke evaluatie een kwestie van gevoel. Met criteria voer je het gesprek met de opdrachtgever op basis van feiten.
+
+**SMART uitgelegd aan de hand van het sterke voorbeeld** (gangbare invulling van SMART):
+
+| Letter | Betekenis | In het voorbeeld |
+| --- | --- | --- |
+| S | Specifiek: wat precies? | Meldingen indienen via het nieuwe portaal |
+| M | Meetbaar: met welk getal? | 80% van alle meldingen |
+| A | Acceptabel: willen de betrokkenen het? | Baliemedewerkers hebben de categorieën mee ontworpen (Catchball) |
+| R | Realistisch: is het haalbaar? | Onderbouw met de pilot: haalde de pilotafdeling al 80%? |
+| T | Tijdgebonden: wanneer? | Binnen 8 weken na livegang |
+
+Check bij elk criterium ook **hoe** je meet: hier telt het FMIS per kanaal hoeveel meldingen binnenkomen. Zonder meetbron is een criterium alleen op papier meetbaar.
+
+**Koppeling met Inkoop en recht week 3** (KSF, KPI en norm): een succescriterium is in feite een KPI met een norm en een termijn. "Meldingen via het portaal" is de KPI, "80% binnen 8 weken" de norm. Dezelfde KPI's neem je in week 5 mee in het borgingsplan, zodat je na de livegang blijft meten.
 
 ### Casus: digitaal meldproces voor storingen
 

@@ -138,7 +138,9 @@ A("BW7", "7:669", "Redelijke grond voor ontslag",
 A("BW7", "7:670", "Opzegverboden",
   "De werkgever mag niet opzeggen tijdens of wegens bijvoorbeeld ziekte, zwangerschap, dienstplicht, lidmaatschap van de OR of een "
   "vakbond, of weigeren op zondag te werken. Lid 8: opzegverbod wegens overgang van onderneming.", [3, 5])
-A("BW7", "7:670a", "Uitzonderingen op de opzegverboden", "Wanneer een opzegverbod niet geldt. Alleen genoemd op de slide.", [5])
+A("BW7", "7:670a", "Uitzonderingen op de opzegverboden",
+  "Lid 1: het ziekteverbod geldt niet als de werknemer zonder goede reden weigert mee te werken aan re-integratie, na schriftelijke waarschuwing en stopzetting van het loon. Lid 2: de verboden van art. 7:670 lid 1 t/m 4 en lid 10 gelden niet bij opzegging met schriftelijke instemming van de werknemer (sub a), tijdens de proeftijd (sub b), op staande voet (sub c), wegens beëindiging van de werkzaamheden van de onderneming, behalve bij zwangerschap of bevallingsverlof (sub d), of in het geval van art. 7:669 lid 4 zonder verband met het opzegverbod (sub e).", [5],
+  let="Op de slide alleen genoemd; de inhoud komt uit de wettekst.")
 A("BW7", "7:670b", "Beëindigingsovereenkomst (wederzijds goedvinden)",
   "Schriftelijk. Er is geen wettelijke transitievergoeding; partijen onderhandelen over een vergoeding. Lid 2: de werknemer mag binnen 14 dagen zonder reden schriftelijk ontbinden (maar één keer per 6 maanden). Lid 3: staat dat "
   "recht niet in de overeenkomst, dan wordt het 3 weken.", [5])

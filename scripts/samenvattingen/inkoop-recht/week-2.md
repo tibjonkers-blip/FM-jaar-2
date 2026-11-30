@@ -57,6 +57,12 @@ De opdracht in de les (kantoorartikelen, brandbeveiliging, catering, speciaal re
 
 Leveranciersbeleid is gericht op het **systematisch verbeteren, op peil houden of afbouwen** van relaties met leveranciers. Organisaties streven naar een kleiner leveranciersbestand, met als risico's: te grote afhankelijkheid, minder concurrentie, aanvoerproblemen en te weinig productiecapaciteit bij de leverancier.
 
+**Toelichting** (eigen uitleg, niet van de slide). Waarom dan toch minder leveranciers? Met minder leveranciers bundel je volume, dus krijg je betere voorwaarden, en heb je minder contracten, facturen en overleggen te beheren. Je kunt bovendien meer aandacht geven aan de leveranciers die er echt toe doen, wat samenwerken (co-makership) pas mogelijk maakt.
+
+**FM-voorbeeld:** een gemeente heeft voor de kantoorpanden vijf schoonmaakbedrijven, elk met een eigen contract en eigen afspraken. Terug naar één of twee leveranciers levert schaalvoordeel en eenduidige kwaliteit op. Het risico zie je ook: gaat die ene leverancier failliet of zit die zonder personeel, dan staat alles stil. Twee leveranciers met elk een deel van de panden (percelen) is dan een tussenweg.
+
+**In een casusantwoord:** weeg altijd beide kanten. Adviseer je minder leveranciers, noem dan ook hoe je de afhankelijkheid beperkt, bijvoorbeeld met percelen, goede exit-afspraken in het contract of een tweede leverancier achter de hand.
+
 ### Samenwerkingsvormen tussen organisaties
 
 | Vorm | Wie werkt samen? | Voorbeeld |
