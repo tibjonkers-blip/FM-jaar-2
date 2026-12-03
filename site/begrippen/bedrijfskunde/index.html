@@ -1,0 +1,702 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Begrippen Facilitaire Bedrijfskunde</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Begrippenlijst Facilitaire Bedrijfskunde per les, met flitskaarten en een dictee.">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
+<style>
+/* Begrippen per vak, in de bewegwijzering van de studieplek: zoneband met bordje en tabbladen, daaronder een keuzepaneel
+   (weken en onderdelen) en drie manieren van oefenen: de lijst, flitskaarten en een dictee. */
+:root {
+  --paper: #eef1f6; --sheet: #ffffff; --sunk: #e4e9f1; --ink: #16202f; --ink-soft: #5a6577; --rule: #d9dfe8;
+  --accent: #3f6b1e; --accent-soft: #e8f0dc; --on-accent: #ffffff; --band: #3f6b1e;
+  --good: #1b7a46; --good-soft: #def2e6; --bad: #b3261e; --bad-soft: #fbe3e1; --warn: #8f5d00; --warn-soft: #f9eed6; --mark: #fde99a;
+  --font: "Archivo", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #121b2b; --sheet: #1a2539; --sunk: #0e1624; --ink: #e8edf5; --ink-soft: #9eabbf; --rule: #2a3850;
+    --accent: #a9d47f; --accent-soft: #26331a; --on-accent: #111a2a; --band: #355a19;
+    --good: #6fd6a0; --good-soft: #143224; --bad: #ff9a8f; --bad-soft: #3d1a1a; --warn: #f0c060; --warn-soft: #342a12; --mark: #5a4a12;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #121b2b; --sheet: #1a2539; --sunk: #0e1624; --ink: #e8edf5; --ink-soft: #9eabbf; --rule: #2a3850;
+  --accent: #a9d47f; --accent-soft: #26331a; --on-accent: #111a2a; --band: #355a19;
+  --good: #6fd6a0; --good-soft: #143224; --bad: #ff9a8f; --bad-soft: #3d1a1a; --warn: #f0c060; --warn-soft: #342a12; --mark: #5a4a12;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--font); font-size: 16px; line-height: 1.55; }
+button, input, select { font: inherit; color: inherit; }
+button { cursor: pointer; }
+h1, h2, h3 { margin: 0; line-height: 1.15; text-wrap: balance; overflow-wrap: break-word; hyphens: auto; }
+h1 { font-size: clamp(1.9rem, 5.2vw, 2.7rem); font-weight: 800; font-stretch: 116%; letter-spacing: -0.012em; line-height: 1.08; }
+h2 { font-size: 1.25rem; font-weight: 800; font-stretch: 108%; }
+p { margin: 0; }
+a { color: var(--accent); text-underline-offset: 2px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media (max-width: 400px) { h1 { font-size: 1.7rem; font-stretch: 104%; } }
+
+.band-in { max-width: 860px; }
+
+/* ---------- kop van een vakpagina: licht vlak met een streep in de vakkleur, bordje, kruimelpad en tabbladen ---------- */
+.band { background: var(--sheet, var(--surface)); color: var(--ink); border-bottom: 1px solid var(--rule, var(--line)); box-shadow: inset 0 4px 0 var(--accent); }
+.band-in { margin: 0 auto; display: flex; flex-direction: column; gap: 12px; padding-block: 26px 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.band :focus-visible { outline-color: var(--accent); }
+.band h1 { color: var(--ink); }
+.crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 6px; font-size: 0.86rem; color: var(--ink-soft, var(--muted)); margin: -6px 0 -2px; }
+.crumbs a { color: inherit; text-decoration: none; font-weight: 500; }
+.crumbs a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.crumbs i { font-style: normal; opacity: 0.55; }
+.crumbs [aria-current] { color: var(--ink); font-weight: 600; }
+.title-row { display: flex; align-items: center; gap: 14px; min-width: 0; }
+.title-row > div { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.title-row h1 { min-width: 0; }
+.plate { flex: none; min-width: 52px; height: 52px; padding-inline: 8px; border-radius: 10px; background: var(--accent); color: var(--on-accent, var(--accent-ink, #fff));
+  display: grid; place-items: center; font-weight: 800; font-stretch: 112%; font-size: 1.02rem; letter-spacing: 0.02em; }
+.kind { font-size: 0.9rem; font-weight: 600; color: var(--accent); }
+.band .lead, .band .examline { max-width: 66ch; color: var(--ink-soft, var(--muted)); font-size: 0.96rem; margin: 0; }
+.band .lead a { color: var(--accent); font-weight: 600; white-space: nowrap; }
+.band .meta { display: flex; flex-wrap: wrap; gap: 6px 18px; color: var(--ink-soft, var(--muted)); font-size: 0.93rem; }
+.band .meta strong { color: var(--ink); }
+@media (max-width: 400px) { .plate { min-width: 44px; height: 44px; font-size: 0.9rem; border-radius: 9px; } .title-row { gap: 12px; } }
+
+/* ---------- tabbladen: onderstreept, op elke pagina van een vak dezelfde ---------- */
+.tabs { display: flex; gap: 6px; margin-top: 6px; margin-bottom: -1px; max-width: 100%; }
+.tab { border: 0; background: transparent; padding: 11px 12px 12px; border-bottom: 3px solid transparent; font-weight: 600; color: var(--ink-soft, var(--muted));
+  text-decoration: none; font-size: 0.97rem; line-height: 1.3; display: inline-flex; gap: 8px; align-items: center; white-space: nowrap; }
+.tab:first-child { margin-left: -12px; }
+.tab:hover { color: var(--ink); border-bottom-color: var(--rule, var(--line)); }
+.tab[aria-current="page"], .tab[aria-current="page"]:hover { color: var(--accent); border-bottom-color: var(--accent); }
+.tab .n { font-size: 0.74rem; font-weight: 600; padding: 1px 7px; border-radius: 999px; background: var(--sunk, var(--surface-2)); color: var(--ink-soft, var(--muted)); }
+.tab[aria-current="page"] .n { background: var(--accent-soft); color: var(--accent); }
+.tab .n:empty { display: none; }
+.tab .s { display: none; }
+.tab.ext { order: 9; }
+.tab.ext::after { content: "\2197"; font-size: 0.8em; opacity: 0.75; }
+@media (max-width: 600px) {
+  .tabs { width: 100%; gap: 0; overflow-x: auto; scrollbar-width: none; }
+  .tabs::-webkit-scrollbar { display: none; }
+  .tab, .tab:first-child { flex: 1 0 auto; justify-content: center; padding: 10px 4px 11px; font-size: 0.9rem; margin-left: 0; }
+  .tab .l, .tab .n { display: none; } .tab .s { display: inline; }
+}
+@media (max-width: 350px) { .tab { font-size: 0.84rem; padding-inline: 2px; } }
+
+
+/* ---------- wegwijzerbalk: op elke pagina vast bovenaan ---------- */
+/* Netlify zet op het gratis abonnement rechtsonder een badge "Powered by Netlify" (18px van de rand, ongeveer 172 x 38 px,
+   boven alles). Die is niet uit te zetten. Zwevende knoppen en balken onderin blijven daarom minstens --nl-badge van de onderkant. */
+:root { --nl-badge: 66px; --sb-h: 48px; --sb-bg: #1d2b4f; --z-ir: #0b6f82; --z-hrm: #8f2a65; --z-bm: #9a520a; --z-fb: #3f6b1e; --zt-ir: #0b6f82; --zt-hrm: #9a2d6c; --zt-bm: #9a520a; --zt-fb: #3f6b1e; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --sb-bg: #1f3160; --z-ir: #0d5e6e; --z-hrm: #7a2457; --z-bm: #8a4a0a; --z-fb: #355a19; --zt-ir: #63cfe2; --zt-hrm: #f095c9; --zt-bm: #f5b65e; --zt-fb: #a9d47f; } }
+:root[data-theme="dark"] { --sb-bg: #1f3160; --z-ir: #0d5e6e; --z-hrm: #7a2457; --z-bm: #8a4a0a; --z-fb: #355a19; --zt-ir: #63cfe2; --zt-hrm: #f095c9; --zt-bm: #f5b65e; --zt-fb: #a9d47f; }
+@media (max-width: 560px) { :root { --sb-h: 46px; } }
+.skip { position: absolute; left: 8px; top: -80px; z-index: 60; background: #fff; color: #16202f; padding: 10px 14px; border-radius: 8px; font-weight: 700; text-decoration: none; }
+.skip:focus { top: calc(env(safe-area-inset-top, 0px) + 6px); }
+.sitebar { position: sticky; top: 0; z-index: 40; background: var(--sb-bg); color: #fff; padding-top: env(safe-area-inset-top, 0px);
+  font-family: "Archivo", "Segoe UI", system-ui, sans-serif; font-size: 16px; line-height: 1.2; box-shadow: 0 1px 0 rgba(255, 255, 255, 0.14); }
+.sitebar :focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.sb-in { max-width: 1180px; margin: 0 auto; height: var(--sb-h); display: flex; align-items: center; gap: 4px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.sb-home { display: inline-flex; align-items: center; gap: 7px; height: 34px; padding: 0 11px 0 8px; margin-left: -8px; border-radius: 8px; color: #fff; text-decoration: none; font-weight: 700; font-size: 0.95rem; }
+.sb-home svg { width: 19px; height: 19px; flex: none; }
+.sb-home:hover, .sb-home[aria-current="page"] { background: rgba(255, 255, 255, 0.14); }
+.sb-zones { display: flex; align-items: stretch; height: 100%; gap: 2px; margin-left: 6px; padding-left: 10px; position: relative; }
+.sb-zones::before { content: ""; position: absolute; left: 0; top: 50%; height: 22px; margin-top: -11px; width: 1px; background: rgba(255, 255, 255, 0.24); }
+.sb-zone { display: inline-flex; align-items: center; gap: 8px; padding: 0 3px; color: #fff; text-decoration: none; font-weight: 600; font-size: 0.9rem; white-space: nowrap; }
+.sb-zone b { display: grid; place-items: center; min-width: 38px; height: 30px; padding: 0 7px; border-radius: 7px; font-weight: 800; font-stretch: 118%; font-size: 0.8rem; letter-spacing: 0.02em;
+  background: var(--zc); color: #fff; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.3); }
+.sb-zone span { display: none; padding-right: 8px; color: rgba(255, 255, 255, 0.9); }
+.sb-zone:hover b { box-shadow: inset 0 0 0 2px #fff; }
+.sb-zone:hover span { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+.sb-zone[aria-current="true"] b { background: #fff; color: var(--zc); box-shadow: none; }
+.sb-zone[aria-current="true"] span { color: #fff; font-weight: 700; }
+.sitebar .ir { --zc: var(--z-ir); --zt: var(--zt-ir); } .sitebar .hrm { --zc: var(--z-hrm); --zt: var(--zt-hrm); } .sitebar .bm { --zc: var(--z-bm); --zt: var(--zt-bm); } .sitebar .fb { --zc: var(--z-fb); --zt: var(--zt-fb); }
+@media (min-width: 900px) { .sb-zone span { display: inline; } .sb-zones { gap: 6px; } }
+.sb-menu { margin-left: auto; position: relative; }
+.sb-menu > summary { list-style: none; display: inline-flex; align-items: center; gap: 8px; height: 34px; padding: 0 12px 0 10px; border-radius: 8px; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.4);
+  cursor: pointer; font-weight: 700; font-size: 0.92rem; user-select: none; -webkit-user-select: none; }
+.sb-menu > summary::-webkit-details-marker { display: none; }
+.sb-menu > summary svg { width: 18px; height: 18px; flex: none; }
+.sb-menu > summary:hover { background: rgba(255, 255, 255, 0.14); }
+.sb-menu[open] > summary { background: #fff; color: #1d2b4f; box-shadow: none; }
+@media (max-width: 400px) { .sb-menu > summary { padding: 0 8px; } .sb-menu > summary span { display: none; } .sb-home { padding-right: 8px; } .sb-zones { margin-left: 2px; padding-left: 8px; } }
+@media (max-width: 360px) { .sb-home span { display: none; } .sb-home { padding: 0 8px; } .sb-zones { gap: 1px; } .sb-zone b { min-width: 34px; padding: 0 5px; } }
+.sb-panel { position: absolute; right: 0; top: calc(100% + 9px); width: min(700px, calc(100vw - 32px)); max-height: calc(100vh - var(--sb-h) - 28px); overflow-y: auto;
+  background: var(--sheet, var(--surface)); color: var(--ink); border: 1px solid var(--rule, var(--line)); border-radius: 14px; box-shadow: 0 14px 36px rgba(10, 18, 36, 0.28);
+  padding: 14px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 14px; }
+.sb-col { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.sb-colhead { display: flex; align-items: center; gap: 9px; font-weight: 800; font-size: 0.92rem; line-height: 1.15; min-height: 38px; padding: 2px 4px 6px; border-bottom: 2px solid var(--zc); }
+.sb-colhead b { display: grid; place-items: center; min-width: 34px; height: 26px; padding: 0 6px; border-radius: 6px; background: var(--zc); color: #fff; font-stretch: 118%; font-size: 0.74rem; letter-spacing: 0.02em; }
+.sb-links { display: flex; flex-direction: column; gap: 2px; }
+.sb-links a { display: flex; align-items: center; min-height: 40px; padding: 6px 10px; border-radius: 8px; color: var(--ink); text-decoration: none; font-weight: 600; font-size: 0.95rem; }
+.sb-links a:hover { background: color-mix(in srgb, var(--zt) 14%, transparent); color: var(--zt); }
+.sb-links a[aria-current="page"] { background: color-mix(in srgb, var(--zt) 14%, transparent); color: var(--zt); font-weight: 700; }
+.sb-panel :focus-visible { outline-color: var(--zt); }
+@media (max-width: 620px) {
+  .sb-panel { grid-template-columns: 1fr; gap: 12px; }
+  .sb-links { flex-direction: row; flex-wrap: wrap; gap: 6px; }
+  .sb-links a { border: 1px solid var(--rule, var(--line)); padding: 6px 12px; font-size: 0.92rem; }
+  .sb-links a[aria-current="page"] { border-color: var(--zt); }
+}
+
+/* ---------- voettekst: alle onderdelen per vak ---------- */
+.sitefoot { margin-top: 40px; border-top: 1px solid var(--rule, var(--line)); background: var(--sheet, var(--surface)); color: var(--ink-soft, var(--muted));
+  font-family: "Archivo", "Segoe UI", system-ui, sans-serif; font-size: 0.9rem; line-height: 1.45; }
+.sf-in { max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: 1.3fr repeat(4, minmax(0, 1fr)); gap: 28px;
+  padding: 30px max(16px, env(safe-area-inset-right, 0px)) calc(max(36px, var(--nl-badge, 0px)) + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); }
+.sf-about { display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
+.sf-about p { margin: 0; max-width: 34ch; }
+.sf-home { font-weight: 800; color: var(--ink); text-decoration: none; font-size: 1rem; }
+.sf-top { color: var(--ink-soft, var(--muted)); font-weight: 600; }
+.sf-col { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.sf-head { display: flex; align-items: center; gap: 8px; font-weight: 700; color: var(--ink); margin-bottom: 6px; }
+.sf-head b { display: grid; place-items: center; min-width: 32px; height: 22px; padding: 0 5px; border-radius: 5px; background: var(--zc); color: #fff; font-size: 0.7rem; font-stretch: 112%; letter-spacing: 0.02em; }
+.sf-col a { color: var(--ink-soft, var(--muted)); text-decoration: none; padding: 3px 0; }
+.sf-col a:hover { color: var(--zt); text-decoration: underline; text-underline-offset: 3px; }
+.sitefoot .ir { --zc: var(--z-ir); --zt: var(--zt-ir); } .sitefoot .hrm { --zc: var(--z-hrm); --zt: var(--zt-hrm); } .sitefoot .bm { --zc: var(--z-bm); --zt: var(--zt-bm); } .sitefoot .fb { --zc: var(--z-fb); --zt: var(--zt-fb); }
+@media (max-width: 980px) { .sf-in { grid-template-columns: repeat(4, minmax(0, 1fr)); } .sf-about { grid-column: 1 / -1; } }
+@media (max-width: 720px) { .sf-in { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .sf-in { grid-template-columns: 1fr 1fr; gap: 22px 16px; padding-bottom: calc(88px + env(safe-area-inset-bottom, 0px)); } }
+
+
+.wrap { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 18px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 20px 80px; }
+main { display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+.panel { background: var(--sheet); border: 1px solid var(--rule); border-radius: 14px; padding: 18px 20px; display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+.small { font-size: 0.9rem; color: var(--ink-soft); }
+.filter-head { display: flex; align-items: baseline; gap: 12px; margin-bottom: 8px; flex-wrap: wrap; }
+.filter-label { font-weight: 700; }
+.linkbtn { border: 0; background: none; padding: 0; color: var(--accent); text-decoration: underline; text-underline-offset: 2px; font-size: 0.9rem; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { border: 1px solid var(--rule); background: var(--sheet); color: var(--ink-soft); border-radius: 999px; padding: 7px 14px; font-weight: 500; display: inline-flex; gap: 8px; align-items: baseline; }
+.chip:hover { border-color: var(--accent); }
+.chip .n { font-size: 0.76rem; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+.chip[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); font-weight: 700; }
+.chip[aria-pressed="true"] .n { color: var(--accent); opacity: 0.8; }
+.sel-summary { font-weight: 600; }
+.bar { height: 8px; border-radius: 99px; background: var(--sunk); overflow: hidden; display: flex; }
+.bar i { display: block; height: 100%; background: var(--good); }
+
+/* modi */
+.modes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; padding: 4px; background: var(--sunk); border-radius: 12px; }
+.modes button { border: 0; background: transparent; border-radius: 9px; padding: 10px 8px; font-weight: 700; color: var(--ink-soft); }
+.modes button[aria-pressed="true"] { background: var(--sheet); color: var(--accent); box-shadow: 0 1px 3px rgba(10, 18, 36, 0.12); }
+.row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.btn { border: 1px solid var(--rule); background: var(--sheet); border-radius: 9px; padding: 10px 16px; font-weight: 600; min-height: 44px; }
+.btn:hover:not(:disabled) { border-color: var(--accent); }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+.btn.good { background: var(--good-soft); border-color: var(--good); color: var(--good); }
+.btn.bad { background: var(--bad-soft); border-color: var(--bad); color: var(--bad); }
+.btn:disabled { opacity: 0.5; cursor: default; }
+.opt { display: inline-flex; align-items: center; gap: 8px; font-size: 0.95rem; }
+.opt input { width: 18px; height: 18px; accent-color: var(--accent); }
+.seg { display: inline-flex; border: 1px solid var(--rule); border-radius: 9px; overflow: hidden; }
+.seg button { border: 0; background: var(--sheet); padding: 8px 12px; font-weight: 600; color: var(--ink-soft); font-size: 0.92rem; }
+.seg button + button { border-left: 1px solid var(--rule); }
+.seg button[aria-pressed="true"] { background: var(--accent-soft); color: var(--accent); }
+.empty { padding: 18px; border: 1px dashed var(--rule); border-radius: 12px; color: var(--ink-soft); }
+
+/* lijst */
+.search { position: relative; }
+.search input { width: 100%; border: 1px solid var(--rule); background: var(--sheet); border-radius: 10px; padding: 11px 14px 11px 40px; }
+.search input:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.search svg { position: absolute; left: 13px; top: 50%; transform: translateY(-50%); width: 17px; height: 17px; color: var(--ink-soft); pointer-events: none; }
+.les { display: flex; flex-direction: column; gap: 0; background: var(--sheet); border: 1px solid var(--rule); border-radius: 14px; overflow: hidden; }
+.les-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; padding: 14px 18px; background: var(--sunk); }
+.les-head > div:first-child { display: flex; flex-direction: column; gap: 2px; min-width: 0; flex: 1 1 260px; }
+.les-head small { font-weight: 700; color: var(--accent); font-size: 0.82rem; }
+.les-head h3 { font-size: 1.05rem; font-weight: 700; }
+.les-head .row { gap: 6px; }
+.les-head .btn { min-height: 36px; padding: 6px 12px; font-size: 0.88rem; }
+dl { margin: 0; }
+.term { display: grid; grid-template-columns: minmax(0, 15em) minmax(0, 1fr); gap: 4px 18px; padding: 12px 18px; border-top: 1px solid var(--rule); }
+.term dt { font-weight: 700; display: flex; gap: 8px; align-items: baseline; }
+.term dd { margin: 0; min-width: 0; }
+.term .art { display: block; margin-top: 3px; font-size: 0.86rem; font-weight: 600; color: var(--accent); }
+.dot { flex: none; width: 9px; height: 9px; border-radius: 50%; border: 1.5px solid var(--ink-soft); transform: translateY(-1px); }
+.dot.k { background: var(--good); border-color: var(--good); }
+.dot.n { background: var(--bad); border-color: var(--bad); }
+mark { background: var(--mark); color: inherit; border-radius: 2px; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 0.85rem; color: var(--ink-soft); align-items: center; }
+.legend span { display: inline-flex; gap: 6px; align-items: center; }
+@media (max-width: 600px) { .term { grid-template-columns: 1fr; padding: 12px 16px; } .les-head { padding: 12px 16px; } }
+
+/* oefenen: kaart en dictee */
+.stage { display: flex; flex-direction: column; gap: 14px; }
+.meta { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; font-size: 0.88rem; color: var(--ink-soft); font-weight: 600; }
+.card { position: relative; width: 100%; min-height: 260px; border: 1px solid var(--rule); border-radius: 16px; background: var(--sheet); padding: 26px 24px 22px;
+  display: flex; flex-direction: column; gap: 14px; align-items: center; justify-content: center; text-align: center; box-shadow: 0 2px 10px rgba(10, 18, 36, 0.06); }
+.card:hover { border-color: var(--accent); }
+.card .side { font-size: 0.8rem; font-weight: 700; color: var(--accent); }
+.card .front { font-size: clamp(1.35rem, 4.4vw, 1.9rem); font-weight: 800; font-stretch: 108%; line-height: 1.2; overflow-wrap: anywhere; hyphens: auto; }
+.card .front.long { font-size: 1.08rem; font-weight: 500; font-stretch: 100%; line-height: 1.5; max-width: 60ch; }
+.card .back { display: flex; flex-direction: column; gap: 8px; max-width: 60ch; padding-top: 14px; border-top: 1px solid var(--rule); width: 100%; }
+.card .back .ans { font-size: 1.05rem; }
+.card .back .ans.big { font-size: 1.4rem; font-weight: 800; font-stretch: 108%; }
+.card .art { font-size: 0.9rem; font-weight: 600; color: var(--accent); }
+.card .hint { font-size: 0.82rem; color: var(--ink-soft); }
+.answer-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; }
+.answer-row .btn { min-height: 52px; }
+.prompt { background: var(--sheet); border: 1px solid var(--rule); border-radius: 16px; padding: 22px; display: flex; flex-direction: column; gap: 12px; }
+.prompt .q { font-size: 1.08rem; line-height: 1.55; }
+.prompt .q.big { font-size: 1.45rem; font-weight: 800; font-stretch: 108%; }
+.prompt label { font-weight: 700; font-size: 0.92rem; }
+.prompt input[type=text], .prompt textarea { width: 100%; border: 1.5px solid var(--rule); background: var(--paper); border-radius: 10px; padding: 12px 14px; font-size: 1.05rem; }
+.prompt textarea { min-height: 110px; resize: vertical; font-family: inherit; }
+.prompt input:focus, .prompt textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.fb { border-radius: 12px; padding: 12px 14px; display: flex; flex-direction: column; gap: 6px; }
+.fb.good { background: var(--good-soft); } .fb.good b { color: var(--good); }
+.fb.bad { background: var(--bad-soft); } .fb.bad b { color: var(--bad); }
+.fb.self { background: var(--sunk); }
+.done { text-align: center; align-items: center; }
+.score { font-size: 2.6rem; font-weight: 800; font-stretch: 116%; line-height: 1; color: var(--accent); }
+.keys { font-size: 0.82rem; color: var(--ink-soft); }
+@media (max-width: 480px) { .panel { padding: 16px; } .card { min-height: 220px; padding: 22px 16px 18px; } .prompt { padding: 16px; } .keys { display: none; } }
+.foot { color: var(--ink-soft); font-size: 0.84rem; border-top: 1px solid var(--rule); padding-top: 16px; display: flex; flex-direction: column; gap: 6px; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Naar de inhoud</a><header class="sitebar" id="sitebar"><div class="sb-in"><a class="sb-home" href="../../" aria-label="Home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11.5 12 4l8 7.5"/><path d="M6.5 10v9.5h11V10"/><path d="M10 19.5v-5h4v5"/></svg><span>Home</span></a><nav class="sb-zones" aria-label="Vakken"><a class="sb-zone ir" href="../../begrippen/inkoop-recht/" title="Inkoop en recht" aria-label="Inkoop en recht" data-carry><b>IR</b><span>Inkoop en recht</span></a><a class="sb-zone hrm" href="../../begrippen/hrm/" title="HRM" aria-label="HRM" data-carry><b>HRM</b></a><a class="sb-zone bm" href="../../begrippen/praktijkproject/" title="Business management" aria-label="Business management" data-carry><b>BM</b><span>Business management</span></a><a class="sb-zone fb" href="../../begrippen/bedrijfskunde/" title="Bedrijfskunde" aria-label="Bedrijfskunde" aria-current="true" data-carry><b>FB</b><span>Bedrijfskunde</span></a></nav><details class="sb-menu"><summary aria-label="Menu: alle pagina's"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></summary><div class="sb-panel"><div class="sb-col ir"><span class="sb-colhead"><b>IR</b>Inkoop en recht</span><div class="sb-links"><a href="../../samenvattingen/inkoop-recht/">Samenvatting</a><a href="../../begrippen/inkoop-recht/">Begrippen</a><a href="../../inkoop-recht/#oefenen" data-default>Oefenvragen</a><a href="../../inkoop-recht/#toetsen">Weektoetsen</a><a href="../../artikelen/inkoop-recht/">Wetsartikelen</a></div></div><div class="sb-col hrm"><span class="sb-colhead"><b>HRM</b>HRM</span><div class="sb-links"><a href="../../samenvattingen/hrm/">Samenvatting</a><a href="../../begrippen/hrm/">Begrippen</a><a href="../../hrm/#oefenen" data-default>Oefenvragen</a><a href="../../hrm/#toetsen">Weektoetsen</a><a href="../../artikelen/hrm/">Wetsartikelen</a></div></div><div class="sb-col bm"><span class="sb-colhead"><b>BM</b>Business management</span><div class="sb-links"><a href="../../samenvattingen/praktijkproject/">Samenvatting</a><a href="../../begrippen/praktijkproject/">Begrippen</a><a href="../../praktijkproject/#oefenen" data-default>Oefenvragen</a><a href="../../praktijkproject/#toetsen">Weektoetsen</a></div></div><div class="sb-col fb"><span class="sb-colhead"><b>FB</b>Bedrijfskunde</span><div class="sb-links"><a href="../../samenvattingen/bedrijfskunde/">Samenvatting</a><a href="../../begrippen/bedrijfskunde/">Begrippen</a><a href="../../bedrijfskunde/#oefenen" data-default>Oefenvragen</a><a href="../../bedrijfskunde/#toetsen">Weektoetsen</a><a href="../../artikelen/bedrijfskunde/">Wetsartikelen</a><a href="../../bedrijfskunde/waalhop/">Casustoets Waalhop</a><a href="../../bedrijfskunde/heidezoom/">Casustoets Heidezoom</a></div></div></div></details></div></header><header class="band" id="top">
+<div class="band-in">
+  <nav class="crumbs" aria-label="Kruimelpad"><a href="../../">Home</a><i aria-hidden="true">/</i><a href="../../bedrijfskunde/">Bedrijfskunde</a><i aria-hidden="true">/</i><span aria-current="page">Begrippen</span></nav>
+  <div class="title-row"><span class="plate" aria-hidden="true">FB</span><div><span class="kind">Begrippen</span><h1>Facilitaire Bedrijfskunde</h1></div></div>
+  <p class="lead">90 begrippen uit de samenvattingen, per les. Lees ze in de lijst, oefen met flitskaarten of typ ze in een dictee. Kies één les, een paar weken of alles.</p>
+  <nav class="tabs" aria-label="Onderdelen van dit vak" id="tabs"><a class="tab" href="../../samenvattingen/bedrijfskunde/">Samenvatting</a><a class="tab" href="../../begrippen/bedrijfskunde/" aria-current="page">Begrippen</a><a class="tab" href="../../bedrijfskunde/#oefenen">Oefenen</a><a class="tab" href="../../bedrijfskunde/#toetsen"><span class="l">Weektoetsen</span><span class="s">Toetsen</span></a><a class="tab" href="../../artikelen/bedrijfskunde/"><span class="l">Wetsartikelen</span><span class="s">Artikelen</span></a><a class="tab" href="../../bedrijfskunde/waalhop/"><span class="l">Casustoetsen</span><span class="s">Casus</span></a></nav>
+</div>
+</header>
+<div class="wrap">
+<main id="main">
+  <section class="panel" aria-labelledby="sel-title">
+    <h2 id="sel-title">Kies wat je oefent</h2>
+    <div>
+      <div class="filter-head"><span class="filter-label" id="lbl-weeks">Weken</span><button class="linkbtn" id="weeks-all">alle weken</button><button class="linkbtn" id="weeks-none">geen</button></div>
+      <div class="chips" id="week-chips" role="group" aria-labelledby="lbl-weeks"></div>
+    </div>
+    <div>
+      <div class="filter-head"><span class="filter-label" id="lbl-parts">Onderdelen</span></div>
+      <div class="chips" id="part-chips" role="group" aria-labelledby="lbl-parts"></div>
+    </div>
+    <p class="sel-summary" id="sel-summary" aria-live="polite"></p>
+    <div class="bar" aria-hidden="true"><i id="sel-bar" style="width:0"></i></div>
+  </section>
+
+  <div class="modes" role="group" aria-label="Manier van oefenen">
+    <button type="button" data-mode="lijst" aria-pressed="true">Lijst</button>
+    <button type="button" data-mode="kaarten" aria-pressed="false">Flitskaarten</button>
+    <button type="button" data-mode="dictee" aria-pressed="false">Dictee</button>
+  </div>
+
+  <section id="pane-lijst" class="stage" aria-label="Begrippenlijst">
+    <div class="search" role="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Zoek een begrip, uitleg of artikel" autocomplete="off" aria-label="Zoek in de begrippen">
+    </div>
+    <div class="legend"><span><i class="dot k"></i>ken je</span><span><i class="dot n"></i>nog niet</span><span><i class="dot"></i>nog niet geoefend</span>
+      <label class="opt"><input type="checkbox" id="only-open"> alleen wat ik nog niet ken</label></div>
+    <div id="list"></div>
+  </section>
+
+  <section id="pane-kaarten" class="stage" aria-label="Flitskaarten" hidden>
+    <div class="panel">
+      <div class="row"><span class="filter-label">Voorkant</span>
+        <div class="seg" role="group" aria-label="Voorkant van de kaart"><button type="button" data-dir="b" aria-pressed="true">Begrip</button><button type="button" data-dir="u" aria-pressed="false">Uitleg</button></div></div>
+      <label class="opt"><input type="checkbox" id="k-open"> alleen wat ik nog niet ken</label>
+      <div class="row"><button type="button" class="btn primary" id="k-start">Start de kaarten</button><span class="small" id="k-info"></span></div>
+    </div>
+    <div id="k-stage" class="stage" hidden>
+      <div class="meta"><span id="k-where"></span><span id="k-count"></span></div>
+      <button type="button" class="card" id="k-card" aria-live="polite"></button>
+      <div class="answer-row"><button type="button" class="btn bad" id="k-no">Nog niet</button><button type="button" class="btn good" id="k-yes">Ken ik</button></div>
+      <p class="keys">Spatie draait de kaart om, pijl links is "nog niet", pijl rechts is "ken ik".</p>
+    </div>
+    <div id="k-done" class="panel done" hidden></div>
+  </section>
+
+  <section id="pane-dictee" class="stage" aria-label="Dictee" hidden>
+    <div class="panel">
+      <div class="row"><span class="filter-label">Je typt</span>
+        <div class="seg" role="group" aria-label="Wat typ je"><button type="button" data-dt="b" aria-pressed="true">Het begrip</button><button type="button" data-dt="u" aria-pressed="false">De uitleg</button></div></div>
+      <p class="small" id="d-uitleg-info">Je ziet de uitleg en typt het begrip. Kleine typfouten rekent de dictee goed, met de juiste spelling erbij.</p>
+      <label class="opt"><input type="checkbox" id="d-open"> alleen wat ik nog niet ken</label>
+      <div class="row"><button type="button" class="btn primary" id="d-start">Start het dictee</button><span class="small" id="d-info"></span></div>
+    </div>
+    <div id="d-stage" class="stage" hidden>
+      <div class="meta"><span id="d-where"></span><span id="d-count"></span></div>
+      <form class="prompt" id="d-form" autocomplete="off">
+        <p class="q" id="d-q"></p>
+        <label for="d-in" id="d-lbl">Welk begrip is dit?</label>
+        <input type="text" id="d-in" autocapitalize="off" autocorrect="off" spellcheck="false">
+        <textarea id="d-ta" hidden></textarea>
+        <div class="row" id="d-ask"><button type="submit" class="btn primary" id="d-check">Controleer</button><button type="button" class="btn" id="d-hint">Hint</button><button type="button" class="btn" id="d-skip">Weet ik niet</button></div>
+        <div id="d-fb" class="fb" hidden></div>
+        <div class="row" id="d-after" hidden></div>
+      </form>
+    </div>
+    <div id="d-done" class="panel done" hidden></div>
+  </section>
+</main>
+<footer class="foot">
+  <p>Alle begrippen komen uit de samenvattingen van de lessen. Staat er "gangbare invulling" bij, dan stond het niet uitgeschreven op de slides; check het dan in de les of je literatuur. Wetsartikelen staan erbij zoals in de samenvatting.</p>
+  <p>Wat je kent, onthoudt deze browser op dit apparaat. <button class="linkbtn" id="reset">Wis mijn voortgang voor deze selectie</button></p>
+</footer>
+</div>
+<script type="application/json" id="data">{"vak": "bedrijfskunde", "lessen": [{"id": "fb-w1-inl", "week": 1, "onderdeel": "Bedrijfskunde", "titel": "Hoorcollege 1.1: inleiding en ontwikkeling organisatiekunde"}, {"id": "fb-w1-str", "week": 1, "onderdeel": "Bedrijfskunde", "titel": "Hoorcollege 1.2: strategie"}, {"id": "fb-w2-ss", "week": 2, "onderdeel": "Bedrijfskunde", "titel": "Hoorcollege 2.2: structure en systems"}, {"id": "fb-w3-wc", "week": 3, "onderdeel": "Bedrijfskunde", "titel": "Werkcollege 3.1: structure"}, {"id": "fb-w3-or", "week": 3, "onderdeel": "Ondernemingsrecht", "titel": "Recht les 1: algemene aspecten en de eenmanszaak"}, {"id": "fb-w4-ss", "week": 4, "onderdeel": "Bedrijfskunde", "titel": "Hoorcollege 4.2: staff en style"}, {"id": "fb-w5-or", "week": 5, "onderdeel": "Ondernemingsrecht", "titel": "Recht les 2: vereniging, nv, bv en stichting"}, {"id": "fb-w6-sv", "week": 6, "onderdeel": "Bedrijfskunde", "titel": "Hoorcollege 6.2: skills en shared values"}], "items": [{"id": "fb-w1-inl-organisatie", "les": "fb-w1-inl", "begrip": "Organisatie", "uitleg": "Een doelgericht samenwerkingsverband dat blijvend is. Drie kenmerken: samenwerkingsvorm, doelgericht en continuïteit.", "art": null, "ook": []}, {"id": "fb-w1-inl-synergie-effect", "les": "fb-w1-inl", "begrip": "Synergie-effect", "uitleg": "Het resultaat van het geheel is groter dan de optelsom van de losse prestaties.", "art": null, "ook": ["synergie"]}, {"id": "fb-w1-inl-bedrijf", "les": "fb-w1-inl", "begrip": "Bedrijf", "uitleg": "Een organisatie die goederen en/of diensten voortbrengt met het doel die op een afzetmarkt te verkopen.", "art": null, "ook": []}, {"id": "fb-w1-inl-onderneming", "les": "fb-w1-inl", "begrip": "Onderneming", "uitleg": "Een bedrijf dat altijd gericht is op het maken van winst.", "art": null, "ook": []}, {"id": "fb-w1-inl-scientific-management", "les": "fb-w1-inl", "begrip": "Scientific Management", "uitleg": "Stroming (ca. 1900-1935) als reactie op inefficiëntie: lopende band, taakverdeling, tijdstudies en standaardisatie voor maximale efficiëntie.", "art": null, "ook": ["wetenschappelijk management"]}, {"id": "fb-w1-inl-human-relations-benadering", "les": "fb-w1-inl", "begrip": "Human Relations-benadering", "uitleg": "Stroming (ca. 1935-1955) als reactie op de te technische aanpak: aandacht voor motivatie, samenwerking en sociale relaties van het individu.", "art": null, "ook": ["human relations"]}, {"id": "fb-w1-inl-systeemtheorie", "les": "fb-w1-inl", "begrip": "Systeemtheorie", "uitleg": "Stroming (ca. 1955-2000) die de organisatie ziet als samenhangend geheel, met oog voor interne en externe factoren en een balans tussen mens, structuur en omgeving.", "art": null, "ook": []}, {"id": "fb-w1-inl-economisch-kringloopmodel", "les": "fb-w1-inl", "begrip": "Economisch kringloopmodel", "uitleg": "Model dat laat zien hoe geld en goederen rondgaan tussen consumenten (huishoudens), producenten, banken en de overheid.", "art": null, "ook": ["kringloopmodel"]}, {"id": "fb-w1-inl-7s-model", "les": "fb-w1-inl", "begrip": "7S-model", "uitleg": "Model van McKinsey met zeven samenhangende aspecten van een organisatie: strategy, structure, systems, staff, style, skills en shared values. Verandert één S, dan raakt dat de andere.", "art": null, "ook": ["7S-model van McKinsey", "McKinsey"]}, {"id": "fb-w1-str-strategisch-management", "les": "fb-w1-str", "begrip": "Strategisch management", "uitleg": "Hoe de gestelde organisatiedoelen kunnen worden bereikt en op welke uitgedachte manier.", "art": null, "ook": []}, {"id": "fb-w1-str-missie", "les": "fb-w1-str", "begrip": "Missie", "uitleg": "Uitspraken over het brede doel van de organisatie, haar waarden en haar plaats in de wereld: waarom bestaan we?", "art": null, "ook": []}, {"id": "fb-w1-str-visie", "les": "fb-w1-str", "begrip": "Visie", "uitleg": "Een toekomstbeeld op lange termijn: hoe ziet de toekomst van de organisatie eruit?", "art": null, "ook": []}, {"id": "fb-w1-str-ondernemingsplanning", "les": "fb-w1-str", "begrip": "Ondernemingsplanning", "uitleg": "Proces in drie fasen: strategieontwikkeling, planontwikkeling, en uitvoering, controle en bijsturing.", "art": null, "ook": ["businessplan", "ondernemingsplan"]}, {"id": "fb-w1-str-bcg-model", "les": "fb-w1-str", "begrip": "BCG-model", "uitleg": "Model voor de interne analyse van de productportfolio op relatief marktaandeel en marktgroei: question mark, star, cash cow en dog.", "art": null, "ook": ["BCG-matrix", "Boston Consulting Group"]}, {"id": "fb-w1-str-cash-cow", "les": "fb-w1-str", "begrip": "Cash cow", "uitleg": "Product in het BCG-model met een hoog relatief marktaandeel in een markt met weinig groei: zeer winstgevend, stabiele inkomsten.", "art": null, "ook": []}, {"id": "fb-w1-str-vijfkrachtenmodel", "les": "fb-w1-str", "begrip": "Vijfkrachtenmodel", "uitleg": "Model van Porter voor de meso-omgeving: concurrentie tussen bestaande bedrijven, nieuwe toetreders, macht van afnemers, macht van leveranciers en substituten.", "art": null, "ook": ["vijfkrachtenmodel van Porter", "five forces"]}, {"id": "fb-w1-str-destep", "les": "fb-w1-str", "begrip": "DESTEP", "uitleg": "Indeling voor de macroanalyse van trends waarop de organisatie nauwelijks invloed heeft: demografisch, economisch, sociaal-maatschappelijk, technologisch, ecologisch en politiek.", "art": null, "ook": []}, {"id": "fb-w1-str-confrontatiematrix", "les": "fb-w1-str", "begrip": "Confrontatiematrix", "uitleg": "Matrix waarin je kansen en bedreigingen tegenover sterktes en zwaktes zet om tot strategische opties te komen.", "art": null, "ook": []}, {"id": "fb-w1-str-strategische-kloof", "les": "fb-w1-str", "begrip": "Strategische kloof", "uitleg": "Het verschil tussen wat je bij ongewijzigd beleid bereikt en wat je wilt bereiken; is die te groot, dan ontwikkel je een nieuwe strategie.", "art": null, "ook": []}, {"id": "fb-w1-str-emerging-strategy", "les": "fb-w1-str", "begrip": "Emerging strategy", "uitleg": "De strategie die werkelijk ontstaat doordat de bedachte strategie (intended strategy) zich aanpast aan wat er in de omgeving gebeurt.", "art": null, "ook": ["emergent strategy"]}, {"id": "fb-w1-str-concurrentiestrategieen-van-porter", "les": "fb-w1-str", "begrip": "Concurrentiestrategieën van Porter", "uitleg": "Strategieën om concurrentievoordeel te halen: kostenleiderschap, differentiatie en focus. (Gangbare invulling: de slide noemt alleen de naam of toont een afbeelding.)", "art": null, "ook": ["generieke strategieën"]}, {"id": "fb-w1-str-groeistrategieen-van-ansoff", "les": "fb-w1-str", "begrip": "Groeistrategieën van Ansoff", "uitleg": "Vier groeirichtingen met bestaande of nieuwe producten en markten: marktpenetratie, productontwikkeling, marktontwikkeling en diversificatie.", "art": null, "ook": ["Ansoff", "Ansoff-matrix"]}, {"id": "fb-w1-str-diversificatie", "les": "fb-w1-str", "begrip": "Diversificatie", "uitleg": "Groeistrategie van Ansoff: een nieuw product op een nieuwe markt (slagingskans ca. 5%), gerelateerd binnen de bedrijfskolom of ongerelateerd daarbuiten.", "art": null, "ook": []}, {"id": "fb-w1-str-waardestrategieen-van-treacy-en-wiersema", "les": "fb-w1-str", "begrip": "Waardestrategieën van Treacy en Wiersema", "uitleg": "Kies één waardediscipline om in uit te blinken: operational excellence, product leadership of customer intimacy.", "art": null, "ook": ["Treacy en Wiersema", "waardedisciplines"]}, {"id": "fb-w1-str-blauwe-oceaan", "les": "fb-w1-str", "begrip": "Blauwe oceaan", "uitleg": "Een nieuwe marktruimte zonder directe concurrentie, gecreëerd door innovatie (Kim en Mauborgne). Tegenover de rode oceaan, waar iedereen binnen dezelfde grenzen strijdt.", "art": null, "ook": ["blue ocean"]}, {"id": "fb-w2-ss-organisatiestructuur", "les": "fb-w2-ss", "begrip": "Organisatiestructuur", "uitleg": "Hoe functies zijn verdeeld, wie welke bevoegdheden en verantwoordelijkheden heeft en hoe de coördinatie plaatsvindt.", "art": null, "ook": ["structuur", "structure"]}, {"id": "fb-w2-ss-structure-follows-strategy", "les": "fb-w2-ss", "begrip": "Structure follows strategy", "uitleg": "De structuur is een middel om de doelen te bereiken en wordt ingericht op basis van de strategie (het waarom).", "art": null, "ook": []}, {"id": "fb-w2-ss-motieven-van-arbeidsverdeling", "les": "fb-w2-ss", "begrip": "Motieven van arbeidsverdeling", "uitleg": "Bij het verdelen van werk spelen altijd vier motieven: het bestuursmotief, het kostenmotief, het sociale (gedragskundige) motief en het maatschappelijke motief.", "art": null, "ook": ["vier motieven"]}, {"id": "fb-w2-ss-sociaal-motief", "les": "fb-w2-ss", "begrip": "Sociaal motief", "uitleg": "Motief van arbeidsverdeling: het werk moet aantrekkelijk blijven en mogelijkheden tot ontplooiing bieden, bijvoorbeeld variatie in het werk.", "art": null, "ook": ["gedragskundig motief"]}, {"id": "fb-w2-ss-interne-differentiatie", "les": "fb-w2-ss", "begrip": "Interne differentiatie", "uitleg": "Werkzaamheden die naar hun aard bij elkaar horen worden samengevoegd: een indeling naar functie (f-indeling).", "art": null, "ook": ["f-indeling"]}, {"id": "fb-w2-ss-interne-specialisatie", "les": "fb-w2-ss", "begrip": "Interne specialisatie", "uitleg": "Werkzaamheden van verschillende disciplines worden samengevoegd rond één product (p), gebied (g) of markt (m).", "art": null, "ook": []}, {"id": "fb-w2-ss-taakroulatie", "les": "fb-w2-ss", "begrip": "Taakroulatie", "uitleg": "Werkstructurering waarbij medewerkers op gezette tijden elkaars taken overnemen.", "art": null, "ook": []}, {"id": "fb-w2-ss-taakverruiming", "les": "fb-w2-ss", "begrip": "Taakverruiming", "uitleg": "Werkstructurering waarbij er taken van hetzelfde niveau bijkomen. (Gangbare invulling: de slide noemt alleen de naam of toont een afbeelding.)", "art": null, "ook": []}, {"id": "fb-w2-ss-taakverrijking", "les": "fb-w2-ss", "begrip": "Taakverrijking", "uitleg": "Werkstructurering waarbij er een taak van een hoger niveau bijkomt, zoals een afdelingshoofd dat ook directietaken doet.", "art": null, "ook": []}, {"id": "fb-w2-ss-spanwijdte", "les": "fb-w2-ss", "begrip": "Spanwijdte", "uitleg": "Het aantal medewerkers dat direct onder één leidinggevende valt.", "art": null, "ook": ["span of control", "horizontale spanwijdte"]}, {"id": "fb-w2-ss-spandiepte", "les": "fb-w2-ss", "begrip": "Spandiepte", "uitleg": "Het aantal hiërarchische lagen in een organisatie; staffuncties tellen niet mee.", "art": null, "ook": ["depth of control"]}, {"id": "fb-w2-ss-staf", "les": "fb-w2-ss", "begrip": "Staf", "uitleg": "Afdeling die de lijn ondersteunt en alleen adviesbevoegdheid heeft, bijvoorbeeld HRM.", "art": null, "ook": ["staffunctie"]}, {"id": "fb-w2-ss-functionele-staf", "les": "fb-w2-ss", "begrip": "Functionele staf", "uitleg": "Stafafdeling die dwingende aanwijzingen kan geven zonder dat er een gezagsverhouding is (functionele relatie).", "art": null, "ook": ["functionele relatie"]}, {"id": "fb-w2-ss-machinebureaucratie", "les": "fb-w2-ss", "begrip": "Machinebureaucratie", "uitleg": "Configuratie van Mintzberg met de technostructuur dominant en coördinatie door standaardisatie van werkprocessen: veel regels, stabiele omgeving. Voorbeeld McDonald's.", "art": null, "ook": []}, {"id": "fb-w2-ss-professionele-bureaucratie", "les": "fb-w2-ss", "begrip": "Professionele bureaucratie", "uitleg": "Configuratie van Mintzberg met de uitvoerende kern dominant en coördinatie door standaardisatie van vaardigheden: professionals met veel vrijheid, zoals een ziekenhuis.", "art": null, "ook": []}, {"id": "fb-w2-ss-adhocratie", "les": "fb-w2-ss", "begrip": "Adhocratie", "uitleg": "Configuratie van Mintzberg (innovatieve organisatie): creatief en organisch, coördinatie door onderlinge afstemming, vaak project- of matrixorganisatie.", "art": null, "ook": ["innovatieve organisatie"]}, {"id": "fb-w2-ss-systeem", "les": "fb-w2-ss", "begrip": "Systeem", "uitleg": "Een coherent geheel van elementen met wederkerige afhankelijkheid, waarbij het geheel meer is dan de som van de delen.", "art": null, "ook": []}, {"id": "fb-w2-ss-waardeketen", "les": "fb-w2-ss", "begrip": "Waardeketen", "uitleg": "Model van Porter met primaire activiteiten (logistiek, operaties, marketing en verkoop, service) en ondersteunende activiteiten. FM valt onder infrastructuur.", "art": null, "ook": ["waardeketen van Porter"]}, {"id": "fb-w2-ss-ito-model", "les": "fb-w2-ss", "begrip": "ITO-model", "uitleg": "Een proces zet input via throughput om in output.", "art": null, "ook": ["input-throughput-output"]}, {"id": "fb-w2-ss-primair-proces", "les": "fb-w2-ss", "begrip": "Primair proces", "uitleg": "Proces waarin het product of de dienst tot stand komt en dat direct waarde levert voor de klant. Welk proces primair is, hangt af van de organisatie.", "art": null, "ook": ["primaire processen"]}, {"id": "fb-w3-wc-matrixorganisatie", "les": "fb-w3-wc", "begrip": "Matrixorganisatie", "uitleg": "Organisatiestelsel dat een combinatie is van een lijn- en een projectorganisatie.", "art": null, "ook": ["matrix"]}, {"id": "fb-w3-wc-mechanistische-organisatie", "les": "fb-w3-wc", "begrip": "Mechanistische organisatie", "uitleg": "Organisatie die past bij een stabiele omgeving, met veel regels en hiërarchie en eerder centralisatie dan decentralisatie.", "art": null, "ook": []}, {"id": "fb-w3-or-rechtspersoon", "les": "fb-w3-or", "begrip": "Rechtspersoon", "uitleg": "Organisatie die zelf drager is van rechten en plichten en in beginsel zelf aansprakelijk is voor haar schulden: vereniging, coöperatie, onderlinge waarborgmaatschappij, nv, bv en stichting.", "art": "art. 2:3 BW", "ook": []}, {"id": "fb-w3-or-handelsnaam", "les": "fb-w3-or", "begrip": "Handelsnaam", "uitleg": "De naam waaronder een onderneming wordt gedreven. Alleen over te dragen samen met de onderneming.", "art": "art. 2 Hnw", "ook": []}, {"id": "fb-w3-or-merk", "les": "fb-w3-or", "begrip": "Merk", "uitleg": "Teken dat onderscheidend vermogen geeft aan producten of diensten: woord-, beeld-, kleur- of vormmerk. Geregeld in het BVIE.", "art": null, "ook": ["merkenrecht"]}, {"id": "fb-w3-or-handelsregister", "les": "fb-w3-or", "begrip": "Handelsregister", "uitleg": "Openbaar register bij de KvK voor informatievoorziening en rechtszekerheid; iedere onderneming is inschrijfplichtig (Handelsregisterwet).", "art": null, "ook": ["KvK"]}, {"id": "fb-w3-or-ondernemingsraad", "les": "fb-w3-or", "begrip": "Ondernemingsraad", "uitleg": "Orgaan waarmee het personeel invloed heeft op de directie en het beleid; verplicht vanaf 50 personen die in de onderneming werken.", "art": "art. 2 WOR", "ook": ["OR"]}, {"id": "fb-w3-or-adviesrecht", "les": "fb-w3-or", "begrip": "Adviesrecht", "uitleg": "Recht van de OR om advies te geven over belangrijke bedrijfsorganisatorische of financieel-economische besluiten; het advies is niet vrijblijvend.", "art": "art. 25 WOR", "ook": []}, {"id": "fb-w3-or-instemmingsrecht", "les": "fb-w3-or", "begrip": "Instemmingsrecht", "uitleg": "Recht van de OR om in te stemmen met besluiten over het sociale beleid, zoals regelingen over secundaire arbeidsvoorwaarden.", "art": "art. 27 WOR", "ook": []}, {"id": "fb-w3-or-eenmanszaak", "les": "fb-w3-or", "begrip": "Eenmanszaak", "uitleg": "Onderneming met één eigenaar, geen rechtspersoon. De eigenaar is met het gehele eigen vermogen aansprakelijk; personeel mag.", "art": null, "ook": []}, {"id": "fb-w4-ss-drie-b-s", "les": "fb-w4-ss", "begrip": "Drie B's", "uitleg": "Binden (aantrekken), boeien (motiveren en betrokken houden) en behouden (ongewenst verloop voorkomen).", "art": null, "ook": ["binden, boeien, behouden"]}, {"id": "fb-w4-ss-personeelsbeleid", "les": "fb-w4-ss", "begrip": "Personeelsbeleid", "uitleg": "Het strategische, externe en toekomstgerichte deel van HRM: inspelen op markt, technologie en samenleving. Tegenover personeelsbeheer (operationeel, intern).", "art": null, "ook": []}, {"id": "fb-w4-ss-hrm-model-van-ulrich", "les": "fb-w4-ss", "begrip": "HRM-model van Ulrich", "uitleg": "Vier rollen van HR: strategische partner, change agent, employee champion en administratief expert.", "art": null, "ook": ["Ulrich"]}, {"id": "fb-w4-ss-idu-model", "les": "fb-w4-ss", "begrip": "IDU-model", "uitleg": "Model voor de personeelsstroom (instroom, doorstroom en uitstroom) met als doel de juiste persoon op de juiste plaats.", "art": null, "ook": ["instroom, doorstroom, uitstroom"]}, {"id": "fb-w4-ss-secundaire-arbeidsvoorwaarden", "les": "fb-w4-ss", "begrip": "Secundaire arbeidsvoorwaarden", "uitleg": "Arbeidsvoorwaarden naast het salaris, zoals pensioen, een auto van de zaak of extra verlof.", "art": null, "ook": []}, {"id": "fb-w4-ss-theorie-x-en-y", "les": "fb-w4-ss", "begrip": "Theorie X en Y", "uitleg": "Mensbeelden van McGregor: X gaat uit van luie medewerkers die controle nodig hebben (autocratisch), Y van medewerkers die verantwoordelijkheid willen (participatief).", "art": null, "ook": ["McGregor"]}, {"id": "fb-w4-ss-situationeel-leiderschap", "les": "fb-w4-ss", "begrip": "Situationeel leiderschap", "uitleg": "Model van Hersey en Blanchard: de leider past de stijl (S1 instrueren, S2 begeleiden, S3 ondersteunen, S4 delegeren) aan het ontwikkelingsniveau van de medewerker aan.", "art": null, "ook": ["Hersey en Blanchard"]}, {"id": "fb-w4-ss-contingentietheorie-van-fiedler", "les": "fb-w4-ss", "begrip": "Contingentietheorie van Fiedler", "uitleg": "Een leider heeft een vaste stijl (taak- of relatiegericht); effectiviteit hangt af van de match met de situatie: relatie, taakstructuur en machtspositie.", "art": null, "ook": ["Fiedler"]}, {"id": "fb-w4-ss-managerial-grid", "les": "fb-w4-ss", "begrip": "Managerial Grid", "uitleg": "Model van Blake en Mouton met aandacht voor de taak (eerste getal) en voor de mens (tweede getal), elk 1 tot 9. 9.9 is teamgericht management.", "art": null, "ook": ["Blake en Mouton"]}, {"id": "fb-w4-ss-mediation", "les": "fb-w4-ss", "begrip": "Mediation", "uitleg": "Directe conflictinterventie waarbij een onafhankelijke buitenstaander de partijen helpt zelf tot een oplossing te komen.", "art": null, "ook": []}, {"id": "fb-w4-ss-arbitrage", "les": "fb-w4-ss", "begrip": "Arbitrage", "uitleg": "Directe conflictinterventie waarbij een persoon of commissie een uitspraak doet.", "art": null, "ook": []}, {"id": "fb-w4-ss-rationele-besluitvorming", "les": "fb-w4-ss", "begrip": "Rationele besluitvorming", "uitleg": "Besluitvorming op basis van onderzoek in drie fasen: probleemdefinitie, mogelijke oplossingen en keuze.", "art": null, "ook": []}, {"id": "fb-w4-ss-behoeftepiramide-van-maslow", "les": "fb-w4-ss", "begrip": "Behoeftepiramide van Maslow", "uitleg": "Vijf lagen behoeften, van onder naar boven: fysiologisch, veiligheid, sociaal, waardering en zelfontplooiing. Eerst de lagere behoefte.", "art": null, "ook": ["Maslow"]}, {"id": "fb-w4-ss-linking-pin", "les": "fb-w4-ss", "begrip": "Linking pin", "uitleg": "Model van Likert: de leidinggevende is de verbindende schakel tussen de eigen afdeling en de laag erboven.", "art": null, "ook": ["linking-pinmodel"]}, {"id": "fb-w5-or-vereniging", "les": "fb-w5-or", "begrip": "Vereniging", "uitleg": "Rechtspersoon met leden, gericht op een bepaald doel anders dan winst verdelen onder de leden. Ontstaat door een meerzijdige rechtshandeling: mondeling, schriftelijk of bij notariële akte.", "art": "art. 2:26 BW", "ook": []}, {"id": "fb-w5-or-algemene-ledenvergadering", "les": "fb-w5-or", "begrip": "Algemene ledenvergadering", "uitleg": "Het hoogste orgaan van de vereniging: heeft alle bevoegdheden die niet aan het bestuur of anderen zijn toegekend.", "art": "art. 2:40 BW", "ook": ["ALV"]}, {"id": "fb-w5-or-naamloze-vennootschap", "les": "fb-w5-or", "begrip": "Naamloze vennootschap", "uitleg": "Rechtspersoon met een in aandelen verdeeld kapitaal; aandelen zijn vrij verhandelbaar. Minimumkapitaal € 45.000.", "art": "art. 2:64 BW", "ook": ["nv"]}, {"id": "fb-w5-or-besloten-vennootschap", "les": "fb-w5-or", "begrip": "Besloten vennootschap", "uitleg": "Rechtspersoon met een in aandelen verdeeld kapitaal, aandelen vaak minder vrij verhandelbaar (blokkeringsregeling); geen minimumkapitaal.", "art": "art. 2:175 BW", "ook": ["bv"]}, {"id": "fb-w5-or-directeur-grootaandeelhouder", "les": "fb-w5-or", "begrip": "Directeur-grootaandeelhouder", "uitleg": "Bestuurder die zelf (een groot deel van) de aandelen van de bv houdt.", "art": null, "ook": ["DGA"]}, {"id": "fb-w5-or-stichting", "les": "fb-w5-or", "begrip": "Stichting", "uitleg": "Rechtspersoon zonder leden die met een daartoe bestemd vermogen een doel verwezenlijkt; uitkeringen aan oprichters of bestuurders zijn niet toegestaan.", "art": "art. 2:285 BW", "ook": []}, {"id": "fb-w6-sv-skills", "les": "fb-w6-sv", "begrip": "Skills", "uitleg": "De kennis, vaardigheden en houding (competenties) waarover de organisatie moet beschikken om nu en straks succesvol te zijn.", "art": null, "ook": ["competenties"]}, {"id": "fb-w6-sv-unieke-sleutelpositie", "les": "fb-w6-sv", "begrip": "Unieke sleutelpositie", "uitleg": "Waarin de organisatie zich onderscheidt; bepaalt welke sleutelvaardigheden (kerncompetenties) nodig zijn.", "art": null, "ook": ["sleutelvaardigheden", "kerncompetenties"]}, {"id": "fb-w6-sv-golden-circle", "les": "fb-w6-sv", "begrip": "Golden circle", "uitleg": "Model van Simon Sinek: succesvolle organisaties beginnen bij het waarom, daarna het hoe en het wat.", "art": null, "ook": []}, {"id": "fb-w6-sv-integrale-kwaliteitszorg", "les": "fb-w6-sv", "begrip": "Integrale kwaliteitszorg", "uitleg": "Kwaliteitszorg die de hele organisatie omvat en uitgaat van relatieve kwaliteit: aansluiten bij de wensen van de klant.", "art": null, "ook": ["TQM", "total quality management"]}, {"id": "fb-w6-sv-pdca-cirkel", "les": "fb-w6-sv", "begrip": "PDCA-cirkel", "uitleg": "Verbetercyclus van Deming: Plan, Do, Check, Act.", "art": null, "ook": ["PDCA", "Deming-cirkel"]}, {"id": "fb-w6-sv-ink-managementmodel", "les": "fb-w6-sv", "begrip": "INK-managementmodel", "uitleg": "Model met tien aandachtsgebieden: vijf organisatiegebieden, vier resultaatgebieden en verbeteren en vernieuwen.", "art": null, "ook": ["INK"]}, {"id": "fb-w6-sv-balanced-scorecard", "les": "fb-w6-sv", "begrip": "Balanced Scorecard", "uitleg": "Instrument dat doelen vertaalt naar kritische succesfactoren (wat) en meetbare prestatie-indicatoren (hoeveel).", "art": null, "ook": ["BSC"]}, {"id": "fb-w6-sv-kpi", "les": "fb-w6-sv", "begrip": "KPI", "uitleg": "Kritische prestatie-indicator: de meetbare waarde waarmee je controleert of je op koers ligt, bijvoorbeeld een rapportcijfer van minstens 7,5.", "art": null, "ook": ["kritische prestatie-indicator"]}, {"id": "fb-w6-sv-kaizen", "les": "fb-w6-sv", "begrip": "Kaizen", "uitleg": "Japanse filosofie van continu verbeteren, waarin kwaliteit het referentiekader is voor alles wat de organisatie doet.", "art": null, "ook": []}, {"id": "fb-w6-sv-shared-values", "les": "fb-w6-sv", "begrip": "Shared values", "uitleg": "De gedeelde waarden: de cultuur in het midden van het 7S-model, die alle andere S'en verbindt.", "art": null, "ook": ["gedeelde waarden"]}, {"id": "fb-w6-sv-cultuurniveaus-van-schein", "les": "fb-w6-sv", "begrip": "Cultuurniveaus van Schein", "uitleg": "Drie niveaus van cultuur: artefacten (zichtbaar), beleden waarden (wat de organisatie uitdraagt) en onderliggende waarden (onbewuste basisveronderstellingen).", "art": null, "ook": ["Schein"]}, {"id": "fb-w6-sv-rolcultuur", "les": "fb-w6-sv", "begrip": "Rolcultuur", "uitleg": "Cultuurtype van Harrison en Handy: iedereen houdt zich aan de formele rol, veel regels; macht laag gespreid en weinig samenwerking. Past bij de machinebureaucratie.", "art": null, "ook": []}, {"id": "fb-w6-sv-taakcultuur", "les": "fb-w6-sv", "begrip": "Taakcultuur", "uitleg": "Cultuurtype van Harrison en Handy: zelfstandige professionals werken samen aan complexe taken; past bij de adhocratie.", "art": null, "ook": []}, {"id": "fb-w6-sv-machtsafstand", "les": "fb-w6-sv", "begrip": "Machtsafstand", "uitleg": "Cultuurdimensie van Hofstede: in hoeverre minder machtigen een ongelijke verdeling van macht accepteren.", "art": null, "ook": []}, {"id": "fb-w6-sv-onzekerheidsvermijding", "les": "fb-w6-sv", "begrip": "Onzekerheidsvermijding", "uitleg": "Cultuurdimensie van Hofstede: in hoeverre mensen zich bedreigd voelen door onzekere situaties en die met regels proberen te voorkomen.", "art": null, "ook": []}]}</script>
+<script>
+(function () {
+  "use strict";
+  var D = JSON.parse(document.getElementById("data").textContent);
+  var LS = "fm-begrippen-" + D.vak;
+  var $ = function (id) { return document.getElementById(id); };
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function isObj(v) { return v && typeof v === "object" && !Array.isArray(v); }
+  // localStorage lezen: type controleren en terugvallen op de standaardwaarde (zelfde patroon als lsGet in de oefenpagina)
+  function lsGet(fb) { try { var v = JSON.parse(localStorage.getItem(LS)); return isObj(v) ? v : fb; } catch (e) { return fb; } }
+  function lsSet(v) { try { localStorage.setItem(LS, JSON.stringify(v)); } catch (e) {} }
+  var store = lsGet({});
+  var st = isObj(store.st) ? store.st : {};
+  var LES = {}; D.lessen.forEach(function (l) { LES[l.id] = l; });
+  var W = []; var P = [];
+  D.lessen.forEach(function (l) { if (W.indexOf(l.week) < 0) W.push(l.week); if (P.indexOf(l.onderdeel) < 0) P.push(l.onderdeel); });
+  W.sort(function (a, b) { return a - b; });
+  var sel = { w: W.slice(), p: P.slice() };
+  if (isObj(store.sel)) {
+    if (Array.isArray(store.sel.w)) { var w = store.sel.w.filter(function (x) { return W.indexOf(x) >= 0; }); sel.w = w; }
+    if (Array.isArray(store.sel.p)) { var p = store.sel.p.filter(function (x) { return P.indexOf(x) >= 0; }); if (p.length) sel.p = p; }
+  }
+  var opts = { dir: store.dir === "u" ? "u" : "b", dt: store.dt === "u" ? "u" : "b" };
+  function save() { lsSet({ st: st, sel: sel, dir: opts.dir, dt: opts.dt }); }
+  function status(id) { var s = st[id]; return isObj(s) && typeof s.k === "boolean" ? (s.k ? "k" : "n") : ""; }
+  function mark(id, known) { st[id] = { k: known, t: Date.now() }; save(); }
+  function inSel(x) { var l = LES[x.les]; return sel.w.indexOf(l.week) >= 0 && sel.p.indexOf(l.onderdeel) >= 0; }
+  function current() { return D.items.filter(inSel); }
+  function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  function lesLabel(l) { return "Week " + l.week + " · " + l.onderdeel; }
+  function rangeLabel(ws) {
+    ws = ws.slice().sort(function (a, b) { return a - b; }); var out = [];
+    for (var i = 0; i < ws.length;) { var j = i; while (j + 1 < ws.length && ws[j + 1] === ws[j] + 1) j++; out.push(i === j ? String(ws[i]) : ws[i] + "–" + ws[j]); i = j + 1; }
+    return out.join(", ");
+  }
+  function selLabel() {
+    if (!sel.w.length) return "Geen week gekozen";
+    var s = sel.w.length === W.length ? "Alle weken" : (sel.w.length === 1 ? "Week " : "Weken ") + rangeLabel(sel.w);
+    if (sel.p.length !== P.length) s += " · " + P.filter(function (p) { return sel.p.indexOf(p) >= 0; }).join(", ");
+    return s;
+  }
+
+  // ---------- keuzepaneel
+  function chip(key, label, n, on, fn) {
+    var b = document.createElement("button");
+    b.type = "button"; b.className = "chip"; b.dataset.key = key; b.setAttribute("aria-pressed", String(on));
+    b.innerHTML = "<span>" + esc(label) + "</span><span class=\"n\">" + n + "</span>";
+    b.setAttribute("aria-label", label + ", " + n + " begrippen");
+    b.addEventListener("click", function () { fn(); save(); refresh(key); });
+    return b;
+  }
+  function toggle(arr, v) { var i = arr.indexOf(v); if (i >= 0) arr.splice(i, 1); else arr.push(v); }
+  function renderSel(focusKey) {
+    var wc = $("week-chips"); wc.innerHTML = "";
+    W.forEach(function (w) {
+      var n = D.items.filter(function (x) { var l = LES[x.les]; return l.week === w && sel.p.indexOf(l.onderdeel) >= 0; }).length;
+      wc.appendChild(chip("w" + w, "Week " + w, n, sel.w.indexOf(w) >= 0, function () { toggle(sel.w, w); }));
+    });
+    var pc = $("part-chips"); pc.innerHTML = "";
+    P.forEach(function (p) {
+      var n = D.items.filter(function (x) { var l = LES[x.les]; return l.onderdeel === p && sel.w.indexOf(l.week) >= 0; }).length;
+      pc.appendChild(chip("p" + p, p, n, sel.p.indexOf(p) >= 0, function () { toggle(sel.p, p); if (!sel.p.length) sel.p = P.slice(); }));
+    });
+    if (focusKey) { var el = document.querySelector('.chip[data-key="' + focusKey + '"]'); if (el) el.focus(); }
+    var c = current(), k = c.filter(function (x) { return status(x.id) === "k"; }).length;
+    var n = c.filter(function (x) { return status(x.id) === "n"; }).length;
+    $("sel-summary").textContent = selLabel() + ": " + c.length + " begrippen" + (c.length ? " · " + k + " ken je, " + n + " nog niet, " + (c.length - k - n) + " nog niet geoefend" : "");
+    $("sel-bar").style.width = c.length ? (100 * k / c.length) + "%" : "0";
+  }
+  $("weeks-all").addEventListener("click", function () { sel.w = W.slice(); save(); refresh(); });
+  $("weeks-none").addEventListener("click", function () { sel.w = []; save(); refresh(); });
+  function onlyLesson(id) { var l = LES[id]; sel.w = [l.week]; sel.p = [l.onderdeel]; save(); }
+
+  // ---------- lijst
+  function norm(s) { return String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""); }
+  function hl(text, q) {
+    var t = esc(text); if (!q) return t;
+    var n = norm(text), i = n.indexOf(q); if (i < 0) return t;
+    return esc(text.slice(0, i)) + "<mark>" + esc(text.slice(i, i + q.length)) + "</mark>" + esc(text.slice(i + q.length));
+  }
+  function renderList() {
+    var q = norm($("q").value.trim()), only = $("only-open").checked;
+    var c = current().filter(function (x) {
+      if (only && status(x.id) === "k") return false;
+      return !q || norm(x.begrip + " " + x.uitleg + " " + (x.art || "") + " " + x.ook.join(" ")).indexOf(q) >= 0;
+    });
+    var out = [];
+    D.lessen.forEach(function (l) {
+      var xs = c.filter(function (x) { return x.les === l.id; }); if (!xs.length) return;
+      out.push('<section class="les" id="les-' + l.id + '"><header class="les-head"><div><small>' + esc(lesLabel(l)) + '</small><h3>' + esc(l.titel) + '</h3></div>' +
+        '<div class="row"><button type="button" class="btn" data-les="' + l.id + '" data-go="kaarten">Flitskaarten</button><button type="button" class="btn" data-les="' + l.id + '" data-go="dictee">Dictee</button></div></header><dl>');
+      xs.forEach(function (x) {
+        var s = status(x.id);
+        out.push('<div class="term"><dt><i class="dot ' + s + '" title="' + (s === "k" ? "ken je" : s === "n" ? "nog niet" : "nog niet geoefend") + '"></i><span>' + hl(x.begrip, q) + '</span></dt><dd>' +
+          hl(x.uitleg, q) + (x.art ? '<span class="art">' + hl(x.art, q) + "</span>" : "") + "</dd></div>");
+      });
+      out.push("</dl></section>");
+    });
+    $("list").innerHTML = out.length ? out.join("") : '<p class="empty">' + (current().length ? "Geen begrippen gevonden met deze zoekterm of filter." : "Kies hierboven minstens één week.") + "</p>";
+  }
+  $("q").addEventListener("input", renderList);
+  $("only-open").addEventListener("change", renderList);
+  $("list").addEventListener("click", function (e) {
+    var b = e.target.closest("button[data-les]"); if (!b) return;
+    onlyLesson(b.dataset.les); setMode(b.dataset.go); refresh();
+    (b.dataset.go === "kaarten" ? startCards : startDictee)();
+    window.scrollTo({ top: $("main").offsetTop - 60 });
+  });
+
+  // ---------- modi en deeplinks (#lijst, #kaarten-w3, #dictee-w2)
+  var mode = "lijst";
+  function setMode(m) {
+    mode = m;
+    Array.prototype.forEach.call(document.querySelectorAll(".modes button"), function (b) { b.setAttribute("aria-pressed", String(b.dataset.mode === m)); });
+    ["lijst", "kaarten", "dictee"].forEach(function (k) { $("pane-" + k).hidden = k !== m; });
+    if (location.hash.replace(/-w\d+$/, "") !== "#" + m) history.replaceState(null, "", "#" + m);
+  }
+  Array.prototype.forEach.call(document.querySelectorAll(".modes button"), function (b) { b.addEventListener("click", function () { setMode(b.dataset.mode); refresh(); }); });
+  function fromHash() {
+    var m = /^#(lijst|kaarten|dictee)(?:-w(\d+))?$/.exec(location.hash);
+    if (!m) return;
+    if (m[2] && W.indexOf(+m[2]) >= 0) { sel.w = [+m[2]]; sel.p = P.slice(); save(); }
+    setMode(m[1]);
+  }
+
+  // ---------- gedeelde stapel voor kaarten en dictee
+  function pool(onlyOpen) { var c = current(); if (onlyOpen) c = c.filter(function (x) { return status(x.id) !== "k"; }); return shuffle(c); }
+  function infoLine(id, onlyOpen) { var n = pool(onlyOpen).length; $(id).textContent = n ? n + " begrippen in deze ronde" : (current().length ? "Je kent alles in deze selectie." : "Kies hierboven minstens één week."); return n; }
+  function segInit(attr, key) {
+    Array.prototype.forEach.call(document.querySelectorAll("[data-" + attr + "]"), function (b) {
+      b.setAttribute("aria-pressed", String(b.dataset[attr] === opts[key]));
+      b.addEventListener("click", function () { opts[key] = b.dataset[attr]; save(); segInit2(attr, key); if (key === "dt") dtInfo(); });
+    });
+  }
+  function segInit2(attr, key) { Array.prototype.forEach.call(document.querySelectorAll("[data-" + attr + "]"), function (b) { b.setAttribute("aria-pressed", String(b.dataset[attr] === opts[key])); }); }
+  segInit("dir", "dir"); segInit("dt", "dt");
+
+  // masker: het begrip (en zijn andere namen) uit de uitleg halen, anders verklapt de vraag het antwoord
+  function reEsc(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
+  function masked(x) {
+    var t = x.uitleg;
+    [x.begrip].concat(x.ook).filter(function (s) { return s.length >= 3; }).sort(function (a, b) { return b.length - a.length; }).forEach(function (s) {
+      var re; try { re = new RegExp("(?<![\\p{L}\\p{N}])" + reEsc(s) + "(?![\\p{L}\\p{N}])", "giu"); } catch (e) { re = new RegExp(reEsc(s), "gi"); }
+      t = t.replace(re, "…");
+    });
+    return t;
+  }
+
+  // de ronde in beeld brengen (op een telefoon staat het keuzepaneel erboven)
+  function into(id) { var el = $(id), top = el.getBoundingClientRect().top + scrollY - 64; if (Math.abs(top - scrollY) > 40) window.scrollTo({ top: top }); }
+
+  // ---------- flitskaarten
+  var K = null;
+  function startCards() {
+    var list = pool($("k-open").checked);
+    $("k-done").hidden = true;
+    if (!list.length) { infoLine("k-info", $("k-open").checked); $("k-stage").hidden = true; return; }
+    K = { list: list, i: 0, flipped: false, yes: 0, miss: [] };
+    $("k-stage").hidden = false; showCard(); into("k-stage"); $("k-card").focus({ preventScroll: true });
+  }
+  function showCard() {
+    var x = K.list[K.i], l = LES[x.les], b = opts.dir === "b";
+    $("k-where").textContent = lesLabel(l) + ": " + l.titel;
+    $("k-count").textContent = (K.i + 1) + " van " + K.list.length;
+    var front = b ? '<span class="side">Begrip</span><span class="front">' + esc(x.begrip) + "</span>"
+                  : '<span class="side">Uitleg</span><span class="front long">' + esc(masked(x)) + "</span>";
+    var back = b ? '<span class="ans">' + esc(x.uitleg) + "</span>" : '<span class="ans big">' + esc(x.begrip) + "</span>";
+    if (x.art) back += '<span class="art">' + esc(x.art) + "</span>";
+    $("k-card").innerHTML = front + (K.flipped ? '<div class="back">' + back + "</div>" : '<span class="hint">Tik om om te draaien</span>');
+    $("k-card").setAttribute("aria-label", K.flipped ? "Kaart, achterkant zichtbaar" : "Kaart, tik om om te draaien");
+  }
+  function answerCard(known) {
+    if (!K) return;
+    var x = K.list[K.i]; mark(x.id, known);
+    if (known) K.yes++; else K.miss.push(x);
+    K.i++; K.flipped = false;
+    if (K.i >= K.list.length) return endCards();
+    showCard(); renderSel();
+  }
+  function endCards() {
+    $("k-stage").hidden = true; var d = $("k-done"); d.hidden = false;
+    d.innerHTML = '<span class="score">' + K.yes + " / " + K.list.length + '</span><p>' + (K.miss.length ? K.miss.length + " begrippen ken je nog niet. Oefen die meteen nog een keer." : "Alles gekend in deze ronde.") + "</p>" +
+      '<div class="row" style="justify-content:center">' + (K.miss.length ? '<button type="button" class="btn primary" id="k-again">Oefen de ' + K.miss.length + " die je nog niet kent</button>" : "") +
+      '<button type="button" class="btn" id="k-new">Nieuwe ronde</button></div>';
+    var miss = K.miss; K = null; refresh();
+    if (miss.length) $("k-again").addEventListener("click", function () { K = { list: shuffle(miss), i: 0, flipped: false, yes: 0, miss: [] }; d.hidden = true; $("k-stage").hidden = false; showCard(); $("k-card").focus(); });
+    $("k-new").addEventListener("click", startCards);
+    ($("k-again") || $("k-new")).focus();
+  }
+  $("k-start").addEventListener("click", startCards);
+  $("k-open").addEventListener("change", function () { infoLine("k-info", this.checked); });
+  $("k-card").addEventListener("click", function () { if (!K) return; K.flipped = !K.flipped; showCard(); });
+  $("k-yes").addEventListener("click", function () { answerCard(true); });
+  $("k-no").addEventListener("click", function () { answerCard(false); });
+  document.addEventListener("keydown", function (e) {
+    if (mode !== "kaarten" || !K || $("k-stage").hidden || e.altKey || e.ctrlKey || e.metaKey) return;
+    var t = e.target.tagName; if (t === "INPUT" || t === "TEXTAREA" || t === "SELECT") return;
+    if (e.key === " " && e.target !== $("k-card")) { e.preventDefault(); K.flipped = !K.flipped; showCard(); }
+    else if (e.key === "ArrowRight") { e.preventDefault(); answerCard(true); }
+    else if (e.key === "ArrowLeft") { e.preventDefault(); answerCard(false); }
+  });
+
+  // ---------- dictee
+  function simple(s) { return norm(s).replace(/\(.*?\)/g, " ").replace(/^(de|het|een)\s+/, "").replace(/[^a-z0-9]+/g, ""); }
+  function lev(a, b) {
+    var m = a.length, n = b.length, d = []; for (var i = 0; i <= m; i++) { d[i] = [i]; } for (var j = 1; j <= n; j++) d[0][j] = j;
+    for (i = 1; i <= m; i++) for (j = 1; j <= n; j++) d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    return d[m][n];
+  }
+  function judge(x, ans) {
+    var a = simple(ans); if (!a) return "leeg";
+    var names = [x.begrip].concat(x.ook).map(simple).filter(Boolean);
+    if (names.indexOf(a) >= 0) return "goed";
+    for (var i = 0; i < names.length; i++) { var t = names[i], max = t.length >= 10 ? 2 : t.length >= 5 ? 1 : 0; if (max && lev(a, t) <= max) return "bijna"; }
+    return "fout";
+  }
+  var Dc = null;
+  function dtInfo() {
+    $("d-uitleg-info").textContent = opts.dt === "b" ? "Je ziet de uitleg en typt het begrip. Kleine typfouten rekent de dictee goed, met de juiste spelling erbij."
+      : "Je ziet het begrip en schrijft de uitleg in je eigen woorden. Daarna vergelijk je met de samenvatting en kijk je zelf na.";
+  }
+  function startDictee() {
+    var list = pool($("d-open").checked);
+    $("d-done").hidden = true;
+    if (!list.length) { infoLine("d-info", $("d-open").checked); $("d-stage").hidden = true; return; }
+    Dc = { list: list, i: 0, good: 0, miss: [], hint: 0 };
+    $("d-stage").hidden = false; showQ(); into("d-stage");
+  }
+  function showQ() {
+    var x = Dc.list[Dc.i], l = LES[x.les], typeB = opts.dt === "b";
+    Dc.hint = 0; Dc.answered = false;
+    $("d-where").textContent = lesLabel(l) + ": " + l.titel;
+    $("d-count").textContent = (Dc.i + 1) + " van " + Dc.list.length + " · " + Dc.good + " goed";
+    $("d-q").className = typeB ? "q" : "q big";
+    $("d-q").textContent = typeB ? masked(x) : x.begrip;
+    $("d-lbl").textContent = typeB ? "Welk begrip is dit?" : "Wat betekent dit? Schrijf het in je eigen woorden.";
+    $("d-in").hidden = !typeB; $("d-ta").hidden = typeB; $("d-hint").hidden = !typeB;
+    $("d-lbl").setAttribute("for", typeB ? "d-in" : "d-ta");
+    $("d-in").value = ""; $("d-ta").value = ""; $("d-in").disabled = false; $("d-ta").disabled = false;
+    $("d-in").placeholder = "";
+    $("d-fb").hidden = true; $("d-after").hidden = true; $("d-ask").hidden = false;
+    (typeB ? $("d-in") : $("d-ta")).focus({ preventScroll: true });
+  }
+  function feedback(kind, html, buttons) {
+    var fb = $("d-fb"); fb.className = "fb " + kind; fb.innerHTML = html; fb.hidden = false;
+    $("d-ask").hidden = true; $("d-in").disabled = true; $("d-ta").disabled = true;
+    var a = $("d-after"); a.innerHTML = ""; a.hidden = false;
+    buttons.forEach(function (b) {
+      var el = document.createElement("button"); el.type = "button"; el.className = "btn" + (b.cls ? " " + b.cls : ""); el.textContent = b.label;
+      el.addEventListener("click", b.fn); a.appendChild(el);
+    });
+    a.firstChild.focus({ preventScroll: true });
+  }
+  function solution(x) { return "<span><strong>" + esc(x.begrip) + "</strong>" + (x.ook.length ? " <small>(ook: " + esc(x.ook.join(", ")) + ")</small>" : "") + "</span>" + (x.art ? '<span class="small">' + esc(x.art) + "</span>" : ""); }
+  function record(x, ok) { mark(x.id, ok); if (ok) Dc.good++; else Dc.miss.push(x); }
+  function nextQ() { Dc.i++; if (Dc.i >= Dc.list.length) return endDictee(); showQ(); renderSel(); }
+  var NEXT = function () { return { label: Dc && Dc.i + 1 >= Dc.list.length ? "Bekijk je score" : "Volgende", cls: "primary", fn: nextQ }; };
+  $("d-form").addEventListener("submit", function (e) {
+    e.preventDefault(); if (!Dc || Dc.answered) return;
+    var x = Dc.list[Dc.i];
+    if (opts.dt === "u") {
+      if (!$("d-ta").value.trim()) { $("d-ta").focus(); return; }
+      Dc.answered = true;
+      feedback("self", "<b>Vergelijk met de samenvatting</b><span>" + esc(x.uitleg) + "</span>" + (x.art ? '<span class="small">' + esc(x.art) + "</span>" : "") + "<span>Had je de kern goed?</span>",
+        [{ label: "Goed", cls: "good", fn: function () { record(x, true); nextQ(); } }, { label: "Nog niet", cls: "bad", fn: function () { record(x, false); nextQ(); } }]);
+      return;
+    }
+    var r = judge(x, $("d-in").value);
+    if (r === "leeg") { $("d-in").focus(); return; }
+    Dc.answered = true;
+    if (r === "goed" || r === "bijna") {
+      record(x, true);
+      feedback("good", "<b>" + (r === "goed" ? "Goed" : "Goed, let op de spelling") + "</b>" + solution(x), [NEXT()]);
+    } else {
+      record(x, false);
+      feedback("bad", "<b>Niet goed</b><span>Jij typte: " + esc($("d-in").value) + "</span>" + solution(x),
+        [NEXT(), { label: "Toch goed rekenen", fn: function () { Dc.miss.pop(); Dc.good++; mark(x.id, true); nextQ(); } }]);
+    }
+  });
+  $("d-hint").addEventListener("click", function () {
+    if (!Dc) return; var t = Dc.list[Dc.i].begrip; Dc.hint = Math.min(Dc.hint + 1, Math.max(1, t.length - 1));
+    $("d-in").placeholder = t.slice(0, Dc.hint) + t.slice(Dc.hint).replace(/[^\s\-\/]/g, "_");
+    $("d-in").focus();
+  });
+  $("d-skip").addEventListener("click", function () {
+    if (!Dc || Dc.answered) return; var x = Dc.list[Dc.i]; Dc.answered = true; record(x, false);
+    feedback("bad", "<b>Het antwoord</b>" + solution(x), [NEXT()]);
+  });
+  function endDictee() {
+    $("d-stage").hidden = true; var d = $("d-done"); d.hidden = false;
+    d.innerHTML = '<span class="score">' + Dc.good + " / " + Dc.list.length + '</span><p>' + (Dc.miss.length ? "Dit wist je nog niet: " + Dc.miss.map(function (x) { return esc(x.begrip); }).join(", ") + "." : "Alles goed in deze ronde.") + "</p>" +
+      '<div class="row" style="justify-content:center">' + (Dc.miss.length ? '<button type="button" class="btn primary" id="d-again">Oefen de ' + Dc.miss.length + " fouten opnieuw</button>" : "") +
+      '<button type="button" class="btn" id="d-new">Nieuw dictee</button></div>';
+    var miss = Dc.miss; Dc = null; refresh();
+    if (miss.length) $("d-again").addEventListener("click", function () { Dc = { list: shuffle(miss), i: 0, good: 0, miss: [], hint: 0 }; d.hidden = true; $("d-stage").hidden = false; showQ(); });
+    $("d-new").addEventListener("click", startDictee);
+    ($("d-again") || $("d-new")).focus();
+  }
+  $("d-start").addEventListener("click", startDictee);
+  $("d-open").addEventListener("change", function () { infoLine("d-info", this.checked); });
+
+  $("reset").addEventListener("click", function () { current().forEach(function (x) { delete st[x.id]; }); save(); refresh(); });
+
+  // selectie veranderd: lopende ronde stoppen, alles opnieuw tekenen
+  function refresh(focusKey) {
+    renderSel(focusKey); renderList();
+    if (typeof focusKey === "string") { K = null; Dc = null; $("k-stage").hidden = true; $("d-stage").hidden = true; $("k-done").hidden = true; $("d-done").hidden = true; }
+    infoLine("k-info", $("k-open").checked); infoLine("d-info", $("d-open").checked);
+  }
+  window.addEventListener("hashchange", function () { fromHash(); refresh(""); });
+  dtInfo(); fromHash(); refresh();
+})();
+</script>
+<footer class="sitefoot"><div class="sf-in"><div class="sf-about"><a class="sf-home" href="../../">Studieplek FM jaar 2</a><p>Periode 2 plus de herkansing Facilitaire Bedrijfskunde: samenvattingen, begrippen, oefenvragen en weektoetsen. Toetsperiode 11 t/m 22 januari 2027.</p><a class="sf-top" href="#">Terug naar boven</a></div><div class="sf-col ir"><span class="sf-head"><b>IR</b>Inkoop en recht</span><a href="../../samenvattingen/inkoop-recht/">Samenvatting</a><a href="../../begrippen/inkoop-recht/">Begrippen</a><a href="../../inkoop-recht/#oefenen">Oefenvragen</a><a href="../../inkoop-recht/#toetsen">Weektoetsen</a><a href="../../artikelen/inkoop-recht/">Wetsartikelen</a></div><div class="sf-col hrm"><span class="sf-head"><b>HRM</b>HRM</span><a href="../../samenvattingen/hrm/">Samenvatting</a><a href="../../begrippen/hrm/">Begrippen</a><a href="../../hrm/#oefenen">Oefenvragen</a><a href="../../hrm/#toetsen">Weektoetsen</a><a href="../../artikelen/hrm/">Wetsartikelen</a></div><div class="sf-col bm"><span class="sf-head"><b>BM</b>Business management</span><a href="../../samenvattingen/praktijkproject/">Samenvatting</a><a href="../../begrippen/praktijkproject/">Begrippen</a><a href="../../praktijkproject/#oefenen">Oefenvragen</a><a href="../../praktijkproject/#toetsen">Weektoetsen</a></div><div class="sf-col fb"><span class="sf-head"><b>FB</b>Bedrijfskunde</span><a href="../../samenvattingen/bedrijfskunde/">Samenvatting</a><a href="../../begrippen/bedrijfskunde/">Begrippen</a><a href="../../bedrijfskunde/#oefenen">Oefenvragen</a><a href="../../bedrijfskunde/#toetsen">Weektoetsen</a><a href="../../artikelen/bedrijfskunde/">Wetsartikelen</a><a href="../../bedrijfskunde/waalhop/">Casustoets Waalhop</a><a href="../../bedrijfskunde/heidezoom/">Casustoets Heidezoom</a></div></div></footer>
+<script>
+(function () {
+  /* smal scherm: passen de tabbladen niet, dan schuiven ze; het huidige tabblad staat in beeld */
+  var tb = document.querySelector(".tabs"), cur = tb && tb.querySelector('[aria-current="page"]');
+  if (cur && tb.scrollWidth > tb.clientWidth) tb.scrollLeft = cur.offsetLeft + cur.offsetWidth / 2 - tb.clientWidth / 2;
+  var bar = document.getElementById("sitebar"); if (!bar) return;
+  var menu = bar.querySelector("details");
+  document.addEventListener("click", function (e) { if (menu.open && !menu.contains(e.target)) menu.open = false; });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && menu.open) { menu.open = false; menu.querySelector("summary").focus(); } });
+  menu.addEventListener("click", function (e) { if (e.target.closest("a")) menu.open = false; });
+  function path(p) { return p.replace(/index\.html$/, ""); }
+  // in het menu de pagina markeren waar je nu bent
+  function mark() {
+    var here = path(location.pathname), hash = location.hash.replace(/-w\d+$/, "");
+    Array.prototype.forEach.call(bar.querySelectorAll(".sb-panel a"), function (a) {
+      var u = new URL(a.href, location.href);
+      var same = path(u.pathname) === here && (!u.hash || u.hash === hash || (!/^#(oefenen|toetsen)$/.test(hash) && a.hasAttribute("data-default")));
+      if (same) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+    });
+  }
+  window.sitenavMark = mark;
+  // naar een ander vak: blijf in hetzelfde onderdeel (oefenen, toetsen of dezelfde week van de samenvatting)
+  Array.prototype.forEach.call(bar.querySelectorAll("a[data-carry]"), function (a) {
+    a.addEventListener("click", function () {
+      var h = location.hash, wk = document.querySelector('.weeknav a[aria-current="true"]');
+      if (wk && window.scrollY > 200) h = wk.getAttribute("href");
+      if (/^#(oefenen|toetsen|week-\d|lijst|kaarten|dictee)(-w\d+)?$/.test(h)) a.href = a.href.split("#")[0] + h;
+    });
+  });
+  window.addEventListener("hashchange", mark); mark();
+})();
+</script>
+</body>
+</html>

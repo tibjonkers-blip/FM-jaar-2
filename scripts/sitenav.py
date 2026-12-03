@@ -1,8 +1,8 @@
 """Gedeelde navigatie van de studieplek, gebruikt door alle bouwscripts.
 
-- bar():   de vaste wegwijzerbalk bovenaan elke pagina: Home, de drie vakken (bordjes IR, HRM, BM) en een menu met alle pagina's.
-- tabs():  de tabbladen op de zoneband, op elke pagina van een vak dezelfde: Samenvatting, Begrippen, Oefenen, Weektoetsen (en Casustoetsen bij BM,
-           Wetsartikelen bij IR en HRM).
+- bar():   de vaste wegwijzerbalk bovenaan elke pagina: Home, de vier vakken (bordjes IR, HRM, BM, FB) en een menu met alle pagina's.
+- tabs():  de tabbladen op de zoneband, op elke pagina van een vak dezelfde: Samenvatting, Begrippen, Oefenen, Weektoetsen (en Casustoetsen bij FB,
+           Wetsartikelen bij IR, HRM en FB).
 - crumbs(): kruimelpad boven de titel van een vakpagina (Home / vak / onderdeel).
 - footer(): voettekst onderaan elke pagina met alle onderdelen per vak.
 - BAR_CSS (balk, menu en voettekst), TABS_CSS (kop van een vakpagina plus tabbladen), BAR_JS. De Claude-artifactversie krijgt alleen TABS_CSS.
@@ -15,9 +15,11 @@ ZONES = [
     dict(slug="inkoop-recht", code="IR", naam="Inkoop en recht", cls="ir"),
     dict(slug="hrm", code="HRM", naam="HRM", cls="hrm"),
     dict(slug="praktijkproject", code="BM", naam="Business management", cls="bm"),
+    dict(slug="bedrijfskunde", code="FB", naam="Bedrijfskunde", cls="fb"),  # Facilitaire Bedrijfskunde, periode 1 (herkansing)
 ]
-CASUS = [("waalhop", "Waalhop"), ("heidezoom", "Heidezoom")]
-ARTIKELEN = ("inkoop-recht", "hrm")  # vakken met een lijst wetsartikelen (/artikelen/<vak>/, build_artikelen.py)
+CASUS = [("waalhop", "Waalhop"), ("heidezoom", "Heidezoom")]  # casustoetsen van Facilitaire Bedrijfskunde: /bedrijfskunde/<slug>/
+CASUS_VAK = "bedrijfskunde"
+ARTIKELEN = ("inkoop-recht", "hrm", "bedrijfskunde")  # vakken met een lijst wetsartikelen (/artikelen/<vak>/, build_artikelen.py)
 
 HOME_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11.5 12 4l8 7.5"/><path d="M6.5 10v9.5h11V10"/><path d="M10 19.5v-5h4v5"/></svg>'
 MENU_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>'
@@ -34,7 +36,7 @@ def bar(root, zone=None, kind="home"):
     out = ['<a class="skip" href="#main">Naar de inhoud</a>',
            '<header class="sitebar" id="sitebar"><div class="sb-in">']
     cur = ' aria-current="page"' if kind == "home" else ""
-    out.append(f'<a class="sb-home" href="{root or "./"}"{cur}>{HOME_ICON}<span>Home</span></a>')
+    out.append(f'<a class="sb-home" href="{root or "./"}" aria-label="Home"{cur}>{HOME_ICON}<span>Home</span></a>')
     out.append('<nav class="sb-zones" aria-label="Vakken">')
     for z in ZONES:
         here = ' aria-current="true"' if z["slug"] == zone else ""
@@ -51,7 +53,7 @@ def bar(root, zone=None, kind="home"):
         out.append(f'<a href="{root}{z["slug"]}/#toetsen">Weektoetsen</a>')
         if z["slug"] in ARTIKELEN:
             out.append(f'<a href="{root}artikelen/{z["slug"]}/">Wetsartikelen</a>')
-        if z["slug"] == "praktijkproject":
+        if z["slug"] == CASUS_VAK:
             for s, n in CASUS:
                 out.append(f'<a href="{root}bedrijfskunde/{s}/">Casustoets {n}</a>')
         out.append("</div></div>")
@@ -80,7 +82,7 @@ def tabs(root, slug, current, ids=False, doc_ext=None):
     out.append(tab("toetsen", f"{page}#toetsen", "Weektoetsen", "Toetsen"))
     if slug in ARTIKELEN and not doc_ext:
         out.append(tab("art", f"{root}artikelen/{slug}/", "Wetsartikelen", "Artikelen"))
-    if slug == "praktijkproject" and not doc_ext:
+    if slug == CASUS_VAK and not doc_ext:
         out.append(tab("casus", f"{root}bedrijfskunde/{CASUS[0][0]}/", "Casustoetsen", "Casus"))
     out.append("</nav>")
     return "".join(out)
@@ -104,7 +106,7 @@ def footer(root):
     """Voettekst onderaan elke pagina van de site: alle onderdelen per vak, zodat je vanaf het eind van een pagina verder kunt."""
     out = ['<footer class="sitefoot"><div class="sf-in">',
            f'<div class="sf-about"><a class="sf-home" href="{root or "./"}">Studieplek FM jaar 2</a>'
-           '<p>Periode 2: samenvattingen, begrippen, oefenvragen en weektoetsen. Toetsperiode 11 t/m 22 januari 2027.</p>'
+           '<p>Periode 2 plus de herkansing Facilitaire Bedrijfskunde: samenvattingen, begrippen, oefenvragen en weektoetsen. Toetsperiode 11 t/m 22 januari 2027.</p>'
            '<a class="sf-top" href="#">Terug naar boven</a></div>']
     for z in ZONES:
         out.append(f'<div class="sf-col {z["cls"]}"><span class="sf-head"><b>{z["code"]}</b>{z["naam"]}</span>')
@@ -114,7 +116,7 @@ def footer(root):
         out.append(f'<a href="{root}{z["slug"]}/#toetsen">Weektoetsen</a>')
         if z["slug"] in ARTIKELEN:
             out.append(f'<a href="{root}artikelen/{z["slug"]}/">Wetsartikelen</a>')
-        if z["slug"] == "praktijkproject":
+        if z["slug"] == CASUS_VAK:
             for s, n in CASUS:
                 out.append(f'<a href="{root}bedrijfskunde/{s}/">Casustoets {n}</a>')
         out.append("</div>")
@@ -174,9 +176,9 @@ BAR_CSS = """
 /* ---------- wegwijzerbalk: op elke pagina vast bovenaan ---------- */
 /* Netlify zet op het gratis abonnement rechtsonder een badge "Powered by Netlify" (18px van de rand, ongeveer 172 x 38 px,
    boven alles). Die is niet uit te zetten. Zwevende knoppen en balken onderin blijven daarom minstens --nl-badge van de onderkant. */
-:root { --nl-badge: 66px; --sb-h: 48px; --sb-bg: #1d2b4f; --z-ir: #0b6f82; --z-hrm: #8f2a65; --z-bm: #9a520a; --zt-ir: #0b6f82; --zt-hrm: #9a2d6c; --zt-bm: #9a520a; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --sb-bg: #1f3160; --z-ir: #0d5e6e; --z-hrm: #7a2457; --z-bm: #8a4a0a; --zt-ir: #63cfe2; --zt-hrm: #f095c9; --zt-bm: #f5b65e; } }
-:root[data-theme="dark"] { --sb-bg: #1f3160; --z-ir: #0d5e6e; --z-hrm: #7a2457; --z-bm: #8a4a0a; --zt-ir: #63cfe2; --zt-hrm: #f095c9; --zt-bm: #f5b65e; }
+:root { --nl-badge: 66px; --sb-h: 48px; --sb-bg: #1d2b4f; --z-ir: #0b6f82; --z-hrm: #8f2a65; --z-bm: #9a520a; --z-fb: #3f6b1e; --zt-ir: #0b6f82; --zt-hrm: #9a2d6c; --zt-bm: #9a520a; --zt-fb: #3f6b1e; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --sb-bg: #1f3160; --z-ir: #0d5e6e; --z-hrm: #7a2457; --z-bm: #8a4a0a; --z-fb: #355a19; --zt-ir: #63cfe2; --zt-hrm: #f095c9; --zt-bm: #f5b65e; --zt-fb: #a9d47f; } }
+:root[data-theme="dark"] { --sb-bg: #1f3160; --z-ir: #0d5e6e; --z-hrm: #7a2457; --z-bm: #8a4a0a; --z-fb: #355a19; --zt-ir: #63cfe2; --zt-hrm: #f095c9; --zt-bm: #f5b65e; --zt-fb: #a9d47f; }
 @media (max-width: 560px) { :root { --sb-h: 46px; } }
 .skip { position: absolute; left: 8px; top: -80px; z-index: 60; background: #fff; color: #16202f; padding: 10px 14px; border-radius: 8px; font-weight: 700; text-decoration: none; }
 .skip:focus { top: calc(env(safe-area-inset-top, 0px) + 6px); }
@@ -198,7 +200,7 @@ BAR_CSS = """
 .sb-zone:hover span { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
 .sb-zone[aria-current="true"] b { background: #fff; color: var(--zc); box-shadow: none; }
 .sb-zone[aria-current="true"] span { color: #fff; font-weight: 700; }
-.sitebar .ir { --zc: var(--z-ir); --zt: var(--zt-ir); } .sitebar .hrm { --zc: var(--z-hrm); --zt: var(--zt-hrm); } .sitebar .bm { --zc: var(--z-bm); --zt: var(--zt-bm); }
+.sitebar .ir { --zc: var(--z-ir); --zt: var(--zt-ir); } .sitebar .hrm { --zc: var(--z-hrm); --zt: var(--zt-hrm); } .sitebar .bm { --zc: var(--z-bm); --zt: var(--zt-bm); } .sitebar .fb { --zc: var(--z-fb); --zt: var(--zt-fb); }
 @media (min-width: 900px) { .sb-zone span { display: inline; } .sb-zones { gap: 6px; } }
 .sb-menu { margin-left: auto; position: relative; }
 .sb-menu > summary { list-style: none; display: inline-flex; align-items: center; gap: 8px; height: 34px; padding: 0 12px 0 10px; border-radius: 8px; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.4);
@@ -208,9 +210,10 @@ BAR_CSS = """
 .sb-menu > summary:hover { background: rgba(255, 255, 255, 0.14); }
 .sb-menu[open] > summary { background: #fff; color: #1d2b4f; box-shadow: none; }
 @media (max-width: 400px) { .sb-menu > summary { padding: 0 8px; } .sb-menu > summary span { display: none; } .sb-home { padding-right: 8px; } .sb-zones { margin-left: 2px; padding-left: 8px; } }
+@media (max-width: 360px) { .sb-home span { display: none; } .sb-home { padding: 0 8px; } .sb-zones { gap: 1px; } .sb-zone b { min-width: 34px; padding: 0 5px; } }
 .sb-panel { position: absolute; right: 0; top: calc(100% + 9px); width: min(700px, calc(100vw - 32px)); max-height: calc(100vh - var(--sb-h) - 28px); overflow-y: auto;
   background: var(--sheet, var(--surface)); color: var(--ink); border: 1px solid var(--rule, var(--line)); border-radius: 14px; box-shadow: 0 14px 36px rgba(10, 18, 36, 0.28);
-  padding: 14px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+  padding: 14px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 14px; }
 .sb-col { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
 .sb-colhead { display: flex; align-items: center; gap: 9px; font-weight: 800; font-size: 0.92rem; line-height: 1.15; min-height: 38px; padding: 2px 4px 6px; border-bottom: 2px solid var(--zc); }
 .sb-colhead b { display: grid; place-items: center; min-width: 34px; height: 26px; padding: 0 6px; border-radius: 6px; background: var(--zc); color: #fff; font-stretch: 118%; font-size: 0.74rem; letter-spacing: 0.02em; }
@@ -229,7 +232,7 @@ BAR_CSS = """
 /* ---------- voettekst: alle onderdelen per vak ---------- */
 .sitefoot { margin-top: 40px; border-top: 1px solid var(--rule, var(--line)); background: var(--sheet, var(--surface)); color: var(--ink-soft, var(--muted));
   font-family: "Archivo", "Segoe UI", system-ui, sans-serif; font-size: 0.9rem; line-height: 1.45; }
-.sf-in { max-width: __W__px; margin: 0 auto; display: grid; grid-template-columns: 1.3fr repeat(3, minmax(0, 1fr)); gap: 28px;
+.sf-in { max-width: __W__px; margin: 0 auto; display: grid; grid-template-columns: 1.3fr repeat(4, minmax(0, 1fr)); gap: 28px;
   padding: 30px max(16px, env(safe-area-inset-right, 0px)) calc(max(36px, var(--nl-badge, 0px)) + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); }
 .sf-about { display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
 .sf-about p { margin: 0; max-width: 34ch; }
@@ -240,9 +243,10 @@ BAR_CSS = """
 .sf-head b { display: grid; place-items: center; min-width: 32px; height: 22px; padding: 0 5px; border-radius: 5px; background: var(--zc); color: #fff; font-size: 0.7rem; font-stretch: 112%; letter-spacing: 0.02em; }
 .sf-col a { color: var(--ink-soft, var(--muted)); text-decoration: none; padding: 3px 0; }
 .sf-col a:hover { color: var(--zt); text-decoration: underline; text-underline-offset: 3px; }
-.sitefoot .ir { --zc: var(--z-ir); --zt: var(--zt-ir); } .sitefoot .hrm { --zc: var(--z-hrm); --zt: var(--zt-hrm); } .sitefoot .bm { --zc: var(--z-bm); --zt: var(--zt-bm); }
-@media (max-width: 820px) { .sf-in { grid-template-columns: repeat(3, minmax(0, 1fr)); } .sf-about { grid-column: 1 / -1; } }
-@media (max-width: 520px) { .sf-in { grid-template-columns: 1fr 1fr; gap: 22px 16px; padding-bottom: calc(88px + env(safe-area-inset-bottom, 0px)); } .sf-col.bm { grid-column: 1 / -1; } }
+.sitefoot .ir { --zc: var(--z-ir); --zt: var(--zt-ir); } .sitefoot .hrm { --zc: var(--z-hrm); --zt: var(--zt-hrm); } .sitefoot .bm { --zc: var(--z-bm); --zt: var(--zt-bm); } .sitefoot .fb { --zc: var(--z-fb); --zt: var(--zt-fb); }
+@media (max-width: 980px) { .sf-in { grid-template-columns: repeat(4, minmax(0, 1fr)); } .sf-about { grid-column: 1 / -1; } }
+@media (max-width: 720px) { .sf-in { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .sf-in { grid-template-columns: 1fr 1fr; gap: 22px 16px; padding-bottom: calc(88px + env(safe-area-inset-bottom, 0px)); } }
 """
 
 BAR_JS = """<script>

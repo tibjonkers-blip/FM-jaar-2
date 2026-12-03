@@ -17,7 +17,7 @@ def counts(slug):
     return dict(vragen=len(v["vragen"]), lessen=len(v["lessen"]), weken=len(weken), toetsen=len(weken) * 3,
                 items=len(t["items"]), eind=len(t.get("eindtoetsen", [])))
 
-FAVICON = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#1d2b4f"/><path d="M18 17h18M18 17v30M18 31h14" stroke="#ffffff" stroke-width="6" stroke-linecap="round" fill="none"/><rect x="10" y="54" width="15" height="4" fill="#0b9ab3"/><rect x="25" y="54" width="15" height="4" fill="#c23c8a"/><rect x="40" y="54" width="14" height="4" fill="#d07a14"/></svg>
+FAVICON = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#1d2b4f"/><path d="M18 17h18M18 17v30M18 31h14" stroke="#ffffff" stroke-width="6" stroke-linecap="round" fill="none"/><rect x="10" y="54" width="11" height="4" fill="#0b9ab3"/><rect x="21" y="54" width="11" height="4" fill="#c23c8a"/><rect x="32" y="54" width="11" height="4" fill="#d07a14"/><rect x="43" y="54" width="11" height="4" fill="#5d9a2c"/></svg>
 """
 
 PAGE = """<!doctype html>
@@ -27,20 +27,21 @@ PAGE = """<!doctype html>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Studieplek FM periode 2</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Samenvattingen, begrippen, oefenvragen per les en weektoetsen voor Inkoop en recht, HRM en het praktijkproject.">
+<meta name="description" content="Samenvattingen, begrippen, oefenvragen per les en weektoetsen voor Inkoop en recht, HRM, het praktijkproject en de herkansing Facilitaire Bedrijfskunde.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
 <style>
-/* Bewegwijzering zoals in een gebouw: een donkerblauwe lobbyband, daaronder een streep in de drie zonekleuren en per vak
-   een zone met een eigen signaalkleur, een zonebordje (IR, HRM, BM) en drie deuren: lezen, oefenen, toetsen. */
+/* Bewegwijzering zoals in een gebouw: een donkerblauwe lobbyband, daaronder een streep in de vier zonekleuren en per vak
+   een zone met een eigen signaalkleur, een zonebordje (IR, HRM, BM, FB) en drie deuren: lezen, oefenen, toetsen. */
 :root {
   --paper: #f3f5f8; --sheet: #ffffff; --sunk: #e4e9f1; --ink: #16202f; --ink-soft: #5a6577; --rule: #d9dfe8;
   --lobby: #1d2b4f; --on-band: #ffffff;
   --teal: #0b6f82; --teal-soft: #dff0f3; --teal-band: #0b6f82;
   --plum: #9a2d6c; --plum-soft: #f6e4ef; --plum-band: #8f2a65;
   --ochre: #9a520a; --ochre-soft: #fbecd8; --ochre-band: #9a520a;
+  --moss: #3f6b1e; --moss-soft: #e8f0dc; --moss-band: #3f6b1e;
   --good: #1b7a46;
   --font: "Archivo", "Segoe UI", system-ui, sans-serif;
 }
@@ -49,6 +50,7 @@ PAGE = """<!doctype html>
     --paper: #121b2b; --sheet: #1a2539; --sunk: #0e1624; --ink: #e8edf5; --ink-soft: #9eabbf; --rule: #2a3850; --lobby: #1f3160;
     --teal: #63cfe2; --teal-soft: #123447; --teal-band: #0d5e6e; --plum: #f095c9; --plum-soft: #3a1a3a; --plum-band: #7a2457;
     --ochre: #f5b65e; --ochre-soft: #3a2b1c; --ochre-band: #8a4a0a; --good: #6fd6a0;
+    --moss: #a9d47f; --moss-soft: #26331a; --moss-band: #355a19;
     color-scheme: dark;
   }
 }
@@ -56,6 +58,7 @@ PAGE = """<!doctype html>
   --paper: #121b2b; --sheet: #1a2539; --sunk: #0e1624; --ink: #e8edf5; --ink-soft: #9eabbf; --rule: #2a3850; --lobby: #1f3160;
   --teal: #63cfe2; --teal-soft: #123447; --teal-band: #0d5e6e; --plum: #f095c9; --plum-soft: #3a1a3a; --plum-band: #7a2457;
   --ochre: #f5b65e; --ochre-soft: #3a2b1c; --ochre-band: #8a4a0a; --good: #6fd6a0;
+    --moss: #a9d47f; --moss-soft: #26331a; --moss-band: #355a19;
   color-scheme: dark;
 }
 * { box-sizing: border-box; }
@@ -79,8 +82,8 @@ a { color: inherit; }
 .clock strong { font-weight: 750; font-size: 3rem; line-height: 1; letter-spacing: -0.02em; color: var(--ink); }
 .clock span { font-size: 0.88rem; color: var(--ink-soft); }
 .clock #days-l { color: var(--ink); font-weight: 600; }
-.stripe { display: grid; grid-template-columns: repeat(3, 1fr); height: 4px; }
-.stripe i:nth-child(1) { background: var(--teal-band); } .stripe i:nth-child(2) { background: var(--plum-band); } .stripe i:nth-child(3) { background: var(--ochre-band); }
+.stripe { display: grid; grid-template-columns: repeat(4, 1fr); height: 4px; }
+.stripe i:nth-child(1) { background: var(--teal-band); } .stripe i:nth-child(2) { background: var(--plum-band); } .stripe i:nth-child(3) { background: var(--ochre-band); } .stripe i:nth-child(4) { background: var(--moss-band); }
 @media (max-width: 640px) {
   .lobby .in { grid-template-columns: 1fr; padding-block: 26px 30px; }
   .clock { flex-direction: row; align-items: baseline; gap: 10px; flex-wrap: wrap; min-width: 0; }
@@ -90,8 +93,7 @@ a { color: inherit; }
 main.in { display: flex; flex-direction: column; gap: 36px; padding-block: 28px 0; }
 
 /* zones */
-.grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; align-items: start; }
-@media (max-width: 920px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; align-items: start; }
 @media (max-width: 620px) { .grid { grid-template-columns: 1fr; } }
 .vak { background: var(--sheet); border: 1px solid var(--rule); border-top: 4px solid var(--c-band); border-radius: 14px; box-shadow: 0 1px 2px rgba(16, 24, 40, 0.05); overflow: hidden; display: flex; flex-direction: column; min-width: 0; }
 .vak-head { padding: 18px 20px 16px; border-bottom: 1px solid var(--rule); color: var(--ink); display: flex; flex-direction: column; gap: 8px; }
@@ -120,6 +122,7 @@ main.in { display: flex; flex-direction: column; gap: 36px; padding-block: 28px 
 .teal { --c: var(--teal); --c-soft: var(--teal-soft); --c-band: var(--teal-band); }
 .plum { --c: var(--plum); --c-soft: var(--plum-soft); --c-band: var(--plum-band); }
 .ochre { --c: var(--ochre); --c-soft: var(--ochre-soft); --c-band: var(--ochre-band); }
+.moss { --c: var(--moss); --c-soft: var(--moss-soft); --c-band: var(--moss-band); }
 
 /* werkwijze: echt drie stappen na elkaar */
 .how { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
@@ -133,7 +136,7 @@ __BAR_CSS__
 </style>
 </head>
 <body>
-__SITEBAR__<div class="stripe" aria-hidden="true"><i></i><i></i><i></i></div>
+__SITEBAR__<div class="stripe" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 <header class="lobby">
   <div class="in">
     <div class="intro">
@@ -163,11 +166,18 @@ __SITEBAR__<div class="stripe" aria-hidden="true"><i></i><i></i><i></i></div>
       </nav>
     </section>
     <section class="vak ochre" aria-labelledby="v3">
-      <div class="vak-head"><div class="vak-top"><span class="plate" aria-hidden="true">BM</span><span class="exam">Presentatie en portfolio</span></div><h2 id="v3">Business management</h2><p>Praktijkproject: de adviespresentatie (30 min plus 15 min vragen) telt 100%, het portfolio moet voldoende zijn. Plus de casustoetsen bedrijfskunde uit periode 1.</p></div>
+      <div class="vak-head"><div class="vak-top"><span class="plate" aria-hidden="true">BM</span><span class="exam">Presentatie en portfolio</span></div><h2 id="v3">Business management</h2><p>Praktijkproject: de adviespresentatie (30 min plus 15 min vragen) telt 100%, het portfolio moet voldoende zijn.</p></div>
       <nav class="doors">
         __DOOR_SAM_PP__
         __DOORS_PP__
         <a class="door" href="https://claude.ai/artifact/MNHrxykYerRjrc76rQu4Qg" target="_blank" rel="noopener">__IC_L__<b>Logboek portfolio <span class="ext">↗</span></b><small>Staat alleen in je Claude-document, niet op deze site</small><span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></span></a>
+      </nav>
+    </section>
+    <section class="vak moss" aria-labelledby="v4">
+      <div class="vak-head"><div class="vak-top"><span class="plate" aria-hidden="true">FB</span><span class="exam">Herkansing casustoets</span></div><h2 id="v4">Facilitaire Bedrijfskunde</h2><p>Periode 1: casustoets in ANS met open vragen over het 7S-model, plus meerkeuzevragen ondernemingsrecht (wettenbundel mag mee).</p></div>
+      <nav class="doors">
+        __DOOR_SAM_FB__
+        __DOORS_FB__
       </nav>
       __BK__
     </section>
@@ -218,6 +228,7 @@ ICONS = {
     "T": '<span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8l1.5 1.5L13 7M9 14l1.5 1.5L13 13"/><path d="M15 8.5h1M15 14.5h1"/></svg></span>',
     "C": '<span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h18v13H3z"/><path d="M8 7V4h8v3"/><path d="M3 12h18"/></svg></span>',
     "B": '<span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="14" height="14" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/><path d="M7 11h6M7 15h4"/></svg></span>',
+    "A": '<span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M7 21h10"/><path d="M5 7h14"/><path d="M5 7l-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0z"/></svg></span>',
     "L": '<span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></span>',
 }
 
@@ -237,6 +248,14 @@ def build():
         prog.append(["pp", "fm-quiz-praktijkproject", pp["vragen"], pp["toetsen"]])
         doors_pp = (f'<a class="door" href="praktijkproject/#oefenen">{ICONS["Q"]}<b>Oefenvragen per les</b><small>{pp["vragen"]} vragen over de modellen en de adviespresentatie</small><span class="prog" id="p-pp-q" hidden></span><span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></span></a>\n'
                     f'        <a class="door" href="praktijkproject/#toetsen">{ICONS["T"]}<b>Weektoetsen</b><small>{pp["toetsen"]} toetsen (A, B, C per week), mix{eind_txt(pp["eind"])}</small><span class="prog" id="p-pp-t" hidden></span><span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></span></a>')
+    fb = counts("bedrijfskunde")
+    arrow = '<span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></span>'
+    doors_fb = ""
+    if fb:
+        prog.append(["fb", "fm-quiz-bedrijfskunde", fb["vragen"], fb["toetsen"]])
+        doors_fb = (f'<a class="door" href="bedrijfskunde/#oefenen">{ICONS["Q"]}<b>Oefenvragen per les</b><small>{fb["vragen"]} vragen over het 7S-model en ondernemingsrecht</small><span class="prog" id="p-fb-q" hidden></span>{arrow}</a>\n'
+                    f'        <a class="door" href="bedrijfskunde/#toetsen">{ICONS["T"]}<b>Weektoetsen</b><small>{fb["toetsen"]} toetsen (A, B, C per week) en een mix{eind_txt(fb["eind"])}</small><span class="prog" id="p-fb-t" hidden></span>{arrow}</a>\n'
+                    f'        <a class="door" href="artikelen/bedrijfskunde/">{ICONS["A"]}<b>Wetsartikelen</b><small>Ondernemingsrecht: BW boek 2, Handelsnaamwet en WOR</small>{arrow}</a>')
     import build_bedrijfskunde
     bk = build_bedrijfskunde.counts()
     bk_doors = "".join(
@@ -245,7 +264,8 @@ def build():
     vals = dict(
         SITEBAR=sitenav.bar("", None, "home"), BAR_CSS=sitenav.bar_css(), BAR_JS=sitenav.BAR_JS, SITEFOOT=sitenav.footer(""),
         PROG=json.dumps(prog), DOORS_PP=doors_pp, IR_EIND=eind_txt(ir["eind"]), HRM_EIND=eind_txt(hrm["eind"]),
-        BK=f'<p class="subhead">Casustoetsen bedrijfskunde, periode 1</p>\n      <nav class="doors">{bk_doors}\n      </nav>',
+        BK=f'<p class="subhead">Proeftentamens: casustoetsen zoals het echte tentamen</p>\n      <nav class="doors">{bk_doors}\n      </nav>',
+        DOORS_FB=doors_fb, DOOR_SAM_FB=door_sam("bedrijfskunde", "Week 1 t/m 7: het 7S-model en ondernemingsrecht per les"),
         IR_VRAGEN=ir["vragen"], IR_TOETSEN=ir["toetsen"], HRM_VRAGEN=hrm["vragen"], HRM_TOETSEN=hrm["toetsen"],
         IC_Q=ICONS["Q"], IC_T=ICONS["T"], IC_L=ICONS["L"],
         DOOR_SAM_IR=door_sam("inkoop-recht", "Week 1 t/m 7, inkoop en recht per les"),

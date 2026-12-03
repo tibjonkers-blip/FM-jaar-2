@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Wetsartikelen ondernemingsrecht · Facilitaire Bedrijfskunde</title>
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&display=swap">
+<style>
+:root {
+  --paper: #f3f5f8; --sheet: #ffffff; --sunk: #e4e9f1; --ink: #16202f; --ink-soft: #5a6577; --rule: #d9dfe8;
+  --accent: #3f6b1e; --accent-soft: #e8f0dc; --on-accent: #ffffff;
+  --warn: #8f5d00; --warn-soft: #f9eed6; --mark: #fde99a;
+  --font-display: "Archivo", "Arial Nova", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Archivo", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #121b2b; --sheet: #1a2539; --sunk: #0e1624; --ink: #e8edf5; --ink-soft: #9eabbf; --rule: #2a3850;
+    --accent: #a9d47f; --accent-soft: #26331a; --on-accent: #111a2a; --warn: #f0c060; --warn-soft: #342a12; --mark: #5a4a12;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #121b2b; --sheet: #1a2539; --sunk: #0e1624; --ink: #e8edf5; --ink-soft: #9eabbf; --rule: #2a3850;
+  --accent: #a9d47f; --accent-soft: #26331a; --on-accent: #111a2a; --warn: #f0c060; --warn-soft: #342a12; --mark: #5a4a12;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: calc(env(safe-area-inset-top, 0px) + var(--sb-h, 0px) + 70px); }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--font-body); font-size: 16px; line-height: 1.55; }
+h1, h2, h3 { font-family: var(--font-display); margin: 0; line-height: 1.15; text-wrap: balance; overflow-wrap: break-word; }
+h1 { font-size: clamp(1.9rem, 5vw, 2.6rem); font-weight: 750; letter-spacing: -0.02em; line-height: 1.08; }
+@media (max-width: 400px) { h1 { font-size: 1.65rem; } }
+p { margin: 0; }
+a { color: var(--accent); text-underline-offset: 2px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.band-in { max-width: 860px; }
+
+/* ---------- kop van een vakpagina: licht vlak met een streep in de vakkleur, bordje, kruimelpad en tabbladen ---------- */
+.band { background: var(--sheet, var(--surface)); color: var(--ink); border-bottom: 1px solid var(--rule, var(--line)); box-shadow: inset 0 4px 0 var(--accent); }
+.band-in { margin: 0 auto; display: flex; flex-direction: column; gap: 12px; padding-block: 26px 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.band :focus-visible { outline-color: var(--accent); }
+.band h1 { color: var(--ink); }
+.crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 6px; font-size: 0.86rem; color: var(--ink-soft, var(--muted)); margin: -6px 0 -2px; }
+.crumbs a { color: inherit; text-decoration: none; font-weight: 500; }
+.crumbs a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.crumbs i { font-style: normal; opacity: 0.55; }
+.crumbs [aria-current] { color: var(--ink); font-weight: 600; }
+.title-row { display: flex; align-items: center; gap: 14px; min-width: 0; }
+.title-row > div { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.title-row h1 { min-width: 0; }
+.plate { flex: none; min-width: 52px; height: 52px; padding-inline: 8px; border-radius: 10px; background: var(--accent); color: var(--on-accent, var(--accent-ink, #fff));
+  display: grid; place-items: center; font-weight: 800; font-stretch: 112%; font-size: 1.02rem; letter-spacing: 0.02em; }
+.kind { font-size: 0.9rem; font-weight: 600; color: var(--accent); }
+.band .lead, .band .examline { max-width: 66ch; color: var(--ink-soft, var(--muted)); font-size: 0.96rem; margin: 0; }
+.band .lead a { color: var(--accent); font-weight: 600; white-space: nowrap; }
+.band .meta { display: flex; flex-wrap: wrap; gap: 6px 18px; color: var(--ink-soft, var(--muted)); font-size: 0.93rem; }
+.band .meta strong { color: var(--ink); }
+@media (max-width: 400px) { .plate { min-width: 44px; height: 44px; font-size: 0.9rem; border-radius: 9px; } .title-row { gap: 12px; } }
+
+/* ---------- tabbladen: onderstreept, op elke pagina van een vak dezelfde ---------- */
+.tabs { display: flex; gap: 6px; margin-top: 6px; margin-bottom: -1px; max-width: 100%; }
+.tab { border: 0; background: transparent; padding: 11px 12px 12px; border-bottom: 3px solid transparent; font-weight: 600; color: var(--ink-soft, var(--muted));
+  text-decoration: none; font-size: 0.97rem; line-height: 1.3; display: inline-flex; gap: 8px; align-items: center; white-space: nowrap; }
+.tab:first-child { margin-left: -12px; }
+.tab:hover { color: var(--ink); border-bottom-color: var(--rule, var(--line)); }
+.tab[aria-current="page"], .tab[aria-current="page"]:hover { color: var(--accent); border-bottom-color: var(--accent); }
+.tab .n { font-size: 0.74rem; font-weight: 600; padding: 1px 7px; border-radius: 999px; background: var(--sunk, var(--surface-2)); color: var(--ink-soft, var(--muted)); }
+.tab[aria-current="page"] .n { background: var(--accent-soft); color: var(--accent); }
+.tab .n:empty { display: none; }
+.tab .s { display: none; }
+.tab.ext { order: 9; }
+.tab.ext::after { content: "\2197"; font-size: 0.8em; opacity: 0.75; }
+@media (max-width: 600px) {
+  .tabs { width: 100%; gap: 0; overflow-x: auto; scrollbar-width: none; }
+  .tabs::-webkit-scrollbar { display: none; }
+  .tab, .tab:first-child { flex: 1 0 auto; justify-content: center; padding: 10px 4px 11px; font-size: 0.9rem; margin-left: 0; }
+  .tab .l, .tab .n { display: none; } .tab .s { display: inline; }
+}
+@media (max-width: 350px) { .tab { font-size: 0.84rem; padding-inline: 2px; } }
+
+
+/* ---------- wegwijzerbalk: op elke pagina vast bovenaan ---------- */
+/* Netlify zet op het gratis abonnement rechtsonder een badge "Powered by Netlify" (18px van de rand, ongeveer 172 x 38 px,
+   boven alles). Die is niet uit te zetten. Zwevende knoppen en balken onderin blijven daarom minstens --nl-badge van de onderkant. */
+:root { --nl-badge: 66px; --sb-h: 48px; --sb-bg: #1d2b4f; --z-ir: #0b6f82; --z-hrm: #8f2a65; --z-bm: #9a520a; --z-fb: #3f6b1e; --zt-ir: #0b6f82; --zt-hrm: #9a2d6c; --zt-bm: #9a520a; --zt-fb: #3f6b1e; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --sb-bg: #1f3160; --z-ir: #0d5e6e; --z-hrm: #7a2457; --z-bm: #8a4a0a; --z-fb: #355a19; --zt-ir: #63cfe2; --zt-hrm: #f095c9; --zt-bm: #f5b65e; --zt-fb: #a9d47f; } }
+:root[data-theme="dark"] { --sb-bg: #1f3160; --z-ir: #0d5e6e; --z-hrm: #7a2457; --z-bm: #8a4a0a; --z-fb: #355a19; --zt-ir: #63cfe2; --zt-hrm: #f095c9; --zt-bm: #f5b65e; --zt-fb: #a9d47f; }
+@media (max-width: 560px) { :root { --sb-h: 46px; } }
+.skip { position: absolute; left: 8px; top: -80px; z-index: 60; background: #fff; color: #16202f; padding: 10px 14px; border-radius: 8px; font-weight: 700; text-decoration: none; }
+.skip:focus { top: calc(env(safe-area-inset-top, 0px) + 6px); }
+.sitebar { position: sticky; top: 0; z-index: 40; background: var(--sb-bg); color: #fff; padding-top: env(safe-area-inset-top, 0px);
+  font-family: "Archivo", "Segoe UI", system-ui, sans-serif; font-size: 16px; line-height: 1.2; box-shadow: 0 1px 0 rgba(255, 255, 255, 0.14); }
+.sitebar :focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.sb-in { max-width: 1180px; margin: 0 auto; height: var(--sb-h); display: flex; align-items: center; gap: 4px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.sb-home { display: inline-flex; align-items: center; gap: 7px; height: 34px; padding: 0 11px 0 8px; margin-left: -8px; border-radius: 8px; color: #fff; text-decoration: none; font-weight: 700; font-size: 0.95rem; }
+.sb-home svg { width: 19px; height: 19px; flex: none; }
+.sb-home:hover, .sb-home[aria-current="page"] { background: rgba(255, 255, 255, 0.14); }
+.sb-zones { display: flex; align-items: stretch; height: 100%; gap: 2px; margin-left: 6px; padding-left: 10px; position: relative; }
+.sb-zones::before { content: ""; position: absolute; left: 0; top: 50%; height: 22px; margin-top: -11px; width: 1px; background: rgba(255, 255, 255, 0.24); }
+.sb-zone { display: inline-flex; align-items: center; gap: 8px; padding: 0 3px; color: #fff; text-decoration: none; font-weight: 600; font-size: 0.9rem; white-space: nowrap; }
+.sb-zone b { display: grid; place-items: center; min-width: 38px; height: 30px; padding: 0 7px; border-radius: 7px; font-weight: 800; font-stretch: 118%; font-size: 0.8rem; letter-spacing: 0.02em;
+  background: var(--zc); color: #fff; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.3); }
+.sb-zone span { display: none; padding-right: 8px; color: rgba(255, 255, 255, 0.9); }
+.sb-zone:hover b { box-shadow: inset 0 0 0 2px #fff; }
+.sb-zone:hover span { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+.sb-zone[aria-current="true"] b { background: #fff; color: var(--zc); box-shadow: none; }
+.sb-zone[aria-current="true"] span { color: #fff; font-weight: 700; }
+.sitebar .ir { --zc: var(--z-ir); --zt: var(--zt-ir); } .sitebar .hrm { --zc: var(--z-hrm); --zt: var(--zt-hrm); } .sitebar .bm { --zc: var(--z-bm); --zt: var(--zt-bm); } .sitebar .fb { --zc: var(--z-fb); --zt: var(--zt-fb); }
+@media (min-width: 900px) { .sb-zone span { display: inline; } .sb-zones { gap: 6px; } }
+.sb-menu { margin-left: auto; position: relative; }
+.sb-menu > summary { list-style: none; display: inline-flex; align-items: center; gap: 8px; height: 34px; padding: 0 12px 0 10px; border-radius: 8px; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.4);
+  cursor: pointer; font-weight: 700; font-size: 0.92rem; user-select: none; -webkit-user-select: none; }
+.sb-menu > summary::-webkit-details-marker { display: none; }
+.sb-menu > summary svg { width: 18px; height: 18px; flex: none; }
+.sb-menu > summary:hover { background: rgba(255, 255, 255, 0.14); }
+.sb-menu[open] > summary { background: #fff; color: #1d2b4f; box-shadow: none; }
+@media (max-width: 400px) { .sb-menu > summary { padding: 0 8px; } .sb-menu > summary span { display: none; } .sb-home { padding-right: 8px; } .sb-zones { margin-left: 2px; padding-left: 8px; } }
+@media (max-width: 360px) { .sb-home span { display: none; } .sb-home { padding: 0 8px; } .sb-zones { gap: 1px; } .sb-zone b { min-width: 34px; padding: 0 5px; } }
+.sb-panel { position: absolute; right: 0; top: calc(100% + 9px); width: min(700px, calc(100vw - 32px)); max-height: calc(100vh - var(--sb-h) - 28px); overflow-y: auto;
+  background: var(--sheet, var(--surface)); color: var(--ink); border: 1px solid var(--rule, var(--line)); border-radius: 14px; box-shadow: 0 14px 36px rgba(10, 18, 36, 0.28);
+  padding: 14px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 14px; }
+.sb-col { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.sb-colhead { display: flex; align-items: center; gap: 9px; font-weight: 800; font-size: 0.92rem; line-height: 1.15; min-height: 38px; padding: 2px 4px 6px; border-bottom: 2px solid var(--zc); }
+.sb-colhead b { display: grid; place-items: center; min-width: 34px; height: 26px; padding: 0 6px; border-radius: 6px; background: var(--zc); color: #fff; font-stretch: 118%; font-size: 0.74rem; letter-spacing: 0.02em; }
+.sb-links { display: flex; flex-direction: column; gap: 2px; }
+.sb-links a { display: flex; align-items: center; min-height: 40px; padding: 6px 10px; border-radius: 8px; color: var(--ink); text-decoration: none; font-weight: 600; font-size: 0.95rem; }
+.sb-links a:hover { background: color-mix(in srgb, var(--zt) 14%, transparent); color: var(--zt); }
+.sb-links a[aria-current="page"] { background: color-mix(in srgb, var(--zt) 14%, transparent); color: var(--zt); font-weight: 700; }
+.sb-panel :focus-visible { outline-color: var(--zt); }
+@media (max-width: 620px) {
+  .sb-panel { grid-template-columns: 1fr; gap: 12px; }
+  .sb-links { flex-direction: row; flex-wrap: wrap; gap: 6px; }
+  .sb-links a { border: 1px solid var(--rule, var(--line)); padding: 6px 12px; font-size: 0.92rem; }
+  .sb-links a[aria-current="page"] { border-color: var(--zt); }
+}
+
+/* ---------- voettekst: alle onderdelen per vak ---------- */
+.sitefoot { margin-top: 40px; border-top: 1px solid var(--rule, var(--line)); background: var(--sheet, var(--surface)); color: var(--ink-soft, var(--muted));
+  font-family: "Archivo", "Segoe UI", system-ui, sans-serif; font-size: 0.9rem; line-height: 1.45; }
+.sf-in { max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: 1.3fr repeat(4, minmax(0, 1fr)); gap: 28px;
+  padding: 30px max(16px, env(safe-area-inset-right, 0px)) calc(max(36px, var(--nl-badge, 0px)) + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); }
+.sf-about { display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
+.sf-about p { margin: 0; max-width: 34ch; }
+.sf-home { font-weight: 800; color: var(--ink); text-decoration: none; font-size: 1rem; }
+.sf-top { color: var(--ink-soft, var(--muted)); font-weight: 600; }
+.sf-col { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.sf-head { display: flex; align-items: center; gap: 8px; font-weight: 700; color: var(--ink); margin-bottom: 6px; }
+.sf-head b { display: grid; place-items: center; min-width: 32px; height: 22px; padding: 0 5px; border-radius: 5px; background: var(--zc); color: #fff; font-size: 0.7rem; font-stretch: 112%; letter-spacing: 0.02em; }
+.sf-col a { color: var(--ink-soft, var(--muted)); text-decoration: none; padding: 3px 0; }
+.sf-col a:hover { color: var(--zt); text-decoration: underline; text-underline-offset: 3px; }
+.sitefoot .ir { --zc: var(--z-ir); --zt: var(--zt-ir); } .sitefoot .hrm { --zc: var(--z-hrm); --zt: var(--zt-hrm); } .sitefoot .bm { --zc: var(--z-bm); --zt: var(--zt-bm); } .sitefoot .fb { --zc: var(--z-fb); --zt: var(--zt-fb); }
+@media (max-width: 980px) { .sf-in { grid-template-columns: repeat(4, minmax(0, 1fr)); } .sf-about { grid-column: 1 / -1; } }
+@media (max-width: 720px) { .sf-in { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .sf-in { grid-template-columns: 1fr 1fr; gap: 22px 16px; padding-bottom: calc(88px + env(safe-area-inset-bottom, 0px)); } }
+
+.wrap { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 18px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 0 96px; }
+
+/* zoeken en filteren: blijft bovenaan staan */
+.tools { position: relative; z-index: 5; background: var(--paper);
+  margin-inline: -4px; padding: 12px 4px 10px; display: flex; flex-direction: column; gap: 10px; border-bottom: 1px solid var(--rule); }
+@media (min-width: 700px) { .tools { position: sticky; top: calc(env(safe-area-inset-top, 0px) + var(--sb-h, 0px)); } }
+.search { position: relative; }
+.search input { width: 100%; font: inherit; color: var(--ink); background: var(--sheet); border: 1px solid var(--rule); border-radius: 10px; padding: 11px 14px 11px 42px; }
+.search input:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.search svg { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); width: 17px; height: 17px; color: var(--ink-soft); pointer-events: none; }
+.weeks { display: flex; gap: 4px; flex-wrap: wrap; align-items: center; }
+.weeks .wl { font-size: 0.86rem; color: var(--ink-soft); margin-right: 4px; }
+.weeks button { font: inherit; font-size: 0.88rem; font-weight: 600; min-height: 36px; min-width: 40px; padding: 4px 10px; border-radius: 8px; cursor: pointer;
+  background: var(--sheet); border: 1px solid var(--rule); color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+.weeks button:hover { color: var(--ink); }
+.weeks button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+.count { font-size: 0.86rem; color: var(--ink-soft); }
+
+/* inhoudsopgave per wet */
+.toc { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 0; padding: 0; }
+.toc a { display: inline-flex; gap: 6px; align-items: baseline; padding: 6px 12px; border-radius: 999px; background: var(--sheet); border: 1px solid var(--rule);
+  color: var(--ink); text-decoration: none; font-size: 0.9rem; font-weight: 600; }
+.toc a:hover { border-color: var(--accent); }
+.toc small { color: var(--ink-soft); font-weight: 500; font-variant-numeric: tabular-nums; }
+
+main { display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+.group { display: flex; flex-direction: column; gap: 10px; }
+.group h2 { font-size: 1.3rem; font-weight: 800; padding-top: 10px; }
+.list { display: flex; flex-direction: column; gap: 8px; }
+.art { background: var(--sheet); border: 1px solid var(--rule); border-radius: 12px; padding: 14px 16px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.art:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.art header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.art .nr { flex: none; font-weight: 800; font-stretch: 108%; color: var(--accent); font-variant-numeric: tabular-nums; }
+.art h3 { font-size: 1.02rem; font-weight: 700; min-width: 0; }
+.art > p { max-width: 75ch; overflow-wrap: break-word; }
+.art .leden { margin: 0; padding-left: 1.2em; display: flex; flex-direction: column; gap: 4px; max-width: 75ch; }
+.art .leden b { font-weight: 700; }
+.art .let { background: var(--warn-soft); border-radius: 8px; padding: 8px 12px; font-size: 0.92rem; }
+.art .let b { color: var(--warn); margin-right: 4px; }
+.art footer { display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; font-size: 0.82rem; }
+.art footer .wl { color: var(--ink-soft); margin-right: 2px; }
+.art .wk { padding: 2px 9px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-weight: 700; text-decoration: none; white-space: nowrap; }
+.art .wk:hover { text-decoration: underline; }
+mark { background: var(--mark); color: inherit; border-radius: 2px; padding: 0 1px; }
+.empty { padding: 18px; border: 1px dashed var(--ink-soft); border-radius: 12px; color: var(--ink-soft); }
+.source { font-size: 0.9rem; color: var(--ink-soft); max-width: 75ch; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Naar de inhoud</a><header class="sitebar" id="sitebar"><div class="sb-in"><a class="sb-home" href="../../" aria-label="Home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11.5 12 4l8 7.5"/><path d="M6.5 10v9.5h11V10"/><path d="M10 19.5v-5h4v5"/></svg><span>Home</span></a><nav class="sb-zones" aria-label="Vakken"><a class="sb-zone ir" href="../../inkoop-recht/" title="Inkoop en recht" aria-label="Inkoop en recht"><b>IR</b><span>Inkoop en recht</span></a><a class="sb-zone hrm" href="../../hrm/" title="HRM" aria-label="HRM"><b>HRM</b></a><a class="sb-zone bm" href="../../praktijkproject/" title="Business management" aria-label="Business management"><b>BM</b><span>Business management</span></a><a class="sb-zone fb" href="../../bedrijfskunde/" title="Bedrijfskunde" aria-label="Bedrijfskunde" aria-current="true"><b>FB</b><span>Bedrijfskunde</span></a></nav><details class="sb-menu"><summary aria-label="Menu: alle pagina's"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></summary><div class="sb-panel"><div class="sb-col ir"><span class="sb-colhead"><b>IR</b>Inkoop en recht</span><div class="sb-links"><a href="../../samenvattingen/inkoop-recht/">Samenvatting</a><a href="../../begrippen/inkoop-recht/">Begrippen</a><a href="../../inkoop-recht/#oefenen" data-default>Oefenvragen</a><a href="../../inkoop-recht/#toetsen">Weektoetsen</a><a href="../../artikelen/inkoop-recht/">Wetsartikelen</a></div></div><div class="sb-col hrm"><span class="sb-colhead"><b>HRM</b>HRM</span><div class="sb-links"><a href="../../samenvattingen/hrm/">Samenvatting</a><a href="../../begrippen/hrm/">Begrippen</a><a href="../../hrm/#oefenen" data-default>Oefenvragen</a><a href="../../hrm/#toetsen">Weektoetsen</a><a href="../../artikelen/hrm/">Wetsartikelen</a></div></div><div class="sb-col bm"><span class="sb-colhead"><b>BM</b>Business management</span><div class="sb-links"><a href="../../samenvattingen/praktijkproject/">Samenvatting</a><a href="../../begrippen/praktijkproject/">Begrippen</a><a href="../../praktijkproject/#oefenen" data-default>Oefenvragen</a><a href="../../praktijkproject/#toetsen">Weektoetsen</a></div></div><div class="sb-col fb"><span class="sb-colhead"><b>FB</b>Bedrijfskunde</span><div class="sb-links"><a href="../../samenvattingen/bedrijfskunde/">Samenvatting</a><a href="../../begrippen/bedrijfskunde/">Begrippen</a><a href="../../bedrijfskunde/#oefenen" data-default>Oefenvragen</a><a href="../../bedrijfskunde/#toetsen">Weektoetsen</a><a href="../../artikelen/bedrijfskunde/">Wetsartikelen</a><a href="../../bedrijfskunde/waalhop/">Casustoets Waalhop</a><a href="../../bedrijfskunde/heidezoom/">Casustoets Heidezoom</a></div></div></div></details></div></header><header class="band" id="top">
+<div class="band-in">
+  <nav class="crumbs" aria-label="Kruimelpad"><a href="../../">Home</a><i aria-hidden="true">/</i><a href="../../bedrijfskunde/">Bedrijfskunde</a><i aria-hidden="true">/</i><span aria-current="page">Wetsartikelen</span></nav>
+  <div class="title-row"><span class="plate" aria-hidden="true">FB</span><div><span class="kind">Wetsartikelen</span><h1>Wetsartikelen ondernemingsrecht</h1></div></div>
+  <p class="lead">Alle wetsartikelen uit de twee rechtslessen van Facilitaire Bedrijfskunde (week 3 en week 5), per wet op volgorde, met in het kort wat erin staat. Gebaseerd op de samenvattingen en de slides. De wettenbundel blijft leidend.</p>
+  <p class="meta"><span><strong>34</strong> artikelen</span><span><strong>10</strong> met een let op</span></p>
+  <nav class="tabs" aria-label="Onderdelen van dit vak" id="tabs"><a class="tab" href="../../samenvattingen/bedrijfskunde/">Samenvatting</a><a class="tab" href="../../begrippen/bedrijfskunde/">Begrippen</a><a class="tab" href="../../bedrijfskunde/#oefenen">Oefenen</a><a class="tab" href="../../bedrijfskunde/#toetsen"><span class="l">Weektoetsen</span><span class="s">Toetsen</span></a><a class="tab" href="../../artikelen/bedrijfskunde/" aria-current="page"><span class="l">Wetsartikelen</span><span class="s">Artikelen</span></a><a class="tab" href="../../bedrijfskunde/waalhop/"><span class="l">Casustoetsen</span><span class="s">Casus</span></a></nav>
+</div>
+</header>
+<div class="wrap">
+<div class="tools" id="tools">
+  <div class="search" role="search">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input id="q" type="search" placeholder="Zoek op nummer of woord, bijvoorbeeld 7:652 of proeftijd" autocomplete="off" aria-label="Zoek een artikel">
+  </div>
+  <div class="weeks" role="group" aria-label="Filter op week"><span class="wl">Week</span><button type="button" data-w="" aria-pressed="true">Alle</button><button type="button" data-w="3" aria-pressed="false" aria-label="Week 3">3</button><button type="button" data-w="5" aria-pressed="false" aria-label="Week 5">5</button></div>
+  <p class="count" id="count" aria-live="polite"></p>
+</div>
+<main id="main">
+<nav aria-label="Wetten op deze pagina"><ul class="toc"><li><a href="#wet-bw2">Boek 2 BW <small>29</small></a></li><li><a href="#wet-hnw">Handelsnaamwet <small>2</small></a></li><li><a href="#wet-wor">WOR <small>3</small></a></li></ul></nav>
+<section class="group" id="wet-bw2" aria-labelledby="wet-bw2-h"><h2 id="wet-bw2-h">Burgerlijk Wetboek Boek 2: rechtspersonen</h2><div class="list"><article class="art" id="art-bw2-2-3" data-w="3 5" data-t="art. 2:3 bw privaatrechtelijke rechtspersonen somt de privaatrechtelijke rechtspersonen op: vereniging, coöperatie, onderlinge waarborgmaatschappij, nv, bv en stichting. bij een rechtspersoon is in beginsel de organisatie zelf aansprakelijk; zonder rechtspersoonlijkheid (eenmanszaak) de eigenaar. "><header><span class="nr">Art. 2:3 BW</span><h3>Privaatrechtelijke rechtspersonen</h3></header><p>Somt de privaatrechtelijke rechtspersonen op: vereniging, coöperatie, onderlinge waarborgmaatschappij, nv, bv en stichting. Bij een rechtspersoon is in beginsel de organisatie zelf aansprakelijk; zonder rechtspersoonlijkheid (eenmanszaak) de eigenaar.</p><footer><span class="wl">Komt voor in</span><a class="wk" href="../../samenvattingen/bedrijfskunde/#week-3">Week 3</a><a class="wk" href="../../samenvattingen/bedrijfskunde/#week-5">Week 5</a></footer></article><article class="art" id="art-bw2-2-9" data-w="5" data-t="art. 2:9 bw onbehoorlijke taakvervulling iedere bestuurder is tegenover de rechtspersoon gehouden tot een behoorlijke vervulling van de taak. geldt voor alle rechtspersonen; bij wanbeleid kan de rechtspersoon de bestuurder aanspreken. "><header><span class="nr">Art. 2:9 BW</span><h3>Onbehoorlijke taakvervulling</h3></header><p>Iedere bestuurder is tegenover de rechtspersoon gehouden tot een behoorlijke vervulling van de taak. Geldt voor alle rechtspersonen; bij wanbeleid kan de rechtspersoon de bestuurder aanspreken.</p><footer><span class="wl">Komt voor in</span><a class="wk" href="../../samenvattingen/bedrijfskunde/#week-5">Week 5</a></footer></article><article class="art" id="art-bw2-2-26" data-w="5" data-t="art. 2:26 bw vereniging: definitie en oprichting een vereniging is een rechtspersoon met leden, gericht op een bepaald doel anders dan winst verdelen onder de leden. ontstaat door een meerzijdige rechtshandeling: mondeling, schriftelijk of bij notariële akte. "><header><span class="nr">Art. 2:26 BW</span><h3>Vereniging: definitie en oprichting</h3></header><p>Een vereniging is een rechtspersoon met leden, gericht op een bepaald doel anders dan winst verdelen onder de leden. Ontstaat door een meerzijdige rechtshandeling: mondeling, schriftelijk of bij notariële akte.</p><footer><span class="wl">Komt voor in</span><a class="wk" href="../../samenvattingen/bedrijfskunde/#week-5">Week 5</a></footer></article><article class="art" id="art-bw2-2-27" data-w="5" data-t="art. 2:27 bw formele vereniging een vereniging opgericht bij notariële akte met statuten heeft volledige rechtsbevoegdheid (formele vereniging). "><header><span class="nr">Art. 2:27 BW</span><h3>Formele vereniging</h3></header><p>Een vereniging opgericht bij notariële akte met statuten heeft volledige rechtsbevoegdheid (formele vereniging).</p><footer><span class="wl">Komt voor in</span><a class="wk" href="../../samenvattingen/bedrijfskunde/#week-5">Week 5</a></footer></article><article class="art" id="art-bw2-2-30" data-w="5" data-t="art. 2:30 bw informele vereniging een vereniging zonder notariële akte heeft beperkte rechtsbevoegdheid. lid 2: niet ingeschreven in het handelsregister, dan zijn de bestuurders hoofdelijk aansprakelijk naast de vereniging. lid 4: wel ingeschreven, dan alleen als de wederpartij aannemelijk maakt dat de vereniging niet zal betalen. "><header><span class="nr">Art. 2:30 BW</span><h3>Informele vereniging</h3></header><p>Een vereniging zonder notariële akte heeft beperkte rechtsbevoegdheid.</p><ul class="leden"><li><b>Lid 2</b> niet ingeschreven in het handelsregister, dan zijn de bestuurders hoofdelijk aansprakelijk naast de vereniging.</li><li><b>Lid 4</b> wel ingeschreven, dan alleen als de wederpartij aannemelijk maakt dat de vereniging niet zal betalen.</li></ul><footer><span class="wl">Komt voor in</span><a class="wk" href="../../samenvattingen/bedrijfskunde/#week-5">Week 5</a></footer></article><article class="art" id="art-bw2-2-38" data-w="5" data-t="art. 2:38 bw stemrecht in de algemene ledenvergadering ieder lid heeft één stem in de algemene ledenvergadering. "><header><span class="nr">Art. 2:38 BW</span><h3>Stemrecht in de algemene ledenvergadering</h3></header><p>Ieder lid heeft één stem in de algemene ledenvergadering.</p><footer><span class="wl">Komt voor in</span><a class="wk" href="../../samenvattingen/bedrijfskunde/#week-5">Week 5</a></footer></article><article class="art" id="art-bw2-2-40" data-w="5" data-t="art. 2:40 bw algemene ledenvergadering aan de algemene ledenvergadering komen alle bevoegdheden toe die niet door de wet of de statuten aan het bestuur of anderen zijn opgedragen, zoals benoeming en ontslag van bestuurders en statutenwijziging. "><header><span class="nr">Art. 2:40 BW</span><h3>Algemene ledenvergadering</h3></header><p>Aan de algemene ledenvergadering komen alle bevoegdheden toe die niet door de wet of de statuten aan het bestuur of anderen zijn opgedragen, zoals benoeming en ontslag van bestuurders en statutenwijziging.</p><footer><span class="wl">Komt voor in</span><a class="wk" href="../../samenvattingen/bedrijfskunde/#week-5">Week 5</a></footer></article><article class="art" id="art-bw2-2-44" data-w="5" data-t="art. 2:44 bw bestuur van de vereniging het bestuur is belast met het besturen van de vereniging: de dagelijkse gang van zaken en het nastreven van het doel. "><header><span class="nr">Art. 2:44 BW</span><h3>Bestuur van de vereniging</h3></header><p>Het bestuur is belast met het besturen van de vereniging: de dagelijkse gang van zaken en het nastreven van het doel.</p><footer><span class="wl">Komt voor in</span><a class="wk" href="../../samenvattingen/bedrijfskunde/#week-5">Week 5</a></footer></article><article class="art" id="art-bw2-2-45" data-w="5" data-t="art. 2:45 bw vertegenwoordiging vereniging het bestuur vertegenwoordigt de vereniging, collectief, tenzij de statuten anders bepalen. "><header><span class="nr">Art. 2:45 BW</span><h3>Vertegenwoordiging vereniging</h3></header><p>Het bestuur vertegenwoordigt de vereniging, collectief, tenzij de statuten anders bepalen.</p><footer><span class="wl">Komt voor in</span><a class="wk" href="../../samenvattingen/bedrijfskunde/#week-5">Week 5</a></footer></article><article class="art" id="art-bw2-2-64" data-w="5" data-t="art. 2:64 bw naamloze vennootschap begin van de nv-titel (titel 4). rechtspersoon met een in aandelen verdeeld kapitaal; opgericht bij notariële akte met statuten. aandelen zijn vrij verhandelbaar. "><header><span class="nr">Art. 2:64 BW</span><h3>Naamloze vennootschap</h3></header><p>Begin van de nv-titel (titel 4). Rechtspersoon met een in aandelen verdeeld kapitaal; opgericht bij notariële akte met statuten. Aandelen zijn vrij verhandelbaar.</p><footer><span class="wl">Komt voor in</span><a class="wk" href="../../samenvattingen/bedrijfskunde/#week-5">Week 5</a></footer></article><article class="art" id="art-bw2-2-67" data-w="5" data-t="art. 2:67 bw minimumkapitaal nv een nv heeft een minimumkapitaal van € 45.000. een bv heeft geen minimumkapitaal. dit artikelnummer staat niet op de slide en kon niet in de wettekst worden nagelezen. controleer het in je wettenbundel."><header><span class="nr">Art. 2:67 BW</span><h3>Minimumkapitaal nv</h3></header><p>Een nv heeft een minimumkapitaal van € 45.000. Een bv heeft geen minimumkapitaal.</p><p class="let"><b>Let op</b> Dit artikelnummer staat niet op de slide en kon niet in de wettekst worden nagelezen. Controleer het in je wettenbundel.</p><footer><span class="wl">Komt voor in</span><a class="wk" href="../../samenvattingen/bedrijfskunde/#week-5">Week 5</a></footer></article><article class="art" id="art-bw2-2-69" data-w="5" data-t="art. 2:69 bw inschrijving nv na de oprichting volgt inschrijving in het handelsregister. zolang die er niet is, zijn de bestuurders hoofdelijk aansprakelijk. dit artikelnummer staat niet op de slide en kon niet in de wettekst worden nagelezen. controleer het in je wettenbundel."><header><span class="nr">Art. 2:69 BW</span><h3>Inschrijving nv</h3></header><p>Na de oprichting volgt inschrijving in het handelsregister. Zolang die er niet is, zijn de bestuurders hoofdelijk aansprakelijk.</p><p class="let"><b>Let op</b> Dit artikelnummer staat niet op de slide en kon niet in de wettekst worden nagelezen. Controleer het in je wettenbundel.</p><footer><span class="wl">Komt voor in</span><a class="wk" href="../../samenvattingen/bedrijfskunde/#week-5">Week 5</a></footer></article><article class="art" id="art-bw2-2-93" data-w="5" data-t="art. 2:93 bw nv in oprichting wie vóór de oprichting namens de nv i.o. handelt, is zelf aansprakelijk, tot de nv de handeling na de oprichting bekrachtigt. dit artikelnummer staat niet op de slide en kon niet in de wettekst worden nagelezen. controleer het in je wettenbundel."><header><span class="nr">Art. 2:93 BW</span><h3>Nv in oprichting</h3></header><p>Wie vóór de oprichting namens de nv i.o. handelt, is zelf aansprakelijk, tot de nv de handeling na de oprichting bekrachtigt.</p><p class="let"><b>Let op</b> Dit artikelnummer staat niet op de slide en kon niet in de wettekst worden nagelezen. Controleer het in je wettenbundel.</p><footer><span class="wl">Komt voor in</span><a class="wk" href="../../samenvattingen/bedrijfskunde/#week-5">Week 5</a></footer></article><article class="art" id="art-bw2-2-175" data-w="5" data-t="art. 2:175 bw besloten vennootschap begin van de bv-titel (titel 5). rechtspersoon met een in aandelen verdeeld kapitaal; opgericht bij notariële akte met statuten. "><header><span class="nr">Art. 2:175 BW</span><h3>Besloten vennootschap</h3></header><p>Begin van de bv-titel (titel 5). Rechtspersoon met een in aandelen verdeeld kapitaal; opgericht bij notariële akte met statuten.</p><footer><span class="wl">Komt voor in</span><a class="wk" href="../../samenvattingen/bedrijfskunde/#week-5">Week 5</a></footer></article><article class="art" id="art-bw2-2-180" data-w="5" data-t="art. 2:180 bw inschrijving bv zolang de bv niet in het handelsregister is ingeschreven, zijn de bestuurders hoofdelijk aansprakelijk naast de bv. niet inschrijven is daarnaast een economisch delict (wed). "><header><span class="nr">Art. 2:180 BW</span><h3>Inschrijving bv</h3></header><p>Zolang de bv niet in het handelsregister is ingeschreven, zijn de bestuurders hoofdelijk aansprakelijk naast de bv. Niet inschrijven is daarnaast een economisch delict (WED).</p><footer><span class="wl">Komt voor in</span><a class="wk" href="../../samenvattingen/bedrijfskunde/#week-5">Week 5</a></footer></article><article class="art" id="art-bw2-2-195" data-w="5" data-t="art. 2:195 bw blokkeringsregeling aandelen in een bv zijn vaak minder vrij overdraagbaar: de statuten kunnen een blokkeringsregeling bevatten. dit artikelnummer staat niet op de slide en kon niet in de wettekst worden nagelezen. controleer het in je wettenbundel."><header><span class="nr">Art. 2:195 BW</span><h3>Blokkeringsregeling</h3></header><p>Aandelen in een bv zijn vaak minder vrij overdraagbaar: de statuten kunnen een blokkeringsregeling bevatten.</p><p class="let"><b>Let op</b> Dit artikelnummer staat niet op de slide en kon niet in de wettekst worden nagelezen. Controleer het in je wettenbundel.</p><footer><span class="wl">Komt voor in</span><a class="wk" href="../../samenvattingen/bedrijfskunde/#week-5">Week 5</a></footer></article><article class="art" id="art-bw2-2-203" data-w="5" data-t="art. 2:203 bw bv in oprichting wie vóór de oprichting namens de bv i.o. handelt, is hoofdelijk aansprakelijk, tot de bv de handeling na de oprichting bekrachtigt. "><header><span class="nr">Art. 2:203 BW</span><h3>Bv in oprichting</h3></header><p>Wie vóór de oprichting namens de bv i.o. handelt, is hoofdelijk aansprakelijk, tot de bv de handeling na de oprichting bekrachtigt.</p><footer><span class="wl">Komt voor in</span><a class="wk" href="../../samenvattingen/bedrijfskunde/#week-5">Week 5</a></footer></article><article class="art" id="art-bw2-2-206a" data-w="5" data-t="art. 2:206a bw claimrecht bv aandeelhouders van een bv hebben bij uitgifte van nieuwe aandelen een voorkeursrecht (claimrecht). dit artikelnummer staat niet op de slide en kon niet in de wettekst worden nagelezen. controleer het in je wettenbundel."><header><span class="nr">Art. 2:206a BW</span><h3>Claimrecht bv</h3></header><p>Aandeelhouders van een bv hebben bij uitgifte van nieuwe aandelen een voorkeursrecht (claimrecht).</p><p class="let"><b>Let op</b> Dit artikelnummer staat niet op de slide en kon niet in de wettekst worden nagelezen. Controleer het in je wettenbundel.</p><footer><span class="wl">Komt voor in</span><a class="wk" href="../../samenvattingen/bedrijfskunde/#week-5">Week 5</a></footer></article><article class="art" id="art-bw2-2-240" data-w="5" data-t="art. 2:240 bw vertegenwoordiging bv het bestuur vertegenwoordigt de bv, en iedere bestuurder afzonderlijk ook, tenzij de statuten anders bepalen (bijvoorbeeld een tweehandtekeningenclausule). lid 3: de bevoegdheid is tegenover derden niet te beperken met een grensbedrag (oefenvraag bv kooistra). "><header><span class="nr">Art. 2:240 BW</span><h3>Vertegenwoordiging bv</h3></header><p>Het bestuur vertegenwoordigt de bv, en iedere bestuurder afzonderlijk ook, tenzij de statuten anders bepalen (bijvoorbeeld een tweehandtekeningenclausule). Lid 3: de bevoegdheid is tegenover derden niet te beperken met een grensbedrag (oefenvraag BV Kooistra).</p><footer><span class="wl">Komt voor in</span><a class="wk" href="../../samenvattingen/bedrijfskunde/#week-5">Week 5</a></footer></article><article class="art" id="art-bw2-2-248" data-w="5" data-t="art. 2:248 bw bestuurdersaansprakelijkheid bij faillissement bv bij faillissement door kennelijk onbehoorlijk bestuur zijn de bestuurders hoofdelijk aansprakelijk voor het tekort. dit artikelnummer staat niet op de slide en kon niet in de wettekst worden nagelezen. controleer het in je wettenbundel."><header><span class="nr">Art. 2:248 BW</span><h3>Bestuurdersaansprakelijkheid bij faillissement bv</h3></header><p>Bij faillissement door kennelijk onbehoorlijk bestuur zijn de bestuurders hoofdelijk aansprakelijk voor het tekort.</p><p class="let"><b>Let op</b> Dit artikelnummer staat niet op de slide en kon niet in de wettekst worden nagelezen. Controleer het in je wettenbundel.</p><footer><span class="wl">Komt voor in</span><a class="wk" href="../../samenvattingen/bedrijfskunde/#week-5">Week 5</a></footer></article><article class="art" id="art-bw2-2-249" data-w="5" data-t="art. 2:249 bw balansaansprakelijkheid bv bestuurders zijn aansprakelijk als de jaarrekening een misleidende voorstelling van de toestand van de bv geeft. dit artikelnummer staat niet op de slide en kon niet in de wettekst worden nagelezen. controleer het in je wettenbundel."><header><span class="nr">Art. 2:249 BW</span><h3>Balansaansprakelijkheid bv</h3></header><p>Bestuurders zijn aansprakelijk als de jaarrekening een misleidende voorstelling van de toestand van de bv geeft.</p><p class="let"><b>Let op</b> Dit artikelnummer staat niet op de slide en kon niet in de wettekst worden nagelezen. Controleer het in je wettenbundel.</p><footer><span class="wl">Komt voor in</span><a class="wk" href="../../samenvattingen/bedrijfskunde/#week-5">Week 5</a></footer></article><article class="art" id="art-bw2-2-285" data-w="5" data-t="art. 2:285 bw stichting een stichting is een rechtspersoon zonder leden, die met een daartoe bestemd vermogen een doel verwezenlijkt. lid 3 (uitkeringsverbod): geen uitkeringen aan oprichters of bestuurders, en aan anderen alleen met een ideële of sociale strekking. "><header><span class="nr">Art. 2:285 BW</span><h3>Stichting</h3></header><p>Een stichting is een rechtspersoon zonder leden, die met een daartoe bestemd vermogen een doel verwezenlijkt. Lid 3 (uitkeringsverbod): geen uitkeringen aan oprichters of bestuurders, en aan anderen alleen met een ideële of sociale strekking.</p><footer><span class="wl">Komt voor in</span><a class="wk" href="../../samenvattingen/bedrijfskunde/#week-5">Week 5</a></footer></article><article class="art" id="art-bw2-2-286" data-w="5" data-t="art. 2:286 bw oprichting stichting een stichting wordt opgericht bij notariële akte met de statuten. "><header><span class="nr">Art. 2:286 BW</span><h3>Oprichting stichting</h3></header><p>Een stichting wordt opgericht bij notariële akte met de statuten.</p><footer><span class="wl">Komt voor in</span><a class="wk" href="../../samenvattingen/bedrijfskunde/#week-5">Week 5</a></footer></article><article class="art" id="art-bw2-2-289" data-w="5" data-t="art. 2:289 bw inschrijving stichting zolang de stichting niet in het handelsregister is ingeschreven, zijn de bestuurders hoofdelijk aansprakelijk. dit artikelnummer staat niet op de slide en kon niet in de wettekst worden nagelezen. controleer het in je wettenbundel."><header><span class="nr">Art. 2:289 BW</span><h3>Inschrijving stichting</h3></header><p>Zolang de stichting niet in het handelsregister is ingeschreven, zijn de bestuurders hoofdelijk aansprakelijk.</p><p class="let"><b>Let op</b> Dit artikelnummer staat niet op de slide en kon niet in de wettekst worden nagelezen. Controleer het in je wettenbundel.</p><footer><span class="wl">Komt voor in</span><a class="wk" href="../../samenvattingen/bedrijfskunde/#week-5">Week 5</a></footer></article><article class="art" id="art-bw2-2-291" data-w="5" data-t="art. 2:291 bw bestuur stichting het bestuur bestuurt de stichting: dagelijkse gang van zaken en strategie, net als bij andere rechtspersonen. "><header><span class="nr">Art. 2:291 BW</span><h3>Bestuur stichting</h3></header><p>Het bestuur bestuurt de stichting: dagelijkse gang van zaken en strategie, net als bij andere rechtspersonen.</p><footer><span class="wl">Komt voor in</span><a class="wk" href="../../samenvattingen/bedrijfskunde/#week-5">Week 5</a></footer></article><article class="art" id="art-bw2-2-292" data-w="5" data-t="art. 2:292 bw vertegenwoordiging stichting het bestuur vertegenwoordigt de stichting, gezamenlijk, tenzij de statuten anders bepalen. "><header><span class="nr">Art. 2:292 BW</span><h3>Vertegenwoordiging stichting</h3></header><p>Het bestuur vertegenwoordigt de stichting, gezamenlijk, tenzij de statuten anders bepalen.</p><footer><span class="wl">Komt voor in</span><a class="wk" href="../../samenvattingen/bedrijfskunde/#week-5">Week 5</a></footer></article><article class="art" id="art-bw2-2-298" data-w="5" data-t="art. 2:298 bw ontslag bestuurder door de rechtbank de rechtbank kan een bestuurder ontslaan wegens verwaarlozing van de taak, op verzoek van een belanghebbende of het openbaar ministerie. "><header><span class="nr">Art. 2:298 BW</span><h3>Ontslag bestuurder door de rechtbank</h3></header><p>De rechtbank kan een bestuurder ontslaan wegens verwaarlozing van de taak, op verzoek van een belanghebbende of het Openbaar Ministerie.</p><footer><span class="wl">Komt voor in</span><a class="wk" href="../../samenvattingen/bedrijfskunde/#week-5">Week 5</a></footer></article><article class="art" id="art-bw2-2-300a" data-w="5" data-t="art. 2:300a bw bestuurdersaansprakelijkheid bij faillissement stichting bij faillissement zijn de bestuurders hoofdelijk aansprakelijk; het artikel verwijst naar de regeling van de nv in art. 2:138 bw. "><header><span class="nr">Art. 2:300a BW</span><h3>Bestuurdersaansprakelijkheid bij faillissement stichting</h3></header><p>Bij faillissement zijn de bestuurders hoofdelijk aansprakelijk; het artikel verwijst naar de regeling van de nv in art. 2:138 BW.</p><footer><span class="wl">Komt voor in</span><a class="wk" href="../../samenvattingen/bedrijfskunde/#week-5">Week 5</a></footer></article><article class="art" id="art-bw2-2-360" data-w="3 5" data-t="art. 2:360 bw jaarrekening (titel 9) begin van titel 9: de speciale administratieplicht van rechtspersonen, met jaarrekening, jaarverslag, accountantsonderzoek en publicatie. over de jaarrekening kan een procedure bij de ondernemingskamer volgen. "><header><span class="nr">Art. 2:360 BW</span><h3>Jaarrekening (titel 9)</h3></header><p>Begin van titel 9: de speciale administratieplicht van rechtspersonen, met jaarrekening, jaarverslag, accountantsonderzoek en publicatie. Over de jaarrekening kan een procedure bij de Ondernemingskamer volgen.</p><footer><span class="wl">Komt voor in</span><a class="wk" href="../../samenvattingen/bedrijfskunde/#week-3">Week 3</a><a class="wk" href="../../samenvattingen/bedrijfskunde/#week-5">Week 5</a></footer></article></div></section>
+<section class="group" id="wet-hnw" aria-labelledby="wet-hnw-h"><h2 id="wet-hnw-h">Handelsnaamwet (Hnw)</h2><div class="list"><article class="art" id="art-hnw-2" data-w="3" data-t="art. 2 hnw overdracht handelsnaam een handelsnaam gaat alleen over samen met de onderneming die de naam gebruikt. alleen de naam verkopen kan niet (uitzondering in de praktijk: franchising). "><header><span class="nr">Art. 2 Hnw</span><h3>Overdracht handelsnaam</h3></header><p>Een handelsnaam gaat alleen over samen met de onderneming die de naam gebruikt. Alleen de naam verkopen kan niet (uitzondering in de praktijk: franchising).</p><footer><span class="wl">Komt voor in</span><a class="wk" href="../../samenvattingen/bedrijfskunde/#week-3">Week 3</a></footer></article><article class="art" id="art-hnw-5" data-w="3" data-t="art. 5 hnw verwarringsgevaar een handelsnaam mag niet zo veel lijken op een eerder gebruikte handelsnaam dat er verwarring te duchten is, gelet op de aard van de ondernemingen en de plaats van vestiging (oefenvraag van der falk). dit artikel staat niet op de slide; het is de gangbare invulling. lees het na in je wettenbundel."><header><span class="nr">Art. 5 Hnw</span><h3>Verwarringsgevaar</h3></header><p>Een handelsnaam mag niet zo veel lijken op een eerder gebruikte handelsnaam dat er verwarring te duchten is, gelet op de aard van de ondernemingen en de plaats van vestiging (oefenvraag Van der Falk).</p><p class="let"><b>Let op</b> Dit artikel staat niet op de slide; het is de gangbare invulling. Lees het na in je wettenbundel.</p><footer><span class="wl">Komt voor in</span><a class="wk" href="../../samenvattingen/bedrijfskunde/#week-3">Week 3</a></footer></article></div></section>
+<section class="group" id="wet-wor" aria-labelledby="wet-wor-h"><h2 id="wet-wor-h">Wet op de ondernemingsraden (WOR)</h2><div class="list"><article class="art" id="art-wor-2" data-w="3" data-t="art. 2 wor instellingsplicht ondernemingsraad een onderneming waarin ten minste 50 personen werken, moet een ondernemingsraad instellen. ook tijdelijke en deeltijdkrachten tellen mee; de wor geldt ook voor een eenmanszaak. het artikelnummer staat niet op de slide."><header><span class="nr">Art. 2 WOR</span><h3>Instellingsplicht ondernemingsraad</h3></header><p>Een onderneming waarin ten minste 50 personen werken, moet een ondernemingsraad instellen. Ook tijdelijke en deeltijdkrachten tellen mee; de WOR geldt ook voor een eenmanszaak.</p><p class="let"><b>Let op</b> Het artikelnummer staat niet op de slide.</p><footer><span class="wl">Komt voor in</span><a class="wk" href="../../samenvattingen/bedrijfskunde/#week-3">Week 3</a></footer></article><article class="art" id="art-wor-25" data-w="3" data-t="art. 25 wor adviesrecht de or mag advies geven over belangrijke bedrijfsorganisatorische of financieel-economische besluiten. het advies is niet vrijblijvend. "><header><span class="nr">Art. 25 WOR</span><h3>Adviesrecht</h3></header><p>De OR mag advies geven over belangrijke bedrijfsorganisatorische of financieel-economische besluiten. Het advies is niet vrijblijvend.</p><footer><span class="wl">Komt voor in</span><a class="wk" href="../../samenvattingen/bedrijfskunde/#week-3">Week 3</a></footer></article><article class="art" id="art-wor-27" data-w="3" data-t="art. 27 wor instemmingsrecht voor besluiten over het sociale beleid, zoals regelingen over secundaire arbeidsvoorwaarden, is instemming van de or nodig. "><header><span class="nr">Art. 27 WOR</span><h3>Instemmingsrecht</h3></header><p>Voor besluiten over het sociale beleid, zoals regelingen over secundaire arbeidsvoorwaarden, is instemming van de OR nodig.</p><footer><span class="wl">Komt voor in</span><a class="wk" href="../../samenvattingen/bedrijfskunde/#week-3">Week 3</a></footer></article></div></section>
+<p class="empty" id="empty" hidden>Geen artikel gevonden. Probeer een ander woord of zet het weekfilter op Alle.</p>
+<p class="source">Bron: de samenvattingen op deze site, de slides en het oefenmateriaal met antwoorden. Een "let op" staat waar de slide, het antwoordmodel en de wet van elkaar verschillen, of waar je zelf moet nalezen. Neem op het tentamen altijd het artikel uit je wettenbundel over.</p>
+</main>
+</div>
+<footer class="sitefoot"><div class="sf-in"><div class="sf-about"><a class="sf-home" href="../../">Studieplek FM jaar 2</a><p>Periode 2 plus de herkansing Facilitaire Bedrijfskunde: samenvattingen, begrippen, oefenvragen en weektoetsen. Toetsperiode 11 t/m 22 januari 2027.</p><a class="sf-top" href="#">Terug naar boven</a></div><div class="sf-col ir"><span class="sf-head"><b>IR</b>Inkoop en recht</span><a href="../../samenvattingen/inkoop-recht/">Samenvatting</a><a href="../../begrippen/inkoop-recht/">Begrippen</a><a href="../../inkoop-recht/#oefenen">Oefenvragen</a><a href="../../inkoop-recht/#toetsen">Weektoetsen</a><a href="../../artikelen/inkoop-recht/">Wetsartikelen</a></div><div class="sf-col hrm"><span class="sf-head"><b>HRM</b>HRM</span><a href="../../samenvattingen/hrm/">Samenvatting</a><a href="../../begrippen/hrm/">Begrippen</a><a href="../../hrm/#oefenen">Oefenvragen</a><a href="../../hrm/#toetsen">Weektoetsen</a><a href="../../artikelen/hrm/">Wetsartikelen</a></div><div class="sf-col bm"><span class="sf-head"><b>BM</b>Business management</span><a href="../../samenvattingen/praktijkproject/">Samenvatting</a><a href="../../begrippen/praktijkproject/">Begrippen</a><a href="../../praktijkproject/#oefenen">Oefenvragen</a><a href="../../praktijkproject/#toetsen">Weektoetsen</a></div><div class="sf-col fb"><span class="sf-head"><b>FB</b>Bedrijfskunde</span><a href="../../samenvattingen/bedrijfskunde/">Samenvatting</a><a href="../../begrippen/bedrijfskunde/">Begrippen</a><a href="../../bedrijfskunde/#oefenen">Oefenvragen</a><a href="../../bedrijfskunde/#toetsen">Weektoetsen</a><a href="../../artikelen/bedrijfskunde/">Wetsartikelen</a><a href="../../bedrijfskunde/waalhop/">Casustoets Waalhop</a><a href="../../bedrijfskunde/heidezoom/">Casustoets Heidezoom</a></div></div></footer>
+<script>
+(function () {
+  var q = document.getElementById('q'), count = document.getElementById('count'), empty = document.getElementById('empty');
+  var arts = Array.prototype.slice.call(document.querySelectorAll('.art'));
+  var groups = Array.prototype.slice.call(document.querySelectorAll('.group'));
+  var btns = Array.prototype.slice.call(document.querySelectorAll('.weeks button'));
+  var week = '';
+  var norm = function (s) { return s.toLowerCase().replace(/\s+/g, ' ').trim(); };
+  function apply() {
+    var terms = norm(q.value).split(' ').filter(Boolean), shown = 0;
+    arts.forEach(function (a) {
+      var t = a.getAttribute('data-t'), ok = (!week || (' ' + a.getAttribute('data-w') + ' ').indexOf(' ' + week + ' ') > -1);
+      for (var i = 0; ok && i < terms.length; i++) if (t.indexOf(terms[i]) < 0) ok = false;
+      a.hidden = !ok; if (ok) shown++;
+    });
+    groups.forEach(function (g) {
+      var n = g.querySelectorAll('.art:not([hidden])').length;
+      g.hidden = n === 0;
+      var c = document.querySelector('.toc a[href="#' + g.id + '"]');
+      if (c) { c.parentNode.hidden = n === 0; c.querySelector('small').textContent = n; }
+    });
+    empty.hidden = shown > 0;
+    count.textContent = (terms.length || week) ? shown + ' van ' + arts.length + ' artikelen' : arts.length + ' artikelen';
+  }
+  btns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      week = b.getAttribute('data-w');
+      btns.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      apply();
+    });
+  });
+  q.addEventListener('input', apply);
+  var m = /^#w([1-7])$/.exec(location.hash);
+  if (m) { var b = document.querySelector('.weeks button[data-w="' + m[1] + '"]'); if (b) b.click(); }
+  apply();
+})();
+</script>
+<script>
+(function () {
+  /* smal scherm: passen de tabbladen niet, dan schuiven ze; het huidige tabblad staat in beeld */
+  var tb = document.querySelector(".tabs"), cur = tb && tb.querySelector('[aria-current="page"]');
+  if (cur && tb.scrollWidth > tb.clientWidth) tb.scrollLeft = cur.offsetLeft + cur.offsetWidth / 2 - tb.clientWidth / 2;
+  var bar = document.getElementById("sitebar"); if (!bar) return;
+  var menu = bar.querySelector("details");
+  document.addEventListener("click", function (e) { if (menu.open && !menu.contains(e.target)) menu.open = false; });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && menu.open) { menu.open = false; menu.querySelector("summary").focus(); } });
+  menu.addEventListener("click", function (e) { if (e.target.closest("a")) menu.open = false; });
+  function path(p) { return p.replace(/index\.html$/, ""); }
+  // in het menu de pagina markeren waar je nu bent
+  function mark() {
+    var here = path(location.pathname), hash = location.hash.replace(/-w\d+$/, "");
+    Array.prototype.forEach.call(bar.querySelectorAll(".sb-panel a"), function (a) {
+      var u = new URL(a.href, location.href);
+      var same = path(u.pathname) === here && (!u.hash || u.hash === hash || (!/^#(oefenen|toetsen)$/.test(hash) && a.hasAttribute("data-default")));
+      if (same) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+    });
+  }
+  window.sitenavMark = mark;
+  // naar een ander vak: blijf in hetzelfde onderdeel (oefenen, toetsen of dezelfde week van de samenvatting)
+  Array.prototype.forEach.call(bar.querySelectorAll("a[data-carry]"), function (a) {
+    a.addEventListener("click", function () {
+      var h = location.hash, wk = document.querySelector('.weeknav a[aria-current="true"]');
+      if (wk && window.scrollY > 200) h = wk.getAttribute("href");
+      if (/^#(oefenen|toetsen|week-\d|lijst|kaarten|dictee)(-w\d+)?$/.test(h)) a.href = a.href.split("#")[0] + h;
+    });
+  });
+  window.addEventListener("hashchange", mark); mark();
+})();
+</script>
+</body>
+</html>

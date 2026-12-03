@@ -2,7 +2,7 @@
 
 Gebruik:
   python3 scripts/build_site.py                 bouwt site/<vak>/ (index.html, vragen.json, toetsen.json),
-                                                site/samenvattingen/<vak>/, site/begrippen/<vak>/, de casustoetsen site/bedrijfskunde/<toets>/
+                                                site/samenvattingen/<vak>/, site/begrippen/<vak>/, de casustoetsen site/bedrijfskunde/<toets>/ (onder het vak bedrijfskunde)
                                                 en de startpagina site/index.html
   python3 scripts/build_site.py --artifact DIR  bouwt daarnaast de Claude-artifactversie in DIR/<vak>/
 """
@@ -41,6 +41,11 @@ VAKKEN = {
         CODE="BM", ACCENT="#9a520a", ACCENT_SOFT="#fbecd8", ACCENT_DARK="#f5b65e", ACCENT_SOFT_DARK="#3a2b1c", BAND="#9a520a", BAND_DARK="#8a4a0a",
         CLAUDE_DOC="https://claude.ai/artifact/MNHrxykYerRjrc76rQu4Qg", LS_KEY="fm-quiz-praktijkproject",
         EXAM_LINE="Geen schriftelijk tentamen: je cijfer komt uit de adviespresentatie (30 minuten plus 15 minuten vragen) en je portfolio moet voldoende zijn. Oefen hier de modellen die je in je advies moet kunnen uitleggen en toepassen."),
+    "bedrijfskunde": dict(gen="vragen_fb.py", toets="fb", artifact=None,
+        TITLE="Oefenen Facilitaire Bedrijfskunde", HEADING="Facilitaire Bedrijfskunde",
+        CODE="FB", ACCENT="#3f6b1e", ACCENT_SOFT="#e8f0dc", ACCENT_DARK="#a9d47f", ACCENT_SOFT_DARK="#26331a", BAND="#3f6b1e", BAND_DARK="#355a19",
+        CLAUDE_DOC="", LS_KEY="fm-quiz-bedrijfskunde",
+        EXAM_LINE="Herkansing van periode 1: een casustoets in ANS met open vragen over het 7S-model (toepassen, onthouden en herkennen), plus meerkeuzevragen over ondernemingsrecht waarbij je de wettenbundel mag gebruiken. Schrijf je open antwoorden echt uit en noem steeds het model."),
 }
 
 def render(tpl, c, target, slug):
