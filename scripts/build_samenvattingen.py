@@ -570,7 +570,7 @@ __FIG_CSS__
 __NOTES_CSS__
 
 .foot { color: var(--ink-soft); font-size: 0.84rem; display: flex; flex-direction: column; gap: 6px; border-top: 1px solid var(--rule); padding-top: 16px; }
-.totop { position: fixed; right: max(16px, env(safe-area-inset-right, 0px)); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); z-index: 6;
+.totop { position: fixed; right: max(16px, env(safe-area-inset-right, 0px)); bottom: calc(max(16px, var(--nl-badge, 0px)) + env(safe-area-inset-bottom, 0px)); z-index: 6;
   width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--rule); background: var(--sheet); color: var(--ink); display: grid; place-items: center; text-decoration: none;
   box-shadow: 0 2px 8px rgba(0,0,0,.12); font-size: 1.1rem; }
 
@@ -795,7 +795,7 @@ NOTES_CSS = """/* eigen notities per les (alleen in de browser bewaard) */
 .note-foot { font-size: 0.8rem; color: var(--ink-soft); }
 .note-foot button { padding: 0; border: 0; background: none; font: inherit; color: var(--accent); text-decoration: underline; text-underline-offset: 2px; cursor: pointer; }
 .note-label { font-weight: 600; font-size: 0.92rem; }
-.note.pinned { position: sticky; bottom: calc(var(--kb, 0px) + env(safe-area-inset-bottom, 0px) + 10px); z-index: 4; }
+.note.pinned { position: sticky; bottom: calc(max(var(--kb, 0px) + 10px, var(--nl-badge, 0px)) + env(safe-area-inset-bottom, 0px)); z-index: 4; }
 .note.pinned .note-box { background: var(--sheet); border-color: var(--accent); box-shadow: 0 10px 32px rgba(10, 18, 36, 0.24); }
 .note.pinned .note-text { max-height: 30vh; overflow-y: auto; }
 .note.pinned .rt-tools button { height: 28px; min-width: 30px; }
@@ -832,12 +832,12 @@ button.wn-btn:disabled { opacity: 0.6; cursor: wait; }
 .np-orphans h3 { font-size: 1.1rem; font-weight: 700; }
 @media (max-width: 480px) { .notes-panel { padding: 16px; } .note-box { padding: 10px 11px 9px; } }
 /* notitieblad: los blad dat in beeld blijft; opslaan zet de tekst bij de gekozen les */
-.nb-fab { position: fixed; right: max(16px, env(safe-area-inset-right, 0px)); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); z-index: 7;
+.nb-fab { position: fixed; right: max(16px, env(safe-area-inset-right, 0px)); bottom: calc(max(16px, var(--nl-badge, 0px)) + env(safe-area-inset-bottom, 0px)); z-index: 7;
   display: inline-flex; align-items: center; gap: 8px; min-height: 46px; padding: 10px 16px 10px 13px; border: 0; border-radius: 999px; background: var(--accent); color: var(--on-accent);
   font: inherit; font-weight: 700; cursor: pointer; box-shadow: 0 8px 24px rgba(10, 18, 36, 0.28); }
 .nb-fab svg { width: 18px; height: 18px; flex: none; }
 .nb-fab:hover { filter: brightness(1.08); }
-body.has-nb .totop { bottom: calc(76px + env(safe-area-inset-bottom, 0px)); }
+body.has-nb .totop { bottom: calc(max(16px, var(--nl-badge, 0px)) + 60px + env(safe-area-inset-bottom, 0px)); }
 body.nb-open .nb-fab, body.nb-open .totop { display: none; }
 .nb { position: fixed; z-index: 30; display: flex; flex-direction: column; gap: 10px; padding: 14px 16px 16px; background: var(--sheet); color: var(--ink);
   border: 1px solid var(--accent); box-shadow: 0 14px 40px rgba(10, 18, 36, 0.3); min-width: 0; }
@@ -863,16 +863,16 @@ body.nb-open .nb-fab, body.nb-open .totop { display: none; }
 .nb-msg.err { background: var(--warn-soft); }
 .nb-msg a { color: var(--accent); font-weight: 600; }
 @media (min-width: 1180px) {  /* laptop: blad rechts naast de samenvatting, de tekst schuift op */
-  .nb { top: calc(env(safe-area-inset-top, 0px) + var(--sb-h, 0px) + 14px); bottom: 16px; right: 16px; width: 372px; border-radius: 14px; }
+  .nb { top: calc(env(safe-area-inset-top, 0px) + var(--sb-h, 0px) + 14px); bottom: max(16px, var(--nl-badge, 0px)); right: 16px; width: 372px; border-radius: 14px; }
   body.nb-open .wrap, body.nb-open .band-in { margin-left: max(16px, calc((100vw - 792px - 404px) / 2)); margin-right: auto; }
 }
 @media (max-width: 1179.98px) {  /* telefoon en tablet: blad onderin, de samenvatting blijft erboven leesbaar */
-  .nb { left: 0; right: 0; bottom: var(--kb, 0px); max-width: 820px; margin: 0 auto; max-height: 52vh; border-radius: 14px 14px 0 0; border-bottom: 0;
-    padding-bottom: calc(12px + env(safe-area-inset-bottom, 0px)); gap: 8px; }
+  .nb { left: 0; right: 0; bottom: var(--kb, 0px); max-width: 820px; margin: 0 auto; max-height: calc(52vh + max(0px, var(--nl-badge, 0px) - var(--kb, 0px))); border-radius: 14px 14px 0 0; border-bottom: 0;
+    padding-bottom: calc(max(12px, var(--nl-badge, 0px) - var(--kb, 0px)) + env(safe-area-inset-bottom, 0px)); gap: 8px; }
   .nb-text { min-height: 5em; }
   body.nb-open main { padding-bottom: 46vh; }
 }
-@media (max-width: 480px) { .nb { padding: 10px 12px; } .nb-head h2 { font-size: 1.05rem; } .nb-close { width: 32px; height: 32px; } .nb-follow { display: none; } }
+@media (max-width: 480px) { .nb { padding: 10px 12px calc(max(10px, var(--nl-badge, 0px) - var(--kb, 0px)) + env(safe-area-inset-bottom, 0px)); } .nb-head h2 { font-size: 1.05rem; } .nb-close { width: 32px; height: 32px; } .nb-follow { display: none; } }
 @media print { .note:not(.open), .note-pin, .note-foot, .note-jump, .notes-panel, .nb, .nb-fab, .rt-tools { display: none !important; } .note-text { height: auto !important; } }"""
 
 NOTES_JS = r"""<script>

@@ -4,7 +4,7 @@ Lees dit bestand voordat je iets aanpast. Het legt in het kort uit waar alles st
 zodat je niet de hele code hoeft door te lezen. Werk het bij in dezelfde wijziging als je de werking,
 de structuur of een afspraak verandert (zie `CLAUDE.md`).
 
-Laatst bijgewerkt: 27-11-2026
+Laatst bijgewerkt: 30-11-2026
 
 ## In één alinea
 
@@ -176,6 +176,12 @@ met een gekleurde bovenrand. Kleuren IR `#0b6f82`/`#63cfe2`, HRM `#9a2d6c`/`#f09
 achtergrond licht `#f3f5f8`, donker `#121b2b`. Eén lettertype: Archivo via Google Fonts, op normale breedte (geen `font-stretch`
 behalve in de codebordjes). Geen monospace en geen hoofdletterlabels. Licht en donker thema.
 Test elke gewijzigde pagina op 1280, 380 en 320 px breed, licht en donker.
+
+**Netlify-badge.** Op het gratis Netlify-abonnement zet Netlify op de live site rechtsonder een badge "Powered by Netlify"
+(ingevoegd script `/.netlify/scripts/hud`, niet in onze code, niet uit te zetten). Alles wat onderin zweeft of plakt, blijft daarom
+minstens `--nl-badge` (66px, in `BAR_CSS` van `sitenav.py`) van de onderkant: knop Notitieblad en terug-naar-boven, het notitieblad,
+het meescrollende notitieveld, de inleverbalk van de weektoetsen en de voettekst. Gebruik `var(--nl-badge, 0px)` bij een nieuw zwevend
+element. Lokaal is de badge er niet: test met een nagebootst blok van 172 x 38 px op 18px van rechts en onder.
 
 ## Vaste afspraken voor inhoud
 
