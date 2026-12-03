@@ -6,7 +6,7 @@ gelijk verdeeld over de onderdelen.
 Optionele bestanden <vak>_eind.py, <vak>_eind2.py, ... bevatten eindtoetsen over alle weken met eigen vragen
 (week 0, versie E, E2, ...; titel en uitleg via EIND_TITEL en EIND_UITLEG). Die vragen komen niet in de
 weektoetsen, de mix of het proeftentamen.
-Gebruik: python3 scripts/build_toetsen.py <ir|hrm|pp> <uitvoerbestand>
+Gebruik: python3 scripts/build_toetsen.py <ir|hrm|pp|fb> <uitvoerbestand>
 """
 import json, os, sys, glob, collections
 
@@ -26,6 +26,10 @@ CONFIG = {
                samenstelling=dict(mc=6, open=2, casus=1),
                proef=dict(titel="Mix over alle weken", mc=12, open=4, casus=2,
                           uitleg="Elke keer een nieuwe trekking uit de vraagbanken van week 1 tot en met 7: modellen herkennen, uitleggen en toepassen op een FM-casus.")),
+    "fb": dict(vak="Facilitaire Bedrijfskunde", prefix="fb_w",
+               samenstelling=dict(mc=4, open=1, casus=1),
+               proef=dict(titel="Mix over alle weken", mc=10, open=3, casus=3,
+                          uitleg="Elke keer een nieuwe trekking uit de vraagbanken van week 1 tot en met 6: het 7S-model en ondernemingsrecht door elkaar. Voor een volledig proeftentamen zijn er de casustoetsen Waalhop en Heidezoom.")),
 }
 EIND = {
     "ir": dict(titel="Eindtoets over alle stof",

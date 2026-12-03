@@ -1,4 +1,4 @@
-"""Bouwt de artikelenlijst per vak: /artikelen/<vak>/ (alleen Inkoop en recht en HRM).
+"""Bouwt de artikelenlijst per vak: /artikelen/<vak>/ (Inkoop en recht, HRM en Facilitaire Bedrijfskunde).
 
 Data: scripts/artikelen/<module>.py met TITEL, LEAD, WETTEN (volgorde van de groepen) en ARTIKELEN (via A(...)).
 Per artikel: nummer, korte titel, inhoud in eigen woorden, de weken waarin het voorkomt (links naar de samenvatting) en
@@ -16,9 +16,12 @@ VAKKEN = {
                          accent=("#0b6f82", "#dff0f3", "#63cfe2", "#123447")),
     "hrm": dict(module="hrm", code="HRM", naam="HRM", weeklabel="Arbeidsrecht les",
                 accent=("#9a2d6c", "#f6e4ef", "#f095c9", "#3a1a3a")),
+    "bedrijfskunde": dict(module="bedrijfskunde", code="FB", naam="Facilitaire Bedrijfskunde", weeklabel="Week",
+                accent=("#3f6b1e", "#e8f0dc", "#a9d47f", "#26331a")),
 }
 AFKORTING = {"BW7": "BW", "BW": "BW", "WAZO": "WAZO", "Awgb": "Awgb", "Gw": "Gw",
-             "Aw1": "Aw", "Aw2": "Aw", "Aw2A": "Aw", "Aw4": "Aw", "EU": ""}
+             "Aw1": "Aw", "Aw2": "Aw", "Aw2A": "Aw", "Aw4": "Aw", "EU": "",
+             "BW2": "BW", "BW3": "BW", "Hnw": "Hnw", "WOR": "WOR", "Hrw": "Hrw", "BVIE": "BVIE"}
 
 def load(name):
     spec = importlib.util.spec_from_file_location(f"artikelen_{name}", os.path.join(SRC, f"{name}.py"))

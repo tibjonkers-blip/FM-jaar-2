@@ -4,12 +4,12 @@ Lees dit bestand voordat je iets aanpast. Het legt in het kort uit waar alles st
 zodat je niet de hele code hoeft door te lezen. Werk het bij in dezelfde wijziging als je de werking,
 de structuur of een afspraak verandert (zie `CLAUDE.md`).
 
-Laatst bijgewerkt: 30-11-2026
+Laatst bijgewerkt: 03-12-2026
 
 ## In één alinea
 
-Statische studiesite voor Facility Management jaar 2, periode 2, met drie vakken: Inkoop en recht (IR),
-HRM en Praktijkproject Business Management (BM), plus twee casustoetsen Facilitaire Bedrijfskunde uit periode 1.
+Statische studiesite voor Facility Management jaar 2, periode 2, met vier vakken: Inkoop en recht (IR),
+HRM, Praktijkproject Business Management (BM) en Facilitaire Bedrijfskunde (FB, herkansing uit periode 1, met de twee casustoetsen).
 Alle inhoud staat als Python-data en Markdown in `scripts/`. Python-bouwscripts maken daar kant-en-klare
 HTML- en JSON-bestanden van in `site/`. Die map staat in de repo en Netlify publiceert hem zoals hij is:
 er draait geen build op Netlify. Elke push naar `main` gaat automatisch live. Voortgang, cijfers en notities staan
@@ -40,10 +40,10 @@ git add -A && git commit -m "..." && git push
 | `scripts/vragen/` | Oefenvragen per vak plus `template.html`, de oefenpagina (vragen én weektoetsen). |
 | `scripts/toetsen/` | Weektoetsen en eindtoetsen per vak per week (`ir_w1.py`, `hrm_eind.py`, ...), helpers in `lib.py`. |
 | `scripts/toelichting/` | Uitleg "Waarom dit klopt" bij open vragen en casusdeelvragen, één bestand per vak. |
-| `scripts/begrippen/` | Begrippenlijsten per vak (`inkoop_recht.py`, `hrm.py`, `praktijkproject.py`), helper `b()` in `begrip.py`. |
+| `scripts/begrippen/` | Begrippenlijsten per vak (`inkoop_recht.py`, `hrm.py`, `praktijkproject.py`, `bedrijfskunde.py`), helper `b()` in `begrip.py`. |
 | `scripts/samenvattingen/<vak>/` | Samenvattingen als Markdown (`overzicht.md`, `week-1.md` t/m `week-7.md`), export van de Claude-documenten. |
-| `scripts/artikelen/` | Wetsartikelen per vak (`hrm.py`, `inkoop_recht.py`): per artikel nummer, titel, inhoud, weken en eventueel een "let op". |
-| `scripts/figuren/` | Figuren in de samenvattingen: componenten in `lib.py`, per vak een lijst `FIGUREN`. |
+| `scripts/artikelen/` | Wetsartikelen per vak (`hrm.py`, `inkoop_recht.py`, `bedrijfskunde.py`): per artikel nummer, titel, inhoud, weken en eventueel een "let op". |
+| `scripts/figuren/` | Figuren in de samenvattingen: componenten in `lib.py`, per vak een lijst `FIGUREN` (bestand mag ontbreken, zoals bij FB). |
 | `scripts/bedrijfskunde/` | Casustoetsen Waalhop en Heidezoom: gedeelde motor (`app.js`, `markup.html`, `style.css`) en per toets een databestand (`waalhop.js`, `heidezoom.js`). |
 | `scripts/samenvattingen/notitie-sleutels.json` | Alle les-ids die ooit een notitieveld hadden (door de bouw bijgehouden, zie "Eigen notities"). |
 | `netlify/functions/notities.mjs` | De online opslag van de eigen notities (Netlify Function + Netlify Blobs). |
@@ -53,23 +53,23 @@ git add -A && git commit -m "..." && git push
 | URL | Gemaakt door | Bron |
 |---|---|---|
 | `/` | `build_home.py` | aantallen uit de gebouwde `vragen.json`/`toetsen.json`; maakt ook `favicon.svg` |
-| `/<vak>/` (`inkoop-recht`, `hrm`, `praktijkproject`) | `build_site.py` | `scripts/vragen/template.html` + `vragen.json` + `toetsen.json` |
+| `/<vak>/` (`inkoop-recht`, `hrm`, `praktijkproject`, `bedrijfskunde`) | `build_site.py` | `scripts/vragen/template.html` + `vragen.json` + `toetsen.json` |
 | `/samenvattingen/<vak>/` | `build_samenvattingen.py` | `scripts/samenvattingen/<vak>/*.md` + `scripts/figuren/<vak>.py` |
 | `/begrippen/<vak>/` | `build_begrippen.py` | `scripts/begrippen/<vak>.py` + lessen uit de gebouwde `vragen.json` |
-| `/artikelen/<vak>/` (alleen `inkoop-recht` en `hrm`) | `build_artikelen.py` | `scripts/artikelen/<vak>.py` |
-| `/bedrijfskunde/<toets>/` | `build_bedrijfskunde.py` | `scripts/bedrijfskunde/` |
+| `/artikelen/<vak>/` (`inkoop-recht`, `hrm`, `bedrijfskunde`) | `build_artikelen.py` | `scripts/artikelen/<vak>.py` |
+| `/bedrijfskunde/<toets>/` (casustoetsen, tabblad van FB) | `build_bedrijfskunde.py` | `scripts/bedrijfskunde/` |
 | `/api/notities?vak=<vak>` | `netlify/functions/notities.mjs` | Netlify Blobs, store `notities` (GET en PUT, alleen met wachtwoordsleutel) |
 
 Deeplinks: `/<vak>/#oefenen-wN`, `/<vak>/#toetsen-wN`, `/samenvattingen/<vak>/#week-N`, `/begrippen/<vak>/#lijst`, `#kaarten-wN`, `#dictee-wN`,
 `/artikelen/<vak>/#wN` (weekfilter).
-BM heet in de code `praktijkproject` (map, slug) en `pp` (toetsen).
+BM heet in de code `praktijkproject` (map, slug) en `pp` (toetsen); FB heet `bedrijfskunde` (slug) en `fb` (toetsen, `fb_wN.py`).
 
 ## Bouwvolgorde (`build_site.py`)
 
 Per vak (instellingen in `VAKKEN` bovenin `build_site.py`: kleuren, titels, `LS_KEY`, tentamenregel):
 1. `template.html` invullen (alle `__NAAM__`-plekken; de bouw stopt als er een overblijft) → `site/<vak>/index.html`.
-2. Vraaggenerator draaien (`vragen_inkoop.py`, `vragen_hrm.py`, `vragen_pp.py`) → `site/<vak>/vragen.json`.
-3. `build_toetsen.py <ir|hrm|pp>` → `site/<vak>/toetsen.json`.
+2. Vraaggenerator draaien (`vragen_inkoop.py`, `vragen_hrm.py`, `vragen_pp.py`, `vragen_fb.py`) → `site/<vak>/vragen.json`.
+3. `build_toetsen.py <ir|hrm|pp|fb>` → `site/<vak>/toetsen.json`.
 4. `add_toelichting.py` zet de uitleg uit `scripts/toelichting/` in beide JSON-bestanden.
 
 Daarna: `build_bedrijfskunde.py`, `build_begrippen.py`, `build_samenvattingen.py` (leest de gebouwde JSON en de begrippen voor de knoppen
@@ -80,7 +80,7 @@ onder elke week), `build_artikelen.py` en als laatste `build_home.py`.
 **Oefenvragen** (`scripts/vragen/`). Elke generator heeft een lijst `lessen` (id, week, onderdeel, titel) en `V` met vragen
 via `mc(id, les, tag, vraag, opties, juist, uitleg)` en `open_(id, les, tag, vraag, model, punten)`. Extra bestanden worden
 met `exec` ingelezen en vullen dezelfde lijsten aan: IR `inkoop_w27.py` + `inkoop_extra*.py`, HRM `hrm_w27.py` + `hrm_extra*.py`,
-BM `pp_oefen_*.py`. Ids moeten uniek zijn (assert).
+BM `pp_oefen_*.py`, FB `fb_oefen_*.py`. Ids moeten uniek zijn (assert).
 
 **Weektoetsen** (`scripts/toetsen/<vak>_wN.py`). Helpers `mc()`, `op()` (open) en `cs()` (casus met deelvragen) uit `lib.py`.
 Per week drie keer de samenstelling uit `CONFIG` in `build_toetsen.py`; het script verdeelt alles over vaste versies A, B en C.
@@ -114,7 +114,9 @@ wordt vanzelf een lijstje. Alleen artikelen uit de samenvattingen, slides en het
 antwoordmodel en wet. Welke vakken een tabblad Wetsartikelen krijgen, staat in `ARTIKELEN` in `sitenav.py`.
 
 **Casustoetsen bedrijfskunde**: een nieuwe toets = nieuw databestand met `TOPICS`, `CASES`, `QUESTIONS` en een regel in `TOETSEN`
-in `build_bedrijfskunde.py` (plus `CASUS` in `sitenav.py`).
+in `build_bedrijfskunde.py` (plus `CASUS` in `sitenav.py`). Ze horen bij het vak in `CASUS_VAK` (`bedrijfskunde`): dat vak krijgt
+het tabblad Casustoetsen en de toetsen staan in de menukolom van dat vak. FB heeft geen Claude-document (`CLAUDE_DOC` leeg), dus
+geen knop "Claude-document" op de samenvatting.
 
 ## Gedrag in de browser
 
@@ -129,8 +131,9 @@ in `build_bedrijfskunde.py` (plus `CASUS` in `sitenav.py`).
 - **Casustoetsen**: `app.js` bewaart antwoorden in `localStorage` (sleutel per toets in `TOETSEN`), zelf nakijken met rubric.
 - **Navigatie**: elke pagina krijgt uit `sitenav.py` de balk (`bar`), het kruimelpad (`crumbs`, niet op de startpagina), de tabs (`tabs`)
   en de voettekst met alle onderdelen (`footer`), met `root` als relatief pad naar de startpagina. Een nieuwe pagina gebruikt die vier ook.
-  Tabs per vak: Samenvatting, Begrippen, Oefenen, Weektoetsen (BM ook Casustoetsen, IR en HRM ook Wetsartikelen). Passen ze op een smal scherm niet,
+  Tabs per vak: Samenvatting, Begrippen, Oefenen, Weektoetsen (IR, HRM en FB ook Wetsartikelen, FB ook Casustoetsen). Passen ze op een smal scherm niet,
   dan schuift de tabrij zijwaarts en zet `BAR_JS` het huidige tabblad in beeld (de pagina zelf schuift nooit opzij).
+  Onder 360 px toont de balk bij Home alleen het huisje, zodat vier vakbordjes en Menu op 320 px passen.
 - **`localStorage` lezen**: `lsGet` in `template.html` en de lader in `bedrijfskunde/app.js` controleren het type van een bewaarde
   waarde en vallen terug op de standaardwaarde. Houd dat patroon aan bij nieuwe sleutels.
 
@@ -161,7 +164,7 @@ eerst in de CSP**, anders blokkeert de browser hem. De samenvattingen laten alle
 - **Synchroniseren**: wie een apparaat koppelt, slaat in `localStorage` `fm-notities-sync` een sleutel op
   (sha-256 van `"fm-notities:" + wachtwoord`, nooit het wachtwoord zelf); die geldt voor alle vakken. De browser praat met
   `/api/notities` (`connect-src 'self'` in de CSP). De functie controleert de sleutel tegen de Netlify-omgevingsvariabele
-  `NOTITIES_WACHTWOORD` (minstens 12 tekens, anders 503) en bewaart per vak één JSON in Netlify Blobs (strong consistency,
+  `NOTITIES_WACHTWOORD` (minstens 12 tekens, anders 503) en bewaart per vak (alleen de vakken in `VAKKEN` van `notities.mjs`; een nieuw vak daar toevoegen) één JSON in Netlify Blobs (strong consistency,
   schrijven alleen met ETag-voorwaarde). Elke notitie krijgt online een versie `v`; een apparaat mag alleen schrijven met de
   versie die het kende (`b`), anders voegt de browser beide teksten samen. Er gaat dus geen tekst verloren. Rate limit:
   90 verzoeken per minuut per IP (in `config` van de functie). Een gewijzigde `NOTITIES_WACHTWOORD` werkt pas na een nieuwe deploy.
@@ -169,10 +172,10 @@ eerst in de CSP**, anders blokkeert de browser hem. De samenvattingen laten alle
 ## Vormgeving
 
 Rustig en zakelijk. Navy balk bovenaan (op elke pagina even breed: `BREEDTE` in `sitenav.py`), daaronder een lichte kop
-met een streep in de vakkleur, kruimelpad, gekleurd codebordje (IR/HRM/BM) en onderstreepte tabbladen. De kop- en tabstijl
+met een streep in de vakkleur, kruimelpad, gekleurd codebordje (IR/HRM/BM/FB) en onderstreepte tabbladen. De kop- en tabstijl
 staat alleen in `TABS_CSS` van `sitenav.py` en gebruikt de tokens van de pagina (`--accent`, `--ink`, `--sheet`/`--surface`, ...);
-pagina's zetten zelf alleen de breedte van `.band-in`. Startpagina: lichte kop met de drie vakkleuren als streep, witte vakkaarten
-met een gekleurde bovenrand. Kleuren IR `#0b6f82`/`#63cfe2`, HRM `#9a2d6c`/`#f095c9`, BM `#9a520a`/`#f5b65e`, balk navy `#1d2b4f`,
+pagina's zetten zelf alleen de breedte van `.band-in`. Startpagina: lichte kop met de vier vakkleuren als streep, witte vakkaarten
+met een gekleurde bovenrand. Kleuren IR `#0b6f82`/`#63cfe2`, HRM `#9a2d6c`/`#f095c9`, BM `#9a520a`/`#f5b65e`, FB `#3f6b1e`/`#a9d47f`, balk navy `#1d2b4f`,
 achtergrond licht `#f3f5f8`, donker `#121b2b`. Eén lettertype: Archivo via Google Fonts, op normale breedte (geen `font-stretch`
 behalve in de codebordjes). Geen monospace en geen hoofdletterlabels. Licht en donker thema.
 Test elke gewijzigde pagina op 1280, 380 en 320 px breed, licht en donker.

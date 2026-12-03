@@ -1,0 +1,2093 @@
+{
+ "vak": "Facilitaire Bedrijfskunde",
+ "samenstelling": {
+  "mc": 4,
+  "open": 1,
+  "casus": 1
+ },
+ "proef": {
+  "titel": "Mix over alle weken",
+  "mc": 10,
+  "open": 3,
+  "casus": 3,
+  "uitleg": "Elke keer een nieuwe trekking uit de vraagbanken van week 1 tot en met 6: het 7S-model en ondernemingsrecht door elkaar. Voor een volledig proeftentamen zijn er de casustoetsen Waalhop en Heidezoom."
+ },
+ "weken": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "items": [
+  {
+   "id": "fb1-m01",
+   "week": 1,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Wat is een organisatie volgens de les?",
+   "opties": [
+    "Een doelgericht samenwerkingsverband dat blijvend is",
+    "Een bedrijf dat winst maakt voor zijn eigenaren",
+    "Een groep mensen die toevallig op dezelfde plek werkt",
+    "Een rechtspersoon die is ingeschreven bij de KvK"
+   ],
+   "juist": 0,
+   "uitleg": "Een organisatie is een doelgericht, blijvend samenwerkingsverband. Een bedrijf en een onderneming zijn bijzondere soorten organisaties.",
+   "versie": "A"
+  },
+  {
+   "id": "fb1-m02",
+   "week": 1,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Welke stroming in de organisatiekunde ontdekte dat sociale relaties en motivatie belangrijk zijn voor prestaties?",
+   "opties": [
+    "Scientific Management",
+    "De systeemtheorie",
+    "De industriële revolutie",
+    "De Human Relations-benadering"
+   ],
+   "juist": 3,
+   "uitleg": "De Human Relations-benadering (1935-1955) was een reactie op de te technische aanpak van Scientific Management: werknemers zijn meer dan radertjes.",
+   "versie": "B"
+  },
+  {
+   "id": "fb1-m03",
+   "week": 1,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Welke stroming ziet de organisatie als een samenhangend geheel waarin interne en externe factoren meetellen?",
+   "opties": [
+    "Scientific Management",
+    "Human Relations",
+    "Systeemtheorie",
+    "Lopende-bandproductie"
+   ],
+   "juist": 2,
+   "uitleg": "De systeemtheorie (1955-2000) kijkt naar het geheel. Het 7S-model sluit daarbij aan: alle factoren hangen samen.",
+   "versie": "C"
+  },
+  {
+   "id": "fb1-m04",
+   "week": 1,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Welke rol speelt de bank in het economisch kringloopmodel?",
+   "opties": [
+    "Ze int belastingen en betaalt uitkeringen en subsidies aan burgers",
+    "Ze neemt spaargeld aan en geeft leningen",
+    "Ze levert de productiefactor arbeid aan bedrijven",
+    "Ze maakt goederen en diensten en verkoopt die aan consumenten"
+   ],
+   "juist": 1,
+   "uitleg": "Banken nemen spaargeld aan van consumenten en producenten en geven leningen en investeringen, zodat geld blijft stromen. Belastingen en uitkeringen zijn de rol van de overheid.",
+   "versie": "A"
+  },
+  {
+   "id": "fb1-m05",
+   "week": 1,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Op welk planningsniveau valt 'het rooster van de schoonmakers voor volgende week maken'?",
+   "opties": [
+    "Operationeel",
+    "Strategisch",
+    "Tactisch",
+    "Normatief"
+   ],
+   "juist": 0,
+   "uitleg": "Operationele planning gaat over de korte termijn en de dagelijkse uitvoering. Tactisch is de middellange termijn (bijvoorbeeld een jaarplan per afdeling), strategisch de lange termijn en de koers van de hele organisatie.",
+   "versie": "B"
+  },
+  {
+   "id": "fb1-m06",
+   "week": 1,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Een hotel heeft een sterk merk (sterkte), maar er komen steeds meer goedkope alternatieven via verhuurplatforms (bedreiging). Welke strategische richting hoort bij deze combinatie in de confrontatiematrix?",
+   "opties": [
+    "Aanvallen",
+    "Versterken",
+    "Terugtrekken",
+    "Verdedigen"
+   ],
+   "juist": 3,
+   "uitleg": "Sterkte plus bedreiging: verdedigen. Je zet je sterkte in om de bedreiging af te weren, bijvoorbeeld door het merk en de service extra te benadrukken.",
+   "versie": "C"
+  },
+  {
+   "id": "fb1-m07",
+   "week": 1,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Welke kracht uit het vijfkrachtenmodel beschrijf je met: 'thuiswerken vervangt een deel van de vraag naar kantoorwerkplekken'?",
+   "opties": [
+    "Macht van de leveranciers",
+    "Dreiging van nieuwe toetreders",
+    "Dreiging van substituten",
+    "Onderlinge concurrentie"
+   ],
+   "juist": 2,
+   "uitleg": "Een substituut is een ander product of andere dienst die in dezelfde behoefte voorziet. De thuiswerkplek vervangt (deels) de kantoorwerkplek.",
+   "versie": "A"
+  },
+  {
+   "id": "fb1-m08",
+   "week": 1,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Een organisatie verwacht met het huidige beleid in 2028 een omzet van 8 miljoen, terwijl de doelstelling 10 miljoen is. Hoe heet het verschil?",
+   "opties": [
+    "De confrontatiematrix",
+    "De strategische kloof",
+    "De prognose",
+    "De marktgroei"
+   ],
+   "juist": 1,
+   "uitleg": "De strategische kloof is het verschil tussen wat de organisatie wil bereiken en wat ze verwacht te bereiken als ze niets verandert. De prognose is de verwachting zelf.",
+   "versie": "B"
+  },
+  {
+   "id": "fb1-m09",
+   "week": 1,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Een cateraar die al bedrijfsrestaurants runt, gaat in dezelfde markt ook vergadercatering en vending aanbieden. Welke groeistrategie van Ansoff is dit?",
+   "opties": [
+    "Productontwikkeling",
+    "Marktpenetratie",
+    "Marktontwikkeling",
+    "Diversificatie"
+   ],
+   "juist": 0,
+   "uitleg": "Nieuwe producten voor de bestaande markt (dezelfde klanten): productontwikkeling.",
+   "versie": "C"
+  },
+  {
+   "id": "fb1-m10",
+   "week": 1,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Een facilitair dienstverlener is de nummer twee in de markt en valt de marktleider aan op de zwakke plekken, zoals regio's waar die weinig actief is. Welke marktpositie volgens Kotler hoort hierbij?",
+   "opties": [
+    "Marktleider",
+    "Marktvolger",
+    "Nichespeler",
+    "Marktuitdager"
+   ],
+   "juist": 3,
+   "uitleg": "De marktuitdager is nummer twee of drie en wil marktleider worden, onder meer met een flankaanval op zwakke plekken van de leider.",
+   "versie": "A"
+  },
+  {
+   "id": "fb1-m11",
+   "week": 1,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Een facilitair dienstverlener biedt elke klant een volledig op maat gemaakt servicepakket en een vaste accountmanager. Welke waardestrategie hoort hierbij?",
+   "opties": [
+    "Operational excellence",
+    "Product leadership",
+    "Customer intimacy",
+    "Kostenleiderschap"
+   ],
+   "juist": 2,
+   "uitleg": "Customer intimacy: de beste totaaloplossing door de klant goed te kennen en maatwerk te leveren.",
+   "versie": "B"
+  },
+  {
+   "id": "fb1-m12",
+   "week": 1,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Een organisatie wil haar productportfolio analyseren op marktaandeel en marktgroei. Welk model gebruik je?",
+   "opties": [
+    "DESTEP",
+    "Het BCG-model",
+    "Het vijfkrachtenmodel",
+    "De waardeketen van Porter"
+   ],
+   "juist": 1,
+   "uitleg": "Het BCG-model zet producten uit op relatief marktaandeel en marktgroei: stars, cash cows, question marks en dogs. Het hoort bij de interne analyse op microniveau.",
+   "versie": "C"
+  },
+  {
+   "id": "fb1-o1",
+   "week": 1,
+   "onderdeel": "Bedrijfskunde",
+   "type": "open",
+   "vraag": "Leg uit wat het verschil is tussen een missie en een visie, en formuleer voor een facilitaire afdeling van een ziekenhuis van elk een voorbeeld.",
+   "modelantwoord": "De missie beschrijft het bestaansrecht: waarom de organisatie (of afdeling) er is en wat ze doet, voor wie. De visie is het toekomstbeeld: waar wil ze over een aantal jaar staan en hoe ziet ze de omgeving veranderen. Missie, bijvoorbeeld: 'Wij zorgen voor een veilige, schone en gastvrije omgeving waarin patiënten kunnen herstellen en medewerkers goed kunnen werken.' Visie, bijvoorbeeld: 'In 2030 is ons facilitair bedrijf CO2-neutraal en ervaren patiënten onze dienstverlening als onderdeel van hun zorg.' Uit de missie en visie volgen de doelstellingen.",
+   "punten": [
+    "Missie juist uitgelegd (bestaansrecht)",
+    "Visie juist uitgelegd (toekomstbeeld)",
+    "Passende voorbeeldmissie",
+    "Passende voorbeeldvisie"
+   ],
+   "versie": "A",
+   "toelichting": "Missie en visie worden vaak door elkaar gehaald. Het verschil zit in de tijd: de missie gaat over nu (waarom bestaan we, wat doen we), de visie over de toekomst (waar willen we naartoe). Door voor een ziekenhuis een voorbeeld te geven, laat je zien dat je het verschil kunt toepassen. Uit beide volgen de doelstellingen, het vertrekpunt van de strategische planning."
+  },
+  {
+   "id": "fb1-o2",
+   "week": 1,
+   "onderdeel": "Bedrijfskunde",
+   "type": "open",
+   "vraag": "Een universiteit krijgt de komende jaren te maken met minder Nederlandse studenten, meer online onderwijs en strengere duurzaamheidseisen voor gebouwen. Breng deze ontwikkelingen onder in DESTEP en leg uit wat ze betekenen voor de facilitaire afdeling.",
+   "modelantwoord": "Demografisch: minder Nederlandse studenten (lagere instroom, minder ruimtebehoefte). Technologisch: meer online onderwijs (minder vraag naar collegezalen, meer vraag naar studieplekken met goede techniek en wifi). Ecologisch: strengere duurzaamheidseisen voor gebouwen (verduurzamen, energielabels). Eventueel politiek-juridisch voor de eisen zelf. Gevolgen voor FM: herijken van de huisvesting (minder of andere ruimtes), investeren in hybride onderwijsruimtes en duurzaamheid, en kosten van leegstand voorkomen. DESTEP gaat over de macro-omgeving: de organisatie kan de factoren niet beïnvloeden, wel erop inspelen.",
+   "punten": [
+    "Ontwikkelingen juist ingedeeld in DESTEP",
+    "Gevolgen voor FM per ontwikkeling",
+    "Macro-omgeving en inspelen erop benoemd"
+   ],
+   "versie": "B",
+   "toelichting": "DESTEP is een kapstok voor de macro-omgeving: ontwikkelingen waar de organisatie geen invloed op heeft. Het indelen is maar de helft van het antwoord. Een sterke analyse zegt ook wat elke ontwikkeling betekent, hier voor de huisvesting en dienstverlening van de facilitaire afdeling. Zo maak je van een opsomming een bruikbare analyse."
+  },
+  {
+   "id": "fb1-o3",
+   "week": 1,
+   "onderdeel": "Bedrijfskunde",
+   "type": "open",
+   "vraag": "Leg uit wat een blauwe en een rode oceaan zijn, en geef een facilitair voorbeeld van een organisatie die een blauwe oceaan probeert te creëren.",
+   "modelantwoord": "In een rode oceaan concurreren organisaties in een bestaande markt om dezelfde klanten, vaak op prijs; de concurrentie is bloedig. In een blauwe oceaan creëert een organisatie nieuwe vraag in een markt waar nog geen concurrentie is, waardoor concurrentie irrelevant wordt (Kim en Mauborgne). Facilitair voorbeeld: een dienstverlener die niet meer losse schoonmaak verkoopt, maar een abonnement op 'gezonde werkplekken' met sensoren, luchtkwaliteit en hygiëne als één dienst, waar nog geen aanbieders voor zijn. Een kritische kanttekening: een blauwe oceaan wordt na verloop van tijd rood, omdat anderen het idee kopiëren.",
+   "punten": [
+    "Rode oceaan juist uitgelegd",
+    "Blauwe oceaan juist uitgelegd",
+    "Facilitair voorbeeld dat nieuwe vraag creëert"
+   ],
+   "versie": "C",
+   "toelichting": "Kim en Mauborgne onderscheiden twee soorten markten. In een rode oceaan is de concurrentie hevig en wordt vaak op prijs gestreden. In een blauwe oceaan maak je nieuwe vraag, zodat er (nog) geen concurrenten zijn. Een facilitair voorbeeld laat zien dat je dat kunt vertalen naar de praktijk. De kanttekening dat een blauwe oceaan rood wordt, laat zien dat je kritisch kijkt."
+  },
+  {
+   "id": "fb1-c1",
+   "week": 1,
+   "onderdeel": "Bedrijfskunde",
+   "type": "casus",
+   "titel": "Cateraar De Smulpot",
+   "casus": "De Smulpot (fictief) is een regionale cateraar met 40 bedrijfsrestaurants bij kantoren. Sinds de coronacrisis werken veel kantoormedewerkers twee of drie dagen thuis, waardoor de omzet per restaurant met 30% is gedaald. Twee grote landelijke cateraars proberen klanten van De Smulpot over te nemen met lagere prijzen. Tegelijk zien zorginstellingen in de regio een groeiende behoefte aan maaltijden voor ouderen die thuis wonen. De Smulpot heeft een eigen centrale keuken met veel capaciteit en staat bekend om verse, lokale producten. Het personeel is loyaal, maar de ICT is verouderd: bestellingen gaan nog per telefoon en e-mail.",
+   "subvragen": [
+    {
+     "vraag": "Maak een SWOT-analyse van De Smulpot met minstens één punt per kwadrant, gebaseerd op de casus.",
+     "modelantwoord": "Sterktes: eigen centrale keuken met capaciteit, goede naam met verse en lokale producten, loyaal personeel. Zwaktes: verouderde ICT (bestellen per telefoon en e-mail), afhankelijkheid van kantoorrestaurants. Kansen: groeiende vraag naar maaltijden voor thuiswonende ouderen bij zorginstellingen. Bedreigingen: thuiswerken (minder gasten, omzet -30%), concurrentie van landelijke cateraars met lagere prijzen.",
+     "punten": [
+      "Sterktes uit de casus",
+      "Zwaktes uit de casus",
+      "Kansen uit de casus",
+      "Bedreigingen uit de casus"
+     ],
+     "toelichting": "Een SWOT verdeelt de feiten uit de casus in interne punten (sterktes en zwaktes) en externe punten (kansen en bedreigingen). Het verschil is belangrijk: de organisatie heeft invloed op haar eigen sterktes en zwaktes, maar niet op de omgeving. Thuiswerken en concurrentie komen van buiten, de keuken en de ICT zijn van De Smulpot zelf. Elk punt moet uit de casus komen."
+    },
+    {
+     "vraag": "Kies met de groeistrategieën van Ansoff een strategie voor De Smulpot en onderbouw je keuze met de SWOT.",
+     "modelantwoord": "Marktontwikkeling: het bestaande product (verse maaltijden uit de centrale keuken) in een nieuwe markt (zorginstellingen en thuiswonende ouderen). Onderbouwing: de sterkte (centrale keuken met capaciteit, verse en lokale producten) wordt ingezet om de kans (groeiende zorgvraag) te benutten; dat is het aanvallende kwadrant van de confrontatiematrix. Zo vermindert De Smulpot de afhankelijkheid van kantoren (bedreiging thuiswerken). Andere keuzes zijn goed als ze consistent worden onderbouwd, bijvoorbeeld productontwikkeling (afhaalmaaltijden voor thuiswerkers).",
+     "punten": [
+      "Juiste Ansoff-strategie benoemd",
+      "Onderbouwing met sterkte en kans",
+      "Logische koppeling aan de casus"
+     ],
+     "toelichting": "Een strategiekeuze moet volgen uit de analyse. De Smulpot heeft een sterkte (centrale keuken) die precies past bij een kans (zorgvraag). Dat is het aanvallende kwadrant van de confrontatiematrix. Met Ansoff benoem je de richting: een bestaand product in een nieuwe markt is marktontwikkeling. Door de keuze te koppelen aan de SWOT, laat je zien waarom deze strategie logisch is."
+    },
+    {
+     "vraag": "Welke concurrentiestrategie van Porter raad je De Smulpot aan tegenover de landelijke cateraars? Leg uit waarom kostenleiderschap minder logisch is.",
+     "modelantwoord": "Differentiatie (of focus met differentiatie op de regio): De Smulpot onderscheidt zich met verse, lokale producten en een persoonlijke, regionale aanpak, waar klanten meer voor willen betalen. Kostenleiderschap is minder logisch omdat de landelijke cateraars door schaalgrootte goedkoper kunnen werken en De Smulpot met verouderde ICT geen kostenvoordeel heeft. Concurreren op prijs zou een rode oceaan zijn die De Smulpot waarschijnlijk verliest.",
+     "punten": [
+      "Differentiatie of focus gekozen",
+      "Onderbouwing met de onderscheidende sterkte",
+      "Uitleg waarom kostenleiderschap niet past"
+     ],
+     "toelichting": "Porter vraagt een duidelijke keuze. De landelijke cateraars zijn groot en kunnen goedkoper werken, dus op prijs concurreren is voor De Smulpot een verloren strijd. De sterkte van De Smulpot zit in versheid en lokale producten, en daar betalen klanten meer voor. Daarom past differentiatie. Wie kostenleiderschap kiest, negeert de feiten uit de casus."
+    }
+   ],
+   "versie": "A"
+  },
+  {
+   "id": "fb1-c2",
+   "week": 1,
+   "onderdeel": "Bedrijfskunde",
+   "type": "casus",
+   "titel": "Het 7S-model bij Hogeschool Rijnstad",
+   "casus": "Hogeschool Rijnstad (fictief) wil in vijf jaar 'de meest studentgerichte hogeschool van Nederland' worden. De facilitaire dienst werkt nog met een streng hiërarchische structuur: elke aanvraag van een opleiding moet via drie lagen worden goedgekeurd. Medewerkers van de servicedesk zeggen dat ze 'niets zelf mogen beslissen'. Het reserveringssysteem voor lokalen is 15 jaar oud. Het hoofd Facilitair stuurt vooral op kosten en regels. Uit een enquête blijkt dat studenten de dienstverlening een 5,8 geven.",
+   "subvragen": [
+    {
+     "vraag": "Welke S'en uit het 7S-model herken je in de casus? Noem er minstens vier, met het bijbehorende casusfeit.",
+     "modelantwoord": "Strategy: de ambitie om de meest studentgerichte hogeschool te worden. Structure: streng hiërarchisch, aanvragen via drie lagen (centralisatie). Systems: verouderd reserveringssysteem van 15 jaar oud. Style: het hoofd stuurt op kosten en regels. Staff of Skills: servicedeskmedewerkers mogen niets zelf beslissen, dus hun vaardigheden worden niet benut. Shared values: een regelgerichte cultuur die niet past bij studentgerichtheid.",
+     "punten": [
+      "Vier S'en juist benoemd",
+      "Bij elke S een juist casusfeit"
+     ],
+     "toelichting": "Bij een 7S-analyse koppel je elk casusfeit aan de S waar het over gaat. De ambitie is strategie, de goedkeuringslagen zijn structuur, het oude reserveringssysteem is een systeem en de manier van sturen is stijl. Door bij elke S een feit te noemen, laat je zien dat je het model toepast en niet alleen opsomt."
+    },
+    {
+     "vraag": "Leg met het 7S-model uit waarom de strategie waarschijnlijk niet slaagt, en geef twee aanbevelingen.",
+     "modelantwoord": "Het 7S-model laat zien dat de S'en op elkaar afgestemd moeten zijn. De strategie (studentgericht) botst met de structuur (centralisatie en drie goedkeuringslagen), de systemen (oud reserveringssysteem), de stijl (sturen op kosten en regels) en de cultuur. Daardoor kan de servicedesk studenten niet snel helpen, wat blijkt uit de 5,8. Aanbevelingen: decentraliseren en medewerkers van de servicedesk bevoegdheden geven om zelf te beslissen (structure en style), en een nieuw, gebruiksvriendelijk reserveringssysteem invoeren (systems). Ook een participatieve stijl en cultuurverandering naar klantgerichtheid passen.",
+     "punten": [
+      "Samenhang tussen de S'en als verklaring",
+      "Concrete botsing tussen strategie en andere S'en",
+      "Twee aanbevelingen die volgen uit de analyse"
+     ],
+     "toelichting": "De kern van het 7S-model is dat de S'en op elkaar afgestemd moeten zijn. Een studentgerichte strategie werkt niet als de structuur alles centraal houdt en de stijl op regels stuurt: de servicedesk kan studenten dan niet snel helpen. Dat zie je terug in de lage waardering. De aanbevelingen moeten de botsing oplossen, en daarom richten ze zich op structuur, stijl en systemen."
+    }
+   ],
+   "versie": "B"
+  },
+  {
+   "id": "fb1-c3",
+   "week": 1,
+   "onderdeel": "Bedrijfskunde",
+   "type": "casus",
+   "titel": "Schoonmaakbedrijf Glans",
+   "casus": "Schoonmaakbedrijf Glans (fictief) heeft vier diensten: kantoorschoonmaak (groot aandeel in een krimpende markt), glasbewassing (klein aandeel, markt groeit nauwelijks), ziekenhuisschoonmaak (klein aandeel in een snel groeiende markt) en desinfectie na besmettingen (groot aandeel in een snel groeiende markt). De directie wil weten in welke diensten ze moet investeren.",
+   "subvragen": [
+    {
+     "vraag": "Plaats de vier diensten in het BCG-model.",
+     "modelantwoord": "Kantoorschoonmaak: hoog marktaandeel, lage groei: cash cow. Glasbewassing: laag aandeel, lage groei: dog. Ziekenhuisschoonmaak: laag aandeel, hoge groei: question mark. Desinfectie: hoog aandeel, hoge groei: star.",
+     "punten": [
+      "Cash cow en dog juist",
+      "Question mark en star juist"
+     ],
+     "toelichting": "Het BCG-model gebruikt twee assen: het relatieve marktaandeel en de groei van de markt. Door elke dienst op beide assen te plaatsen, vind je het kwadrant. Een groot aandeel in een groeimarkt is een star, een klein aandeel in een krimpende markt een dog. Lees de casus precies, want de woorden 'groot', 'klein', 'groeit' en 'krimpt' bepalen het antwoord."
+    },
+    {
+     "vraag": "Geef op basis van het BCG-model een advies aan de directie per dienst.",
+     "modelantwoord": "Kantoorschoonmaak (cash cow): melken, de opbrengst gebruiken om te investeren in groei. Desinfectie (star): investeren om de sterke positie in de groeimarkt vast te houden. Ziekenhuisschoonmaak (question mark): kiezen; investeren om marktaandeel te winnen (zodat het een star wordt) of stoppen. Gezien de groeiende markt en de ervaring met desinfectie ligt investeren voor de hand. Glasbewassing (dog): afbouwen of afstoten, tenzij het nodig is als aanvulling op het totaalpakket voor klanten.",
+     "punten": [
+      "Cash cow en star juist geadviseerd",
+      "Question mark: keuze investeren of stoppen",
+      "Dog: afstoten of kritisch bekijken, met onderbouwing"
+     ],
+     "toelichting": "Elk kwadrant van het BCG-model heeft een eigen strategie. Cash cows leveren geld op, dat je investeert in stars en kansrijke question marks. Bij een question mark moet je kiezen, omdat die veel geld kost zonder zekerheid. Een dog levert weinig op. Een sterk antwoord laat zien dat het geld van de cash cow de groei van de andere diensten betaalt."
+    }
+   ],
+   "versie": "C"
+  },
+  {
+   "id": "fb2-m01",
+   "week": 2,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Een vliegmaatschappij onderzoekt staanplaatsen in het vliegtuig om de tarieven laag te houden. Welke concurrentiestrategie van Porter past hierbij?",
+   "opties": [
+    "Kostenleiderschap",
+    "Differentiatie",
+    "Focus op een niche",
+    "Productontwikkeling"
+   ],
+   "juist": 0,
+   "uitleg": "Dit is het voorbeeld uit het werkcollege: met staanplaatsen de kosten per passagier verlagen om de laagste prijs te kunnen bieden, dus kostenleiderschap.",
+   "versie": "A"
+  },
+  {
+   "id": "fb2-m02",
+   "week": 2,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Welke combinatie hoort bij een star in het BCG-model?",
+   "opties": [
+    "Laag marktaandeel, lage marktgroei",
+    "Hoog marktaandeel, lage marktgroei",
+    "Laag marktaandeel, hoge marktgroei",
+    "Hoog marktaandeel, hoge marktgroei"
+   ],
+   "juist": 3,
+   "uitleg": "Een star heeft een hoog relatief marktaandeel in een snel groeiende markt. Er is veel omzet en groeipotentieel, maar ook investering nodig.",
+   "versie": "B"
+  },
+  {
+   "id": "fb2-m03",
+   "week": 2,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Wat is volgens de les het verschil tussen verticale en horizontale arbeidsverdeling?",
+   "opties": [
+    "Verticaal: primaire processen; horizontaal: ondersteunende processen",
+    "Verticaal: indeling naar product; horizontaal: indeling naar regio",
+    "Verticaal: over lagen; horizontaal: over taken op hetzelfde niveau",
+    "Geen verschil: het zijn twee woorden voor specialisatie"
+   ],
+   "juist": 2,
+   "uitleg": "Verticale arbeidsverdeling scheidt leidinggevend en uitvoerend werk (lagen). Horizontale arbeidsverdeling verdeelt het werk over afdelingen en functies op hetzelfde niveau.",
+   "versie": "C"
+  },
+  {
+   "id": "fb2-m04",
+   "week": 2,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Een facilitair bedrijf heeft afdelingen voor de regio Noord, Midden en Zuid, elk met eigen catering, schoonmaak en beveiliging. Welke indeling is dit?",
+   "opties": [
+    "Een f-indeling",
+    "Een p-indeling",
+    "Een g-indeling",
+    "Een m-indeling"
+   ],
+   "juist": 2,
+   "uitleg": "De afdelingen zijn ingedeeld naar geografisch gebied: een g-indeling (interne specialisatie). Binnen elke regio zitten verschillende disciplines bij elkaar.",
+   "versie": "A"
+  },
+  {
+   "id": "fb2-m05",
+   "week": 2,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Waarom tellen staffuncties niet mee bij het bepalen van de spandiepte?",
+   "opties": [
+    "Omdat de staf adviseert en geen laag vormt",
+    "Omdat stafmedewerkers geen leidinggevende hebben",
+    "Omdat staffuncties altijd extern worden ingehuurd",
+    "Omdat de spandiepte alleen voor de technostructuur geldt"
+   ],
+   "juist": 0,
+   "uitleg": "Spandiepte is het aantal hiërarchische lagen. De staf staat naast de lijn, adviseert en heeft geen zeggenschap over de lijn, dus vormt geen extra laag.",
+   "versie": "B"
+  },
+  {
+   "id": "fb2-m06",
+   "week": 2,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "In welke configuratie van Mintzberg is de uitvoerende kern dominant en vindt coördinatie plaats door standaardisatie van vaardigheden?",
+   "opties": [
+    "Machinebureaucratie",
+    "Divisiestructuur",
+    "Eenvoudige structuur",
+    "Professionele bureaucratie"
+   ],
+   "juist": 3,
+   "uitleg": "In de professionele bureaucratie (zoals een ziekenhuis of hogeschool) werken hoogopgeleide professionals vrij zelfstandig; hun opleiding zorgt voor de coördinatie.",
+   "versie": "C"
+  },
+  {
+   "id": "fb2-m07",
+   "week": 2,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Een kleine organisatie met een directie, twee afdelingshoofden en tien medewerkers, zonder middenkader en technostructuur. Welke configuratie en welk coördinatiemechanisme passen?",
+   "opties": [
+    "Machinebureaucratie met standaardisatie van werkprocessen",
+    "Adhocratie met standaardisatie van output",
+    "Eenvoudige structuur met direct toezicht",
+    "Divisiestructuur met sturing op resultaat"
+   ],
+   "juist": 2,
+   "uitleg": "Dit is de uitwerking van de oefening Bee Happy: klein, overzichtelijk, de top stuurt direct aan.",
+   "versie": "A"
+  },
+  {
+   "id": "fb2-m08",
+   "week": 2,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Wat is een van de twee kerneigenschappen van een systeem volgens de les?",
+   "opties": [
+    "Het systeem heeft altijd een vaste grens met de omgeving",
+    "Het geheel is meer dan de som van de delen",
+    "Elk element functioneert los van de andere elementen",
+    "Een systeem bestaat uit precies één proces"
+   ],
+   "juist": 1,
+   "uitleg": "De twee kerneigenschappen: wederkerige afhankelijkheid tussen de elementen, en het geheel is meer dan de som van de delen.",
+   "versie": "B"
+  },
+  {
+   "id": "fb2-m09",
+   "week": 2,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Onder welke ondersteunende activiteit van de waardeketen valt facility management volgens de les?",
+   "opties": [
+    "Infrastructuur",
+    "Inkoop",
+    "Technologieontwikkeling",
+    "Human resource management"
+   ],
+   "juist": 0,
+   "uitleg": "FM valt onder infrastructuur: gebouwen, onderhoud, energie, werkplekinrichting, schoonmaak en veiligheid. Volgens de notities werkt FM in de praktijk als een 'systeemversneller' voor de primaire activiteiten.",
+   "versie": "C"
+  },
+  {
+   "id": "fb2-m10",
+   "week": 2,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Een goed geklimatiseerde, ergonomische werkplek verhoogt de productiviteit van medewerkers in de productie. Op welke primaire activiteit van de waardeketen heeft FM hier vooral effect?",
+   "opties": [
+    "Ingaande logistiek",
+    "Uitgaande logistiek",
+    "Service",
+    "Operaties"
+   ],
+   "juist": 3,
+   "uitleg": "Werkplekinrichting, klimaat, licht en ergonomie beïnvloeden de productiviteit en kwaliteit van de operaties.",
+   "versie": "A"
+  },
+  {
+   "id": "fb2-m11",
+   "week": 2,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Wat is volgens de les een proces?",
+   "opties": [
+    "Een losse handeling van één medewerker op één moment",
+    "Een afdeling binnen de organisatie met een eigen leidinggevende",
+    "Activiteiten die samen input omzetten in output",
+    "Een verzameling systemen die samen de organisatie vormen"
+   ],
+   "juist": 2,
+   "uitleg": "Een proces is een gestructureerde verzameling activiteiten in een logische volgorde binnen een systeem, die input omzet in output (ITO).",
+   "versie": "B"
+  },
+  {
+   "id": "fb2-m12",
+   "week": 2,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Een facilitair manager vraagt zich af of het schoonmaakproces volgens afspraak verloopt en de gewenste resultaten haalt. Met welke activiteit rond processen is de manager dan bezig?",
+   "opties": [
+    "Processen beschrijven",
+    "Processen besturen",
+    "Processen verbeteren",
+    "Processen uitbesteden"
+   ],
+   "juist": 1,
+   "uitleg": "Besturen is processen beheersen en monitoren: verloopt het volgens afspraak en worden de resultaten gehaald? Beschrijven is in kaart brengen, verbeteren is optimaliseren.",
+   "versie": "C"
+  },
+  {
+   "id": "fb2-o1",
+   "week": 2,
+   "onderdeel": "Bedrijfskunde",
+   "type": "open",
+   "vraag": "Noem de vier motieven voor arbeidsverdeling en geef bij elk motief een voorbeeld uit een facilitaire dienst.",
+   "modelantwoord": "Kostenmotief: de organisatiewijze moet betaalbaar zijn, bijvoorbeeld de gastvrouw- en receptiefunctie samenvoegen. Bestuursmotief: de organisatie moet bestuurbaar blijven, bijvoorbeeld teamleiders per dienst onder de facilitair manager. Sociaal (gedragskundig) motief: werk moet aantrekkelijk zijn en ontplooiing bieden, bijvoorbeeld bredere functies bij interne zaken met doorgroeimogelijkheden. Maatschappelijk motief: rekening houden met normen, waarden en wetten, bijvoorbeeld de Arbowet: zwaar fysiek werk zoals linnen tillen zo verdelen dat niemand er de hele dag mee bezig is.",
+   "punten": [
+    "Kostenmotief met voorbeeld",
+    "Bestuursmotief met voorbeeld",
+    "Sociaal motief met voorbeeld",
+    "Maatschappelijk motief met voorbeeld"
+   ],
+   "versie": "A",
+   "toelichting": "De vier motieven laten zien dat werk niet alleen wordt verdeeld om geld te besparen. De organisatie moet ook bestuurbaar blijven, het werk moet aantrekkelijk zijn, en er gelden normen en wetten zoals de Arbowet. Volgens de les spelen altijd alle vier de motieven een rol. Met facilitaire voorbeelden, zoals die van Waalboog, laat je zien dat je ze kunt herkennen."
+  },
+  {
+   "id": "fb2-o2",
+   "week": 2,
+   "onderdeel": "Bedrijfskunde",
+   "type": "open",
+   "vraag": "Leg het verschil uit tussen een lijnorganisatie, een lijn-staforganisatie en een functionele staf, met een voorbeeld uit een ziekenhuis.",
+   "modelantwoord": "Lijnorganisatie: alleen lijn, iedereen heeft één leidinggevende en de lijn voert de primaire processen en de besturing uit. Lijn-staforganisatie: naast de lijn zijn er stafafdelingen die alleen adviseren, bijvoorbeeld een afdeling Juridische Zaken die de raad van bestuur adviseert. Functionele staf: een stafafdeling die op haar vakgebied dwingende aanwijzingen mag geven zonder gezagsverhouding, bijvoorbeeld de afdeling Infectiepreventie die voorschrijft hoe de schoonmaak op de afdelingen moet desinfecteren.",
+   "punten": [
+    "Lijnorganisatie juist",
+    "Lijn-staf met adviesbevoegdheid juist",
+    "Functionele staf met dwingende aanwijzingen juist",
+    "Passende ziekenhuisvoorbeelden"
+   ],
+   "versie": "B",
+   "toelichting": "Het verschil zit in de bevoegdheid. De lijn geeft opdrachten en voert het primaire proces uit. De staf adviseert alleen. De functionele staf is de uitzondering: die mag op het eigen vakgebied dwingende aanwijzingen geven, zonder baas te zijn van de mensen die het moeten uitvoeren. Infectiepreventie in een ziekenhuis is daar een duidelijk voorbeeld van."
+  },
+  {
+   "id": "fb2-o3",
+   "week": 2,
+   "onderdeel": "Bedrijfskunde",
+   "type": "open",
+   "vraag": "Leg uit wat bestuurlijke, primaire en secundaire processen zijn, en waarom dezelfde activiteit in de ene organisatie primair en in de andere secundair kan zijn.",
+   "modelantwoord": "Bestuurlijke processen sturen en beheersen de organisatie: doelen bepalen, plannen, controleren en verbeteren. Primaire processen dragen direct bij aan het product of de dienst voor de klant. Secundaire (ondersteunende) processen ondersteunen het primaire proces, zodat dat efficiënt verloopt. Of iets primair is, hangt af van wat de organisatie aan haar klanten levert. Catering is voor een cateraar het primaire proces, maar voor een advocatenkantoor een secundair proces dat de advocaten ondersteunt.",
+   "punten": [
+    "Drie soorten juist uitgelegd",
+    "Afhankelijkheid van de organisatie verklaard",
+    "Concreet voorbeeld van dezelfde activiteit in twee organisaties"
+   ],
+   "versie": "C",
+   "toelichting": "Processen worden ingedeeld naar hun bijdrage aan het product of de dienst voor de klant. Wat de organisatie verkoopt, is het primaire proces. Daarom kan dezelfde activiteit, zoals catering, voor een cateraar primair en voor een advocatenkantoor secundair zijn. Dit inzicht is voor FM belangrijk, omdat facilitaire diensten bij de klant meestal secundair zijn, maar bij de dienstverlener primair."
+  },
+  {
+   "id": "fb2-c1",
+   "week": 2,
+   "onderdeel": "Bedrijfskunde",
+   "type": "casus",
+   "titel": "Facilitair Bedrijf van Ziekenhuis Maasoever",
+   "casus": "Het Facilitair Bedrijf van Ziekenhuis Maasoever (fictief) heeft 250 medewerkers. Onder de directeur Facilitair staan vijf afdelingshoofden (Voeding, Schoonmaak, Beveiliging, Logistiek en Vastgoed). Onder elk afdelingshoofd staan teamleiders, en onder de teamleiders de medewerkers. Een teamleider schoonmaak stuurt 35 schoonmakers aan. Er is een afdeling Kwaliteit en Arbo die adviseert aan de directeur, en de afdeling Infectiepreventie van het ziekenhuis bepaalt welke schoonmaakmiddelen en methoden verplicht zijn. Medewerkers klagen dat beslissingen lang duren, omdat alles via de directeur Facilitair moet.",
+   "subvragen": [
+    {
+     "vraag": "Welke indeling (f, p, g of m) heeft het Facilitair Bedrijf, en hoeveel hiërarchische lagen telt het?",
+     "modelantwoord": "Een f-indeling: de afdelingen zijn ingedeeld naar soort werkzaamheid (voeding, schoonmaak, beveiliging, logistiek, vastgoed). Spandiepte: vier lagen (directeur, afdelingshoofden, teamleiders, medewerkers). De afdeling Kwaliteit en Arbo is staf en telt niet mee als laag.",
+     "punten": [
+      "f-indeling met onderbouwing",
+      "Vier lagen, staf niet meegeteld"
+     ],
+     "toelichting": "De indeling herken je aan de namen van de afdelingen: als ze naar soort werk zijn genoemd, is het een f-indeling. Voor de spandiepte tel je alleen de hiërarchische lagen in de lijn. Een stafafdeling staat naast de lijn en adviseert, en telt daarom niet mee. Zo kom je op vier lagen."
+    },
+    {
+     "vraag": "Benoem de positie van de afdeling Kwaliteit en Arbo en die van Infectiepreventie. Leg het verschil uit.",
+     "modelantwoord": "Kwaliteit en Arbo is een stafafdeling: die adviseert de directeur, maar kan de lijn geen opdrachten geven. Infectiepreventie heeft een functionele relatie (functionele staf): de afdeling kan op haar vakgebied dwingende aanwijzingen geven (verplichte middelen en methoden) zonder dat er een gezagsverhouding met de schoonmakers is.",
+     "punten": [
+      "Kwaliteit en Arbo als staf met adviesbevoegdheid",
+      "Infectiepreventie als functionele staf met dwingende aanwijzingen"
+     ],
+     "toelichting": "Beide afdelingen staan buiten de lijn, maar hun bevoegdheid verschilt. Kwaliteit en Arbo mag alleen adviseren. Infectiepreventie mag de schoonmakers verplichten bepaalde middelen te gebruiken, terwijl het niet hun baas is. Dat is precies het kenmerk van een functionele relatie. In een ziekenhuis is dat logisch, omdat hygiëne direct invloed heeft op de patiëntveiligheid."
+    },
+    {
+     "vraag": "Analyseer de klacht dat beslissingen lang duren met de begrippen centralisatie en spanwijdte, en geef een advies.",
+     "modelantwoord": "Er is sprake van sterke centralisatie: beslissingen liggen hoog in de organisatie (bij de directeur Facilitair), waardoor ze lang duren. De spanwijdte van de teamleider schoonmaak (35) is groot, waardoor die weinig tijd per medewerker heeft en zaken doorschuift. Advies: decentraliseren door teamleiders en afdelingshoofden meer bevoegdheden te geven voor dagelijkse beslissingen, en eventueel de spanwijdte bij schoonmaak verkleinen met een extra teamleider of meewerkend voorman. Kritisch: decentraliseren vraagt wel duidelijke afspraken over bevoegdheden.",
+     "punten": [
+      "Centralisatie juist herkend",
+      "Spanwijdte juist toegepast",
+      "Logisch advies met kanttekening"
+     ],
+     "toelichting": "De klacht dat beslissingen lang duren, wijst op centralisatie: alles moet via de top. Een teamleider met 35 schoonmakers heeft bovendien te weinig tijd om alles zelf op te pakken. Door bevoegdheden lager in de organisatie te leggen, gaan beslissingen sneller. De kanttekening is nodig, omdat decentraliseren alleen werkt als duidelijk is wie wat mag beslissen."
+    }
+   ],
+   "versie": "A"
+  },
+  {
+   "id": "fb2-c2",
+   "week": 2,
+   "onderdeel": "Bedrijfskunde",
+   "type": "casus",
+   "titel": "Mintzberg bij Adviesbureau Nieuwland en Hotelketen Rustpunt",
+   "casus": "Adviesbureau Nieuwland (fictief) heeft 30 ontwerpers en ingenieurs die in wisselende projectteams werken aan unieke opdrachten voor nieuwe gebouwen. Er zijn weinig regels en veel overleg. Hotelketen Rustpunt (fictief) heeft 60 hotels die volgens hetzelfde handboek werken: elke kamer wordt op exact dezelfde manier schoongemaakt en ingericht, en een centrale afdeling Kwaliteit en Planning schrijft alle procedures.",
+   "subvragen": [
+    {
+     "vraag": "Typeer Adviesbureau Nieuwland met een configuratie van Mintzberg, het dominante onderdeel en het coördinatiemechanisme.",
+     "modelantwoord": "Adhocratie (innovatieve organisatie): creatief, organisch, projectteams. Dominant onderdeel: de uitvoerende kern (de professionals in de projecten). Coördinatie: onderlinge afstemming, want de opdrachten zijn uniek en vragen veel overleg.",
+     "punten": [
+      "Adhocratie juist",
+      "Dominant onderdeel en coördinatiemechanisme juist",
+      "Onderbouwing met casusfeiten"
+     ],
+     "toelichting": "Mintzberg koppelt elke configuratie aan een dominant onderdeel en een coördinatiemechanisme. Bij unieke opdrachten in wisselende teams kun je niet werken met vaste procedures, dus stemmen de professionals onderling af. Dat is de adhocratie. De casusfeiten 'weinig regels en veel overleg' en 'unieke opdrachten' wijzen hier direct op."
+    },
+    {
+     "vraag": "Typeer Hotelketen Rustpunt op dezelfde manier en leg uit wat dat betekent voor de facilitaire medewerkers in de hotels.",
+     "modelantwoord": "Machinebureaucratie: dominant onderdeel is de technostructuur (de centrale afdeling Kwaliteit en Planning), coördinatie door standaardisatie van werkprocessen (het handboek). Voor facilitaire medewerkers betekent dit weinig eigen ruimte: ze werken volgens vaste instructies, wat zorgt voor gelijke kwaliteit en efficiëntie, maar ook voor weinig variatie en motivatie (radertje in het geheel). Taakroulatie of taakverruiming kan dat verbeteren.",
+     "punten": [
+      "Machinebureaucratie met technostructuur en standaardisatie van werkprocessen",
+      "Gevolg voor medewerkers uitgelegd",
+      "Voor- en nadeel of verbetering genoemd"
+     ],
+     "toelichting": "Bij Rustpunt is alles vastgelegd in een handboek dat een centrale afdeling schrijft. Dat is standaardisatie van werkprocessen, en de afdeling die de standaarden maakt is de technostructuur: kenmerken van de machinebureaucratie. Voor medewerkers betekent dat zekerheid en gelijke kwaliteit, maar ook weinig variatie. Werkstructurering, zoals taakroulatie, kan het werk aantrekkelijker maken."
+    }
+   ],
+   "versie": "B"
+  },
+  {
+   "id": "fb2-c3",
+   "week": 2,
+   "onderdeel": "Bedrijfskunde",
+   "type": "casus",
+   "titel": "Waardeketen van Distributiecentrum Snel",
+   "casus": "Distributiecentrum Snel (fictief) slaat producten op voor webwinkels en verstuurt bestellingen binnen 24 uur. Het facilitair team zorgt voor het gebouw, de laaddocks, het onderhoud van de transportbanden, de kantine en de schoonmaak. Vorige maand viel een transportband twee dagen uit door achterstallig onderhoud, waardoor 3.000 pakketten te laat werden bezorgd. De directie ziet facility management vooral als kostenpost.",
+   "subvragen": [
+    {
+     "vraag": "Plaats het werk van het facilitair team in de waardeketen van Porter en noem twee primaire activiteiten waarop het effect heeft.",
+     "modelantwoord": "FM valt onder de ondersteunende activiteit infrastructuur. Het heeft effect op ingaande logistiek (laaddocks voor het ontvangen van goederen) en uitgaande logistiek (transportbanden en laaddocks voor het versturen). Ook operaties (een werkbare omgeving voor orderpickers) kan worden genoemd.",
+     "punten": [
+      "Infrastructuur als ondersteunende activiteit",
+      "Twee primaire activiteiten met koppeling aan de casus"
+     ],
+     "toelichting": "FM valt in de waardeketen onder infrastructuur, een ondersteunende activiteit. Toch raakt het de primaire activiteiten direct: zonder werkende laaddocks en transportbanden kunnen goederen niet binnenkomen of de deur uit. Door de koppeling met de casus te maken, laat je zien hoe het ondersteunende werk het primaire proces mogelijk maakt."
+    },
+    {
+     "vraag": "Weerleg met systeemdenken de opvatting van de directie dat FM alleen een kostenpost is.",
+     "modelantwoord": "Systeemdenken ziet de organisatie als een open systeem met onderling afhankelijke onderdelen: een storing in één onderdeel werkt door in het geheel. Het uitvallen van de transportband (ondersteunend onderhoud) zorgde dat het primaire proces (binnen 24 uur leveren) faalde: 3.000 te late pakketten, ontevreden klanten en mogelijk boetes of reputatieschade. FM is daarmee een 'systeemversneller': het bepaalt hoe goed de primaire activiteiten werken. Bezuinigen op onderhoud kan dus meer kosten dan het oplevert.",
+     "punten": [
+      "Systeemdenken juist uitgelegd",
+      "Casusfeit gekoppeld aan de doorwerking op het primaire proces",
+      "Conclusie over de waarde van FM"
+     ],
+     "toelichting": "Systeemdenken laat zien dat onderdelen van een organisatie van elkaar afhangen. Bezuinigen op onderhoud lijkt goedkoop, maar de uitgevallen transportband liet het primaire proces vastlopen, met 3.000 te late pakketten tot gevolg. De kosten van die storing zijn waarschijnlijk hoger dan het onderhoud. Daarom noemen de notities FM een systeemversneller."
+    }
+   ],
+   "versie": "C"
+  },
+  {
+   "id": "fb3-m01",
+   "week": 3,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Een organisatie heeft veel hiërarchische lagen en elke leidinggevende stuurt maar een paar medewerkers aan. Hoe noem je zo'n organisatie?",
+   "opties": [
+    "Steil",
+    "Plat",
+    "Organisch",
+    "Matrix"
+   ],
+   "juist": 0,
+   "uitleg": "Veel lagen en een kleine spanwijdte: een steile organisatie. Een platte organisatie heeft weinig lagen en een grote spanwijdte.",
+   "versie": "A"
+  },
+  {
+   "id": "fb3-m02",
+   "week": 3,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Een afdelingshoofd schoonmaak krijgt er de taak bij om het jaarbudget van het hele facilitair bedrijf mee op te stellen. Wat is dit?",
+   "opties": [
+    "Taakroulatie",
+    "Taakverruiming",
+    "Taakspecialisatie",
+    "Taakverrijking"
+   ],
+   "juist": 3,
+   "uitleg": "Er komt een taak van een hoger niveau bij: taakverrijking. Bij taakverruiming komen er taken van hetzelfde niveau bij.",
+   "versie": "B"
+  },
+  {
+   "id": "fb3-m03",
+   "week": 3,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Wat is het belangrijkste nadeel van een matrixorganisatie voor een medewerker?",
+   "opties": [
+    "Er is maar één leidinggevende, dus weinig variatie in het werk",
+    "Er is geen enkele vorm van coördinatie tussen afdelingen",
+    "Twee leidinggevenden, met kans op tegenstrijdige opdrachten",
+    "De medewerker mag alleen nog adviseren en niet uitvoeren"
+   ],
+   "juist": 2,
+   "uitleg": "In een matrix heeft een medewerker een lijnmanager en een projectleider. Dat geeft flexibiliteit, maar ook kans op tegenstrijdige opdrachten.",
+   "versie": "C"
+  },
+  {
+   "id": "fb3-m04",
+   "week": 3,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Welke structuur past het best bij een facilitair dienstverlener in een snel veranderende markt met veel unieke klantvragen?",
+   "opties": [
+    "Een mechanistische structuur met veel regels",
+    "Een organische structuur met weinig hiërarchie",
+    "Een steile lijnorganisatie",
+    "Een machinebureaucratie"
+   ],
+   "juist": 1,
+   "uitleg": "Een complexe, veranderlijke omgeving vraagt om een organische structuur: flexibel, gedecentraliseerd, met onderlinge afstemming.",
+   "versie": "A"
+  },
+  {
+   "id": "fb3-m05",
+   "week": 3,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Wat teken je volgens de les in een organogram?",
+   "opties": [
+    "Functies en afdelingen met hun gezagsrelaties",
+    "De namen van alle medewerkers",
+    "Alleen de primaire processen",
+    "De informele contacten tussen medewerkers"
+   ],
+   "juist": 0,
+   "uitleg": "Een organogram toont afdelingen, taken, gezagsopbouw en ondersteunende afdelingen. Je tekent functies en afdelingen, geen namen.",
+   "versie": "B"
+  },
+  {
+   "id": "fb3-m06",
+   "week": 3,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Welke structuur bestaat naast de formele structuur, en ontstaat vanzelf uit contacten en verhoudingen tussen medewerkers?",
+   "opties": [
+    "De organieke structuur",
+    "De personele structuur",
+    "De lijnstructuur",
+    "De informele structuur"
+   ],
+   "juist": 3,
+   "uitleg": "De formele structuur (organiek en personeel) is vastgelegd. De informele structuur ontstaat in de praktijk: wie met wie praat, wie invloed heeft zonder formele functie.",
+   "versie": "C"
+  },
+  {
+   "id": "fb3-m07",
+   "week": 3,
+   "onderdeel": "Ondernemingsrecht",
+   "type": "mc",
+   "vraag": "Welke wet regelt de inschrijving van ondernemingen bij de KvK?",
+   "opties": [
+    "De Handelsnaamwet",
+    "De Wet op de ondernemingsraden",
+    "De Handelsregisterwet",
+    "De Wet controle op rechtspersonen"
+   ],
+   "juist": 2,
+   "uitleg": "De Handelsregisterwet regelt de inschrijfplicht. Niet inschrijven is strafbaar via de WED.",
+   "versie": "A"
+  },
+  {
+   "id": "fb3-m08",
+   "week": 3,
+   "onderdeel": "Ondernemingsrecht",
+   "type": "mc",
+   "vraag": "Wat is het doel van de Wet controle op rechtspersonen (Wcor)?",
+   "opties": [
+    "Eerlijke concurrentie tussen ondernemingen bevorderen",
+    "Fraude en financieel misbruik met rechtspersonen tegengaan",
+    "De inspraak van werknemers regelen",
+    "Handelsnamen beschermen tegen verwarring"
+   ],
+   "juist": 1,
+   "uitleg": "De Wcor is gericht op het tegengaan van fraude en financieel misbruik; de overheid kan vervolgen of de rechtspersoon laten ontbinden. Eerlijke concurrentie is het doel van de WED.",
+   "versie": "B"
+  },
+  {
+   "id": "fb3-m09",
+   "week": 3,
+   "onderdeel": "Ondernemingsrecht",
+   "type": "mc",
+   "vraag": "De eigenaar van een eenmanszaak overlijdt. Wat gebeurt er met de onderneming?",
+   "opties": [
+    "De erfgenamen worden de nieuwe eigenaar",
+    "De eenmanszaak houdt automatisch op te bestaan en de schulden vervallen",
+    "De onderneming wordt automatisch een bv",
+    "De KvK wordt eigenaar tot er een koper is"
+   ],
+   "juist": 0,
+   "uitleg": "Het voortbestaan van de eenmanszaak is persoonsgebonden. Bij overlijden worden de erfgenamen eigenaar.",
+   "versie": "C"
+  },
+  {
+   "id": "fb3-m10",
+   "week": 3,
+   "onderdeel": "Ondernemingsrecht",
+   "type": "mc",
+   "vraag": "Welke belasting betaalt de eigenaar van een eenmanszaak over de winst?",
+   "opties": [
+    "Vennootschapsbelasting",
+    "Dividendbelasting",
+    "Geen belasting",
+    "Inkomstenbelasting"
+   ],
+   "juist": 3,
+   "uitleg": "De eenmanszaak is geen rechtspersoon. De winst wordt gezien als inkomen van de eigenaar, die daarover inkomstenbelasting betaalt.",
+   "versie": "A"
+  },
+  {
+   "id": "fb3-m11",
+   "week": 3,
+   "onderdeel": "Ondernemingsrecht",
+   "type": "mc",
+   "vraag": "Een eenmanszaak gaat failliet. Wat is het gevolg voor de eigenaar?",
+   "opties": [
+    "Na het faillissement is de eigenaar altijd volledig schuldenvrij",
+    "Het privévermogen van de eigenaar blijft altijd buiten schot",
+    "De eigenaar gaat mee failliet; zonder akkoord blijven schulden bestaan",
+    "Alleen het bedrijfsvermogen wordt gebruikt om schulden te betalen"
+   ],
+   "juist": 2,
+   "uitleg": "Faillissement van de eenmanszaak is faillissement van de eigenaar, en andersom. Na afloop is de eigenaar niet schuldenvrij, tenzij er een akkoord met de schuldeisers is.",
+   "versie": "B"
+  },
+  {
+   "id": "fb3-m12",
+   "week": 3,
+   "onderdeel": "Ondernemingsrecht",
+   "type": "mc",
+   "vraag": "Wat geldt voor de oprichting van een eenmanszaak?",
+   "opties": [
+    "Een notariële akte met statuten is verplicht",
+    "Geen oprichtingsvoorschriften; wel inschrijven bij de KvK",
+    "Er is een minimumkapitaal van € 45.000 nodig",
+    "De oprichting moet worden goedgekeurd door de ondernemingsraad"
+   ],
+   "juist": 1,
+   "uitleg": "Voor een eenmanszaak gelden geen oprichtingsvoorschriften. Na de oprichting moet de onderneming wel worden ingeschreven in het handelsregister.",
+   "versie": "C"
+  },
+  {
+   "id": "fb3-o1",
+   "week": 3,
+   "onderdeel": "Bedrijfskunde",
+   "type": "open",
+   "vraag": "Leg uit wat het verschil is tussen een mechanistische en een organische organisatie, en welke omgeving bij elk type past. Geef een facilitair voorbeeld.",
+   "modelantwoord": "Mechanistisch: veel regels, procedures en hiërarchie, eerder centralisatie, gestandaardiseerd werk; past bij een stabiele, voorspelbare omgeving. Voorbeeld: een grote schoonmaakorganisatie met vaste werkprogramma's per object. Organisch: flexibel, weinig hiërarchie, decentralisatie, veel overleg en onderlinge afstemming; past bij een complexe, snel veranderende omgeving. Voorbeeld: een team dat hybride werkconcepten op maat ontwerpt voor verschillende klanten.",
+   "punten": [
+    "Mechanistisch juist uitgelegd met omgeving",
+    "Organisch juist uitgelegd met omgeving",
+    "Passende facilitaire voorbeelden"
+   ],
+   "versie": "A",
+   "toelichting": "Mechanistisch en organisch zijn twee uitersten. Welke vorm past, hangt af van de omgeving: in een stabiele omgeving werken vaste regels efficiënt, in een snel veranderende omgeving heb je flexibiliteit nodig. Een facilitair voorbeeld van elk type laat zien dat je het verschil kunt herkennen. Dit sluit aan bij de configuraties van Mintzberg."
+  },
+  {
+   "id": "fb3-o2",
+   "week": 3,
+   "onderdeel": "Ondernemingsrecht",
+   "type": "open",
+   "vraag": "Noem drie gevolgen van het verschil tussen een rechtspersoon en een onderneming zonder rechtspersoonlijkheid (zoals de eenmanszaak). Noem het artikel dat de rechtspersonen opsomt.",
+   "modelantwoord": "Art. 2:3 BW somt de privaatrechtelijke rechtspersonen op. Gevolgen: (1) aansprakelijkheid: bij een rechtspersoon is in beginsel de organisatie zelf aansprakelijk, bij een eenmanszaak de eigenaar met het hele vermogen; (2) faillissement: bij een eenmanszaak gaat de eigenaar mee failliet, bij een rechtspersoon in beginsel alleen de rechtspersoon; (3) belasting: de eigenaar van een eenmanszaak betaalt inkomstenbelasting, een bv of nv vennootschapsbelasting. Ook continuïteit (persoonsgebonden bij een eenmanszaak) en administratieplicht (jaarrekening voor rechtspersonen, art. 2:360 BW e.v.) zijn goede antwoorden.",
+   "punten": [
+    "Art. 2:3 BW genoemd",
+    "Aansprakelijkheid juist",
+    "Twee andere gevolgen juist"
+   ],
+   "versie": "B",
+   "toelichting": "Rechtspersoonlijkheid maakt de organisatie zelf drager van rechten en plichten. Daardoor is in beginsel de organisatie aansprakelijk, en niet de eigenaar. Bij een eenmanszaak is er geen scheiding tussen zaak en eigenaar, en dat heeft gevolgen voor aansprakelijkheid, faillissement en belasting. Art. 2:3 BW is het startpunt, omdat het opsomt welke organisaties rechtspersoon zijn."
+  },
+  {
+   "id": "fb3-o3",
+   "week": 3,
+   "onderdeel": "Ondernemingsrecht",
+   "type": "open",
+   "vraag": "Leg uit wat de Handelsnaamwet regelt over het overdragen van een handelsnaam en over namen die op elkaar lijken. Noem de artikelen.",
+   "modelantwoord": "Een handelsnaam is de naam waaronder een onderneming wordt gedreven. Volgens art. 2 Hnw kan een handelsnaam alleen worden overgedragen samen met de onderneming die de naam voert; alleen de naam verkopen kan niet (franchising is in de praktijk de uitzondering). Volgens art. 5 Hnw mag je geen handelsnaam voeren die zo veel lijkt op een eerder gevoerde handelsnaam dat er, gezien de aard van de ondernemingen en de plaats van vestiging, verwarring bij het publiek te duchten is.",
+   "punten": [
+    "Art. 2 Hnw: overdracht alleen met de onderneming",
+    "Art. 5 Hnw: verbod bij verwarringsgevaar",
+    "Factoren aard en plaats van vestiging genoemd"
+   ],
+   "versie": "C",
+   "toelichting": "De Handelsnaamwet beschermt de naam van een onderneming. Omdat de naam bij de onderneming hoort, kun je die niet los verkopen (art. 2 Hnw). Om het publiek te beschermen, mag je geen naam voeren die verwarring geeft met een bestaande naam (art. 5 Hnw). Of er verwarring is, hangt af van de aard van de ondernemingen en de plaats van vestiging."
+  },
+  {
+   "id": "fb3-c1",
+   "week": 3,
+   "onderdeel": "Bedrijfskunde",
+   "type": "casus",
+   "titel": "Structuur van Kinderopvang Zonnestraal",
+   "casus": "Kinderopvang Zonnestraal (fictief) heeft 12 locaties in drie steden. Elke locatie heeft een locatiemanager met 15 pedagogisch medewerkers. De locatiemanagers vallen onder een regiomanager per stad, en de drie regiomanagers onder de directeur. Op het hoofdkantoor zitten de afdelingen Financiën, HR en Facilitair, die de directeur adviseren. Facilitair bepaalt wel welke schoonmaakmiddelen alle locaties moeten gebruiken. De pedagogisch medewerkers willen meer afwisseling en willen ook de inkoop van speelgoed voor hun locatie mogen doen.",
+   "subvragen": [
+    {
+     "vraag": "Welke indeling (f, p, g of m) gebruikt Zonnestraal op het tweede niveau? Wat is de spanwijdte van een locatiemanager, en hoeveel lagen telt de lijn?",
+     "modelantwoord": "Een g-indeling (geografisch: regio per stad). De spanwijdte van een locatiemanager is 15. De lijn telt vier lagen: directeur, regiomanagers, locatiemanagers, pedagogisch medewerkers. De hoofdkantoorafdelingen zijn staf en tellen niet mee.",
+     "punten": [
+      "g-indeling juist",
+      "Spanwijdte 15",
+      "Vier lagen, staf niet meegeteld"
+     ],
+     "toelichting": "Op het tweede niveau zijn de regiomanagers per stad georganiseerd, en dat is een indeling naar gebied: een g-indeling. De spanwijdte is het aantal medewerkers direct onder één leidinggevende, hier 15. Voor de lagen tel je alleen de lijn, want de afdelingen op het hoofdkantoor adviseren en zijn staf."
+    },
+    {
+     "vraag": "Welke relatie heeft de afdeling Facilitair met de locaties? Leg uit.",
+     "modelantwoord": "Facilitair is een stafafdeling die adviseert, maar met een functionele relatie (functionele staf) op haar vakgebied: ze kan de locaties dwingend voorschrijven welke schoonmaakmiddelen ze gebruiken, zonder dat er een gezagsverhouding is met de locatiemedewerkers.",
+     "punten": [
+      "Staf herkend",
+      "Functionele relatie met dwingende aanwijzing uitgelegd"
+     ],
+     "toelichting": "Facilitair adviseert de directeur, maar mag de locaties ook verplichten bepaalde middelen te gebruiken. Dat is meer dan advies, terwijl Facilitair niet de baas is van de locatiemedewerkers. Precies dat maakt het een functionele relatie. Het verschil met een gewone staf zit in de dwingende aanwijzing."
+    },
+    {
+     "vraag": "De medewerkers willen meer afwisseling en inkoop van speelgoed doen. Welk motief voor arbeidsverdeling en welke vorm van werkstructurering herken je? Geef een kritische kanttekening.",
+     "modelantwoord": "Het sociale (gedragskundige) motief: werk aantrekkelijk maken en ontplooiing bieden. Inkoop van speelgoed erbij doen is een taak met regelende verantwoordelijkheid; als die van een hoger niveau komt (nu bij de locatiemanager of het hoofdkantoor), is het taakverrijking. Kanttekening: het kostenmotief en bestuursmotief spelen ook mee; decentrale inkoop kan duurder zijn (minder inkoopvoordeel) en lastiger te besturen. Volgens de les spelen alle vier de motieven altijd een rol.",
+     "punten": [
+      "Sociaal motief juist",
+      "Taakverrijking (of taakverruiming met onderbouwing)",
+      "Kanttekening met een ander motief"
+     ],
+     "toelichting": "De wens om meer afwisseling en verantwoordelijkheid past bij het sociale motief. Inkoop doen is een taak met meer verantwoordelijkheid, en daarom gaat het om taakverrijking. Volgens de les spelen altijd alle vier de motieven mee: decentrale inkoop kan duurder zijn en lastiger te besturen. Die kanttekening laat zien dat je kritisch afweegt."
+    }
+   ],
+   "versie": "A"
+  },
+  {
+   "id": "fb3-c2",
+   "week": 3,
+   "onderdeel": "Ondernemingsrecht",
+   "type": "casus",
+   "titel": "Fietskoerier Bram",
+   "casus": "Bram (fictief) start een fietskoeriersdienst als eenmanszaak onder de naam 'PostNL Fietsdienst'. Na een jaar heeft Bram 55 koeriers in dienst, de meeste met een tijdelijk contract voor een paar uur per week. Bram heeft de onderneming nooit ingeschreven bij de KvK. Er is een schuld van € 40.000 bij een fietsleverancier ontstaan die de zaak niet kan betalen.",
+   "subvragen": [
+    {
+     "vraag": "Bespreek de keuze van de handelsnaam. Noem het artikel.",
+     "modelantwoord": "De naam lijkt sterk op de handelsnaam van PostNL, een bekende onderneming in dezelfde branche (post- en pakketbezorging). Volgens art. 5 Hnw is het verboden een handelsnaam te voeren die zo veel lijkt op een eerder gevoerde naam dat er verwarring bij het publiek te duchten is, gelet op de aard van de ondernemingen en de plaats van vestiging. Omdat de diensten vergelijkbaar zijn en PostNL landelijk werkt, is verwarring waarschijnlijk: Bram mag de naam niet gebruiken. Daarnaast speelt mogelijk ook merkenrecht (BVIE).",
+     "punten": [
+      "Art. 5 Hnw genoemd",
+      "Verwarringsgevaar toegepast op aard en plaats",
+      "Conclusie: naam niet toegestaan"
+     ],
+     "toelichting": "De naam 'PostNL Fietsdienst' lijkt sterk op een bestaande handelsnaam in dezelfde branche. Art. 5 Hnw verbiedt dat als er verwarring bij het publiek te duchten is. Door de aard van de ondernemingen en de plaats van vestiging te bespreken, pas je het artikel goed toe. De conclusie volgt dan logisch."
+    },
+    {
+     "vraag": "Moet Bram een ondernemingsraad instellen? Onderbouw met het artikel.",
+     "modelantwoord": "Ja. Volgens art. 2 WOR moet een ondernemer die een onderneming in stand houdt waarin ten minste 50 personen werkzaam zijn, een OR instellen. Met 55 koeriers is dat het geval. Tijdelijke contracten en kleine contracten tellen mee, en de WOR geldt ook voor een eenmanszaak.",
+     "punten": [
+      "Ja, met art. 2 WOR en getalscriterium 50",
+      "Tijdelijke en kleine contracten tellen mee; WOR geldt ook voor eenmanszaak"
+     ],
+     "toelichting": "De WOR kijkt naar het aantal personen dat in de onderneming werkt, niet naar de rechtsvorm of de omvang van de contracten. Met 55 koeriers is de grens van 50 uit art. 2 WOR gehaald. Een veelgemaakte fout is denken dat tijdelijke of kleine contracten niet meetellen, of dat de WOR niet voor een eenmanszaak geldt."
+    },
+    {
+     "vraag": "Wat zijn de gevolgen van het niet inschrijven en van de schuld bij de fietsleverancier?",
+     "modelantwoord": "Niet inschrijven: de onderneming bestaat wel (inschrijving is geen oprichtingseis), maar Bram overtreedt de inschrijfplicht van de Handelsregisterwet; dat is een economisch delict (WED) waarvoor een boete kan volgen. Schuld: de eenmanszaak is geen rechtspersoon, dus Bram is met het hele privévermogen aansprakelijk voor de € 40.000. Gaat de zaak failliet, dan gaat Bram persoonlijk failliet en is Bram daarna niet schuldenvrij, tenzij er een akkoord komt.",
+     "punten": [
+      "Niet inschrijven: bestaat wel, maar strafbaar via WED",
+      "Aansprakelijkheid met privévermogen",
+      "Gevolg faillissement juist"
+     ],
+     "toelichting": "Inschrijving is verplicht maar geen voorwaarde voor het bestaan van de onderneming, en daarom bestaat de zaak gewoon. Niet inschrijven is wel strafbaar via de WED. Omdat een eenmanszaak geen rechtspersoon is, staat Bram zelf in voor de schuld, ook met het privévermogen. Bij faillissement gaat de eigenaar mee failliet."
+    }
+   ],
+   "versie": "B"
+  },
+  {
+   "id": "fb3-c3",
+   "week": 3,
+   "onderdeel": "Ondernemingsrecht",
+   "type": "casus",
+   "titel": "Ondernemingsraad bij Facilitair Bedrijf Unico",
+   "casus": "Facilitair Bedrijf Unico (fictief) heeft 180 medewerkers en een ondernemingsraad. De directie wil drie dingen: (1) de beveiliging uitbesteden aan een extern bedrijf, (2) een nieuwe regeling invoeren voor reiskostenvergoedingen, en (3) volgende maand een nieuwe koffieautomaat kiezen voor de kantine.",
+   "subvragen": [
+    {
+     "vraag": "Welk recht heeft de OR bij besluit 1 en bij besluit 2? Noem de artikelen.",
+     "modelantwoord": "Besluit 1, beveiliging uitbesteden: een belangrijk organisatorisch besluit (werkzaamheden overdragen aan een ander), dus adviesrecht volgens art. 25 WOR. Het advies is niet vrijblijvend. Besluit 2, reiskostenregeling: een regeling op het gebied van het sociale beleid (secundaire arbeidsvoorwaarden), dus instemmingsrecht volgens art. 27 WOR.",
+     "punten": [
+      "Besluit 1: adviesrecht, art. 25 WOR",
+      "Besluit 2: instemmingsrecht, art. 27 WOR"
+     ],
+     "toelichting": "De WOR geeft de OR verschillende rechten, afhankelijk van het soort besluit. Uitbesteden verandert de organisatie wezenlijk, en daarom adviesrecht (art. 25 WOR). Een regeling over vergoedingen hoort bij het sociale beleid, en daarom instemmingsrecht (art. 27 WOR). Door eerst het soort besluit te bepalen, kies je het juiste recht."
+    },
+    {
+     "vraag": "Heeft de OR bij besluit 3 adviesrecht of instemmingsrecht? Leg uit, en geef aan wat dit betekent voor de directie.",
+     "modelantwoord": "Waarschijnlijk geen van beide: een koffieautomaat kiezen is geen belangrijk organisatorisch of financieel-economisch besluit (art. 25 WOR) en geen regeling over het sociale beleid (art. 27 WOR). De directie kan dit zelf beslissen. Het blijft verstandig de OR te informeren. Kritisch: zou de keuze gevolgen hebben voor arbeidsomstandigheden of het personeel (bijvoorbeeld kosten voor medewerkers), dan kan de beoordeling anders uitvallen.",
+     "punten": [
+      "Conclusie: geen advies- of instemmingsrecht, met uitleg",
+      "Gevolg voor de directie en kanttekening"
+     ],
+     "toelichting": "Niet elk besluit valt onder de WOR. Een koffieautomaat kiezen is geen belangrijk organisatorisch of financieel besluit en geen regeling over het sociale beleid. De directie mag dat zelf. De kanttekening laat zien dat het antwoord kan veranderen als het besluit wel gevolgen heeft voor het personeel."
+    }
+   ],
+   "versie": "C"
+  },
+  {
+   "id": "fb4-m01",
+   "week": 4,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Een andere term voor flowchart is:",
+   "opties": [
+    "Procesdiagram",
+    "Systeemdiagram",
+    "Stroomdiagram",
+    "Lijndiagram"
+   ],
+   "juist": 2,
+   "uitleg": "Een flowchart heet ook een stroomdiagram: een schematische weergave van de stappen in een proces.",
+   "versie": "A"
+  },
+  {
+   "id": "fb4-m02",
+   "week": 4,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Voor een uitzendbureau: wat voor proces is 'kandidaten werven en plaatsen bij klanten'?",
+   "opties": [
+    "Secundair",
+    "Bestuurlijk",
+    "Ondersteunend",
+    "Primair"
+   ],
+   "juist": 3,
+   "uitleg": "Werven en plaatsen is precies wat een uitzendbureau verkoopt, dus het primaire proces. Voor andere organisaties is werving een ondersteunend HRM-proces.",
+   "versie": "B"
+  },
+  {
+   "id": "fb4-m03",
+   "week": 4,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Waarom wordt Staff volgens de les steeds belangrijker?",
+   "opties": [
+    "Omdat machines en kapitaal steeds goedkoper en makkelijker te krijgen zijn",
+    "Omdat de wet organisaties verplicht een eigen HR-afdeling te hebben",
+    "Omdat onderscheidend vermogen steeds meer bij mensen ligt",
+    "Omdat er steeds meer werkzoekenden zijn dan er vacatures zijn"
+   ],
+   "juist": 2,
+   "uitleg": "Organisaties onderscheiden zich steeds minder met kapitaal en schaal, en steeds meer met kennis, creativiteit en probleemoplossend vermogen van mensen. De arbeidsmarkt is juist krap.",
+   "versie": "C"
+  },
+  {
+   "id": "fb4-m04",
+   "week": 4,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Welke externe ontwikkeling uit de les is een sociaal-culturele ontwikkeling?",
+   "opties": [
+    "Vergrijzing en een hogere levensverwachting",
+    "Meer aandacht voor werk-privébalans",
+    "Automatisering van administratieve functies",
+    "Een krappe arbeidsmarkt door te weinig instroom"
+   ],
+   "juist": 1,
+   "uitleg": "Nieuwe werkwaarden zoals werk-privébalans, flexibel werken, sabbaticals en meer vrouwen in leidinggevende functies zijn sociaal-cultureel. Vergrijzing is demografisch, automatisering technologisch.",
+   "versie": "A"
+  },
+  {
+   "id": "fb4-m05",
+   "week": 4,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Welke rol van Ulrich vervult HR als het actief meedenkt over de organisatiestrategie en die helpt realiseren?",
+   "opties": [
+    "Strategische partner",
+    "Administratief expert",
+    "Employee champion",
+    "Change agent"
+   ],
+   "juist": 0,
+   "uitleg": "De strategische partner draagt actief bij aan de strategie. De change agent begeleidt veranderingen, de employee champion komt op voor medewerkers.",
+   "versie": "B"
+  },
+  {
+   "id": "fb4-m06",
+   "week": 4,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Wat is een nadeel van interne werving volgens de les?",
+   "opties": [
+    "Het is duurder dan externe werving",
+    "Medewerkers krijgen minder doorgroeikansen",
+    "Het mag wettelijk alleen voor lagere functies",
+    "Weinig 'vers bloed' en kans op jaloezie"
+   ],
+   "juist": 3,
+   "uitleg": "Intern werven is goedkoper en motiveert door doorgroeikansen, maar levert weinig nieuw talent op en kan jaloezie geven.",
+   "versie": "C"
+  },
+  {
+   "id": "fb4-m07",
+   "week": 4,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Waaruit bestaat onboarding volgens de les?",
+   "opties": [
+    "Werven, selecteren en aanstellen",
+    "Beoordelen, belonen en ontwikkelen",
+    "Introduceren, socialiseren en inwerken",
+    "Binden, boeien en behouden"
+   ],
+   "juist": 2,
+   "uitleg": "Onboarding is introduceren, socialiseren en inwerken. Het helpt nieuwe medewerkers sneller productief te zijn en zich verbonden te voelen.",
+   "versie": "A"
+  },
+  {
+   "id": "fb4-m08",
+   "week": 4,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Welke leiderschapsstijl past volgens de les bij het creëren van commitment, waarbij de leider medewerkers inspireert en laat meedenken?",
+   "opties": [
+    "Autocratisch",
+    "Participatief",
+    "Democratisch",
+    "Laissez-faire"
+   ],
+   "juist": 1,
+   "uitleg": "Participatief leiderschap is de moderne stijl gericht op commitment, passend bij theorie Y. Democratisch betekent dat de groep samen beslist.",
+   "versie": "B"
+  },
+  {
+   "id": "fb4-m09",
+   "week": 4,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Een nieuwe, onervaren vrijwilliger bij de receptie van een museum weet nog niet hoe het kassasysteem werkt. Welke stijl van Hersey en Blanchard past?",
+   "opties": [
+    "S1 Instrueren",
+    "S2 Begeleiden",
+    "S3 Ondersteunen",
+    "S4 Delegeren"
+   ],
+   "juist": 0,
+   "uitleg": "Een onervaren medewerker heeft veel sturing en weinig ondersteuning nodig: instrueren.",
+   "versie": "C"
+  },
+  {
+   "id": "fb4-m10",
+   "week": 4,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Welke drie factoren bepalen volgens Fiedler hoe gunstig de situatie voor een leider is?",
+   "opties": [
+    "Ervaring, opleiding en motivatie van de medewerker",
+    "Taakgerichtheid, mensgerichtheid en resultaatgerichtheid",
+    "Cultuur, strategie en structuur van de organisatie",
+    "Relatie leider-medewerkers, taakstructuur en machtspositie"
+   ],
+   "juist": 3,
+   "uitleg": "Fiedler: de relatie tussen leider en medewerkers, de aard van het werk (routine of ongestructureerd) en de formele macht van de leider.",
+   "versie": "A"
+  },
+  {
+   "id": "fb4-m11",
+   "week": 4,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Bij een conflict tussen twee teams over de verdeling van vergaderruimtes besluit de facilitair manager, die boven beide teams staat, hoe het wordt. Welke interventie is dit?",
+   "opties": [
+    "Mediation",
+    "Arbitrage",
+    "Machtsgreep",
+    "Indirecte interventie"
+   ],
+   "juist": 2,
+   "uitleg": "Bij een machtsgreep lost iemand die hiërarchisch boven de partijen staat het conflict op door te beslissen.",
+   "versie": "B"
+  },
+  {
+   "id": "fb4-m12",
+   "week": 4,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Welke laag van de piramide van Maslow komt direct na de veiligheidsbehoeften?",
+   "opties": [
+    "Fysiologische behoeften",
+    "Sociale behoeften",
+    "Waardering",
+    "Zelfontplooiing"
+   ],
+   "juist": 1,
+   "uitleg": "Van onder naar boven: fysiologisch, veiligheid, sociaal, waardering, zelfontplooiing.",
+   "versie": "C"
+  },
+  {
+   "id": "fb4-o1",
+   "week": 4,
+   "onderdeel": "Bedrijfskunde",
+   "type": "open",
+   "vraag": "Leg uit wat het Managerial Grid van Blake en Mouton is en beschrijf de vijf stijlen. Welke stijl geldt als ideaal?",
+   "modelantwoord": "Het Managerial Grid zet leiderschapsstijlen uit op twee assen: aandacht voor de taak (productie) en aandacht voor de mens, elk van 1 tot 9. 1.1 verschraald management: minimale inspanning voor werk en mensen. 1.9 countryclubmanagement: veel aandacht voor mensen en sfeer, ten koste van efficiëntie. 5.5 middenweg: evenwicht tussen presteren en moraal. 9.1 autoritair management: maximale focus op resultaat, mensen zijn storend. 9.9 teamgericht management: sterke betrokkenheid bij gezamenlijke doelen, hoge productie en goede relaties. 9.9 geldt als ideaal.",
+   "punten": [
+    "Twee assen juist",
+    "Vijf stijlen juist beschreven",
+    "9.9 als ideaal genoemd"
+   ],
+   "versie": "A",
+   "toelichting": "Het Managerial Grid laat zien dat leidinggeven twee kanten heeft: aandacht voor de taak en aandacht voor de mens. De vijf stijlen zijn combinaties van die twee. 9.9 geldt als ideaal, omdat dan zowel de resultaten als de relaties goed zijn. Let op de notatie: het eerste getal is de taak, het tweede de mens."
+  },
+  {
+   "id": "fb4-o2",
+   "week": 4,
+   "onderdeel": "Bedrijfskunde",
+   "type": "open",
+   "vraag": "Beschrijf de vier stijlen van conflictmanagement aan de hand van de twee uitgangspunten, en leg uit welke stijl in het algemeen het meest effectief is.",
+   "modelantwoord": "De uitgangspunten zijn de nadruk op het eigen belang en de nadruk op het belang van de ander. Vermijden: weinig eigen en weinig ander belang; het conflict blijft latent aanwezig. Domineren: veel eigen, weinig ander belang; harde opstelling, eigen oplossing voorop. Toegeven: weinig eigen, veel ander belang; de ander gelijk geven. Samenwerken: veel eigen en veel ander belang; win-win en in het algemeen het meest effectief, omdat beide partijen achter de oplossing staan.",
+   "punten": [
+    "Twee uitgangspunten genoemd",
+    "Vier stijlen juist",
+    "Samenwerken als meest effectief met uitleg"
+   ],
+   "versie": "B",
+   "toelichting": "De vier stijlen ontstaan uit twee vragen: hoeveel let je op je eigen belang, en hoeveel op dat van de ander? Samenwerken scoort hoog op beide, en daarom staan beide partijen achter de oplossing. Vermijden lijkt rustig, maar het conflict blijft bestaan. Door de stijlen op de twee uitgangspunten te plaatsen, laat je zien dat je het model begrijpt."
+  },
+  {
+   "id": "fb4-o3",
+   "week": 4,
+   "onderdeel": "Bedrijfskunde",
+   "type": "open",
+   "vraag": "Leg uit hoe Staff samenhangt met minstens drie andere S'en uit het 7S-model.",
+   "modelantwoord": "Strategy: missies besteden steeds meer aandacht aan ontwikkeling van medewerkers en een prettig werkklimaat; de strategie bepaalt carrièreperspectief, en medewerkers krijgen een stem in de strategie. Structure: de structuur beïnvloedt werving en selectie (steile organisaties selecteren meer specialisten) en beloning (de top verdient meer). Shared values: de beloningsstructuur past bij de cultuur; in een zakelijke sfeer wordt meer op prestatie beloond. Skills: benodigde kennis en vaardigheden moet je werven én behouden. Systems: medewerkers krijgen meer inspraak bij de keuze van systemen. Style: de aansturing bepaalt sterk hoe medewerkers functioneren.",
+   "punten": [
+    "Eerste samenhang juist en concreet",
+    "Tweede samenhang juist en concreet",
+    "Derde samenhang juist en concreet"
+   ],
+   "versie": "C",
+   "toelichting": "In het 7S-model hangt alles samen, en Staff is daar een goed voorbeeld van. De strategie bepaalt welke mensen nodig zijn, de structuur bepaalt wie je werft en hoe je beloont, en de cultuur bepaalt hoe er wordt beloond. Een sterk antwoord geeft bij elke koppeling een concreet voorbeeld, zoals de specialisten in een steile organisatie."
+  },
+  {
+   "id": "fb4-c1",
+   "week": 4,
+   "onderdeel": "Bedrijfskunde",
+   "type": "casus",
+   "titel": "Personeelsproblemen bij Schoonmaakbedrijf Helder",
+   "casus": "Schoonmaakbedrijf Helder (fictief) heeft 400 medewerkers. Het verloop is 35% per jaar. Nieuwe schoonmakers krijgen op hun eerste werkdag een sleutel en een adreslijst, en gaan direct aan de slag. Er zijn geen functioneringsgesprekken en geen opleidingsmogelijkheden. De HR-afdeling houdt zich vooral bezig met contracten en salarisadministratie. Vertrekkende medewerkers worden niet gevraagd waarom ze weggaan. De directie wil groeien naar 600 medewerkers, maar vindt moeilijk nieuw personeel.",
+   "subvragen": [
+    {
+     "vraag": "Analyseer de situatie met het IDU-model: noem per fase een knelpunt uit de casus.",
+     "modelantwoord": "Instroom: moeilijk nieuw personeel vinden, en geen echte onboarding (alleen een sleutel en een adreslijst, geen introductie, socialisatie of inwerken). Doorstroom: geen functioneringsgesprekken, geen opleidingsmogelijkheden, dus geen ontwikkeling of loopbaanperspectief. Uitstroom: hoog verloop (35%) en geen exitgesprekken, dus de organisatie leert niet van vertrekredenen.",
+     "punten": [
+      "Instroom met casusfeit",
+      "Doorstroom met casusfeit",
+      "Uitstroom met casusfeit"
+     ],
+     "toelichting": "Het IDU-model helpt de problemen te ordenen. Elke fase heeft een eigen knelpunt: moeilijk werven en een slechte ontvangst, geen ontwikkeling, en een hoog verloop zonder te weten waarom. Door per fase een casusfeit te noemen, laat je zien dat je het model toepast. Zo zie je ook dat het verloop samenhangt met de zwakke instroom en doorstroom."
+    },
+    {
+     "vraag": "Welke rol van Ulrich vervult HR bij Helder, en welke rol is nodig gezien de groeiambitie? Onderbouw.",
+     "modelantwoord": "HR vervult vooral de rol van administratief expert (contracten, salarisadministratie). Gezien de groei naar 600 medewerkers en de krappe arbeidsmarkt is de rol van strategische partner nodig: HR moet meedenken over hoe de organisatie genoeg en goed personeel aantrekt en behoudt. Ook employee champion (opkomen voor welzijn en betrokkenheid) past bij het hoge verloop.",
+     "punten": [
+      "Huidige rol: administratief expert",
+      "Gewenste rol strategische partner (of employee champion) met onderbouwing"
+     ],
+     "toelichting": "De rol van HR zegt veel over hoe volwassen Staff is. Bij Helder doet HR alleen administratie, terwijl de organisatie wil groeien in een krappe arbeidsmarkt. Dan moet HR meedenken over de strategie: hoe vinden en houden we genoeg mensen? Daarom is de rol van strategische partner nodig."
+    },
+    {
+     "vraag": "Geef met de drie B's drie concrete maatregelen voor Helder.",
+     "modelantwoord": "Binden: een sterker werkgeversmerk en referral recruitment (medewerkers dragen kandidaten aan), plus een echte onboarding met een buddy. Boeien: functioneringsgesprekken en opleidingen, bijvoorbeeld een traject van schoonmaker naar objectleider. Behouden: exitgesprekken voeren om oorzaken van verloop te achterhalen en daarop te verbeteren, en loopbaanperspectief bieden. Elke maatregel moet aansluiten bij een knelpunt uit de casus.",
+     "punten": [
+      "Binden: concrete maatregel",
+      "Boeien: concrete maatregel",
+      "Behouden: concrete maatregel"
+     ],
+     "toelichting": "De drie B's geven een kader voor maatregelen. Elke B pakt een ander deel van het probleem aan: aantrekken, betrokken houden en vasthouden. De maatregelen moeten aansluiten bij de knelpunten uit de casus, zoals de ontbrekende onboarding en ontwikkeling. Exitgesprekken zijn extra sterk, omdat Helder nu niet weet waarom mensen vertrekken."
+    }
+   ],
+   "versie": "A"
+  },
+  {
+   "id": "fb4-c2",
+   "week": 4,
+   "onderdeel": "Bedrijfskunde",
+   "type": "casus",
+   "titel": "Leiderschap bij Hotel Waalzicht",
+   "casus": "Bij Hotel Waalzicht (fictief) is Sanne sinds kort hoofd housekeeping. Het team bestaat uit drie groepen: ervaren roomattendants die al jaren zelfstandig werken, twee nieuwe studenten die net zijn begonnen, en een ervaren medewerker die na een conflict met de vorige leidinggevende onzeker en gedemotiveerd is. Sanne geeft iedereen elke ochtend precies dezelfde gedetailleerde instructies en controleert elke kamer persoonlijk. Sanne zegt: 'Als ik niet controleer, gaat het mis.'",
+   "subvragen": [
+    {
+     "vraag": "Welk mensbeeld van McGregor en welke klassieke leiderschapsstijl herken je bij Sanne? Onderbouw met de casus.",
+     "modelantwoord": "Theorie X: 'als ik niet controleer, gaat het mis' gaat uit van medewerkers die zonder controle niet goed werken. Daarbij past een autocratische stijl: top-down instructies en strikte controle (elke kamer persoonlijk controleren).",
+     "punten": [
+      "Theorie X met casusfeit",
+      "Autocratische stijl met casusfeit"
+     ],
+     "toelichting": "De uitspraak van Sanne laat zien dat Sanne de medewerkers niet vertrouwt: dat is theorie X. Daar hoort een autocratische stijl bij, met precieze instructies en veel controle. De casus geeft beide feiten, en door ze te noemen onderbouw je je antwoord."
+    },
+    {
+     "vraag": "Adviseer Sanne met situationeel leiderschap van Hersey en Blanchard: welke stijl past bij elke groep?",
+     "modelantwoord": "Ervaren, zelfstandige roomattendants (bekwaam en gemotiveerd): S4 delegeren. Nieuwe studenten (onervaren): S1 instrueren. Ervaren maar onzekere, gedemotiveerde medewerker (bekwaam, mist vertrouwen en motivatie): S3 ondersteunen, met weinig sturing en veel ondersteuning. De kern is dat Sanne de stijl aanpast aan het ontwikkelingsniveau per persoon en per taak, in plaats van iedereen hetzelfde aan te sturen.",
+     "punten": [
+      "Ervaren groep: S4",
+      "Studenten: S1",
+      "Onzekere medewerker: S3",
+      "Kern: stijl aanpassen per medewerker"
+     ],
+     "toelichting": "Hersey en Blanchard stellen dat er geen beste stijl is: de stijl hangt af van de competentie en motivatie van de medewerker. In dit team zijn drie verschillende situaties, en daarom past bij elke groep een andere stijl. De fout van Sanne is dat iedereen hetzelfde wordt aangestuurd."
+    },
+    {
+     "vraag": "Wat zijn de risico's van de huidige stijl voor het team? Gebruik de drie B's of Maslow.",
+     "modelantwoord": "De ervaren roomattendants voelen zich niet vertrouwd en krijgen geen ruimte; hun behoefte aan waardering en zelfontplooiing (Maslow) wordt niet vervuld, wat motivatie kost (boeien) en tot vertrek kan leiden (behouden). De onzekere medewerker krijgt geen ondersteuning, wat de demotivatie versterkt. Bovendien kost persoonlijk elke kamer controleren Sanne veel tijd.",
+     "punten": [
+      "Risico voor ervaren medewerkers met theorie",
+      "Risico voor de onzekere medewerker of efficiëntie",
+      "Koppeling met de drie B's of Maslow"
+     ],
+     "toelichting": "Een stijl die niet past, kost motivatie. Ervaren medewerkers willen waardering en ruimte, hogere behoeften volgens Maslow. Als die ontbreken, raken ze minder betrokken en vertrekken ze eerder, wat slecht is voor boeien en behouden. Daarnaast kost het controleren van elke kamer veel tijd."
+    }
+   ],
+   "versie": "B"
+  },
+  {
+   "id": "fb4-c3",
+   "week": 4,
+   "onderdeel": "Bedrijfskunde",
+   "type": "casus",
+   "titel": "Besluitvorming over een nieuw kantoorconcept",
+   "casus": "Het facilitair team van verzekeraar Zekerwijs (fictief) moet beslissen over een nieuw kantoorconcept, omdat de bezetting door thuiswerken is gedaald naar 45%. De directeur wil 'gewoon een verdieping afstoten, want dat voelt goed'. Twee teamleiders hebben al weken ruzie over welke afdeling straks waar komt te zitten, en praten niet meer met elkaar.",
+   "subvragen": [
+    {
+     "vraag": "Beschrijf hoe het team volgens rationele besluitvorming tot een besluit komt, toegepast op deze casus.",
+     "modelantwoord": "1. Probleemdefinitie: nauwkeurig beschrijven en afbakenen, bijvoorbeeld 'de bezetting is 45%, waardoor huisvestingskosten per gebruikte werkplek te hoog zijn'. Met data over bezetting per dag en afdeling. 2. Mogelijke oplossingen: meerdere alternatieven uitwerken, zoals een verdieping afstoten, een flexconcept invoeren, ruimte onderverhuren of een combinatie. 3. Keuze: de alternatieven afwegen op criteria (kosten, gebruikerstevredenheid, flexibiliteit) en een besluit nemen. De directeur beslist nu niet-rationeel, op gevoel.",
+     "punten": [
+      "Drie fasen juist",
+      "Toegepast op de casus",
+      "Gevoelsbeslissing directeur als niet-rationeel herkend"
+     ],
+     "toelichting": "Rationele besluitvorming voorkomt dat een besluit op gevoel wordt genomen. Eerst bepaal je precies wat het probleem is, met data. Daarna bedenk je meerdere oplossingen, zodat je echt kunt kiezen. Pas dan weeg je af. De directeur slaat de eerste twee stappen over, en dat is niet-rationele besluitvorming."
+    },
+    {
+     "vraag": "Welke conflictstijl hanteren de twee teamleiders nu, en welke interventie raad je aan? Onderbouw.",
+     "modelantwoord": "Ze lijken het conflict te vermijden (niet meer met elkaar praten): het conflict blijft latent aanwezig en wordt niet opgelost. Eerder was er waarschijnlijk sprake van domineren (beiden het eigen belang voorop). Advies: een directe interventie, bijvoorbeeld mediation door een onafhankelijke persoon die helpt samen tot een win-winoplossing te komen (samenwerken). Daarnaast een indirecte interventie: duidelijke criteria voor de indeling van de ruimte vastleggen, zodat zo'n conflict voortaan wordt voorkomen.",
+     "punten": [
+      "Conflictstijl juist herkend met casusfeit",
+      "Passende directe interventie",
+      "Indirecte interventie of samenwerken als doel"
+     ],
+     "toelichting": "Het gedrag van de teamleiders past bij vermijden: het conflict wordt niet uitgesproken en blijft dus bestaan. Omdat ze er zelf niet uitkomen, is een directe interventie nodig. Mediation past, omdat een buitenstaander helpt een oplossing te vinden waar beide achter staan. Duidelijke criteria voorkomen een volgend conflict."
+    }
+   ],
+   "versie": "C"
+  },
+  {
+   "id": "fb5-m01",
+   "week": 5,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Een organisatie wil nagaan of haar personeelsbestand vergrijst en welke functies moeilijk te vervullen zijn. Welk thema van de Staff-opdracht is dit?",
+   "opties": [
+    "Personeelsopbouw",
+    "Instroombeleid",
+    "Lerende organisatie",
+    "Uitstroom"
+   ],
+   "juist": 0,
+   "uitleg": "Personeelsopbouw: aantal medewerkers, leeftijdsopbouw, vergrijzing, moeilijk vervulbare functies, diversiteit en de risico's daarvan.",
+   "versie": "A"
+  },
+  {
+   "id": "fb5-m02",
+   "week": 5,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Medewerkers dragen zelf kandidaten uit hun netwerk aan voor een vacature. Hoe heet deze wervingsmethode?",
+   "opties": [
+    "Headhunting",
+    "Interne werving",
+    "Onboarding",
+    "Referral recruitment"
+   ],
+   "juist": 3,
+   "uitleg": "Bij referral recruitment werven medewerkers via hun eigen netwerk. Headhunters worden vooral voor hogere functies ingezet.",
+   "versie": "B"
+  },
+  {
+   "id": "fb5-m03",
+   "week": 5,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Hoe wordt kennis volgens de Staff-opdracht geborgd in een lerende organisatie?",
+   "opties": [
+    "Door kennis vooral bij de leidinggevende te bewaren",
+    "Door alleen ervaren medewerkers aan te nemen",
+    "Door kennis te delen en vast te leggen bij vertrek",
+    "Door minder functioneringsgesprekken te voeren"
+   ],
+   "juist": 2,
+   "uitleg": "In een lerende organisatie wordt kennis gedeeld in plaats van vastgehouden, en geborgd wanneer medewerkers vertrekken.",
+   "versie": "C"
+  },
+  {
+   "id": "fb5-m04",
+   "week": 5,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Welk instrument hoort bij de uitstroomfase?",
+   "opties": [
+    "Een introductieprogramma",
+    "Een exitgesprek",
+    "Een loopbaangesprek",
+    "Een assessment"
+   ],
+   "juist": 1,
+   "uitleg": "Exitgesprekken horen bij uitstroom: je achterhaalt waarom medewerkers vertrekken en verbetert het beleid.",
+   "versie": "A"
+  },
+  {
+   "id": "fb5-m05",
+   "week": 5,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Een organisatie geeft medewerkers een bonus als de klanttevredenheid boven de 8 uitkomt. Wat is dit?",
+   "opties": [
+    "Variabele beloning",
+    "Een primaire arbeidsvoorwaarde",
+    "Een tertiaire arbeidsvoorwaarde",
+    "Competentiemanagement"
+   ],
+   "juist": 0,
+   "uitleg": "Beloning die afhangt van prestaties is variabele beloning. Die wordt volgens de les steeds populairder naast de vaste beloning.",
+   "versie": "B"
+  },
+  {
+   "id": "fb5-m06",
+   "week": 5,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "In welke B van modern personeelsbeleid passen interessant werk, ontwikkelmogelijkheden en goed leiderschap vooral?",
+   "opties": [
+    "Binden",
+    "Behouden",
+    "Belonen",
+    "Boeien"
+   ],
+   "juist": 3,
+   "uitleg": "Boeien is medewerkers gemotiveerd en betrokken houden, onder meer met interessant werk, ontwikkeling en goed leiderschap.",
+   "versie": "C"
+  },
+  {
+   "id": "fb5-m07",
+   "week": 5,
+   "onderdeel": "Ondernemingsrecht",
+   "type": "mc",
+   "vraag": "Welk orgaan heeft bij een nv en een bv de bevoegdheid om over statutenwijziging en dividend te beslissen?",
+   "opties": [
+    "Het bestuur",
+    "De raad van commissarissen",
+    "De algemene vergadering (ava)",
+    "De ondernemingsraad"
+   ],
+   "juist": 2,
+   "uitleg": "De algemene vergadering van aandeelhouders (ava) beslist onder meer over statutenwijziging, uitgifte van aandelen, benoeming en ontslag van bestuurders en commissarissen, dividend en fusies.",
+   "versie": "A"
+  },
+  {
+   "id": "fb5-m08",
+   "week": 5,
+   "onderdeel": "Ondernemingsrecht",
+   "type": "mc",
+   "vraag": "Wat is een DGA?",
+   "opties": [
+    "Een commissaris die toezicht houdt op het bestuur",
+    "Een directeur die ook grootaandeelhouder is",
+    "Een aandeelhouder zonder stemrecht",
+    "Een externe accountant van de bv"
+   ],
+   "juist": 1,
+   "uitleg": "DGA staat voor directeur-grootaandeelhouder: iemand die bestuurder is en tegelijk een groot deel van de aandelen heeft, vaak in een bv.",
+   "versie": "B"
+  },
+  {
+   "id": "fb5-m09",
+   "week": 5,
+   "onderdeel": "Ondernemingsrecht",
+   "type": "mc",
+   "vraag": "De bestuurders van een pas opgerichte bv hebben de bv nog niet ingeschreven in het handelsregister. Wie is aansprakelijk voor een overeenkomst die een bestuurder in die periode sluit?",
+   "opties": [
+    "Iedere bestuurder, hoofdelijk naast de bv",
+    "Alleen de bv",
+    "Alleen de notaris die de akte passeerde",
+    "Alleen de aandeelhouders van de bv"
+   ],
+   "juist": 0,
+   "uitleg": "Zolang de bv niet is ingeschreven, is iedere bestuurder naast de bv hoofdelijk aansprakelijk voor rechtshandelingen waardoor de bv wordt gebonden (art. 2:180 BW).",
+   "versie": "C"
+  },
+  {
+   "id": "fb5-m10",
+   "week": 5,
+   "onderdeel": "Ondernemingsrecht",
+   "type": "mc",
+   "vraag": "Hoe vertegenwoordigt het bestuur van een vereniging de vereniging, als de statuten niets anders bepalen?",
+   "opties": [
+    "Iedere bestuurder afzonderlijk",
+    "Alleen de voorzitter",
+    "Alleen de algemene ledenvergadering",
+    "Het bestuur collectief (gezamenlijk)"
+   ],
+   "juist": 3,
+   "uitleg": "Het bestuur vertegenwoordigt de vereniging (art. 2:45 BW), in beginsel collectief. De statuten kunnen de bevoegdheid ook aan een of meer bestuurders geven.",
+   "versie": "A"
+  },
+  {
+   "id": "fb5-m11",
+   "week": 5,
+   "onderdeel": "Ondernemingsrecht",
+   "type": "mc",
+   "vraag": "Een informele vereniging staat wel ingeschreven in het handelsregister. Wanneer zijn de bestuurders persoonlijk aansprakelijk voor een schuld?",
+   "opties": [
+    "Altijd, hoofdelijk naast de vereniging",
+    "Nooit, want de vereniging is een rechtspersoon",
+    "Als de vereniging waarschijnlijk niet zal betalen",
+    "Alleen als de ledenvergadering daarmee instemt"
+   ],
+   "juist": 2,
+   "uitleg": "Na inschrijving zijn bestuurders van een informele vereniging alleen aansprakelijk als de wederpartij aannemelijk maakt dat de vereniging niet aan de verbintenis zal voldoen (art. 2:30 lid 4 BW). Zonder inschrijving zijn ze hoofdelijk naast de vereniging aansprakelijk (art. 2:30 lid 2 BW).",
+   "versie": "B"
+  },
+  {
+   "id": "fb5-m12",
+   "week": 5,
+   "onderdeel": "Ondernemingsrecht",
+   "type": "mc",
+   "vraag": "Wat is een blokkeringsregeling bij een bv?",
+   "opties": [
+    "Een verbod op het uitkeren van dividend",
+    "Een regeling die de vrije overdracht van aandelen beperkt",
+    "Een clausule waardoor twee bestuurders moeten tekenen",
+    "Een regeling die faillissement blokkeert"
+   ],
+   "juist": 1,
+   "uitleg": "Een blokkeringsregeling beperkt de overdraagbaarheid van aandelen, bijvoorbeeld via een aanbiedingsplicht aan de andere aandeelhouders. Zo houdt een bv haar besloten karakter (art. 2:195 BW).",
+   "versie": "C"
+  },
+  {
+   "id": "fb5-o1",
+   "week": 5,
+   "onderdeel": "Bedrijfskunde",
+   "type": "open",
+   "vraag": "Je onderzoekt het beloningsbeleid van je opdrachtgever. Welke vragen stel je, en hoe beoordeel je of het beleid bijdraagt aan de drie B's?",
+   "modelantwoord": "Vragen: welke primaire arbeidsvoorwaarden (salaris), secundaire (cao, pensioen, reiskosten) en tertiaire (auto van de zaak, laptop, sportabonnement) biedt de organisatie? Is er prestatiebeloning of zijn er bonussen? Is het salaris concurrerend ten opzichte van de arbeidsmarkt? Beoordeling: een concurrerend salaris en aantrekkelijke secundaire voorwaarden helpen binden (aantrekken); prestatiebeloning en erkenning kunnen boeien; een beloning die achterblijft bij de markt verhoogt het verloop (behouden). Je onderbouwt met cijfers en vergelijkingen, en doet een aanbeveling.",
+   "punten": [
+    "Primair, secundair en tertiair juist",
+    "Prestatiebeloning en marktconformiteit als vragen",
+    "Koppeling met de drie B's"
+   ],
+   "versie": "A",
+   "toelichting": "Beloning is een belangrijk instrument in de doorstroomfase. Door alle soorten arbeidsvoorwaarden te onderzoeken en te vergelijken met de markt, zie je of de organisatie aantrekkelijk is. De koppeling met de drie B's laat zien wat beloning doet: aantrekken, motiveren en vasthouden. Een beloning die achterblijft, verklaart vaak een hoog verloop."
+  },
+  {
+   "id": "fb5-o2",
+   "week": 5,
+   "onderdeel": "Ondernemingsrecht",
+   "type": "open",
+   "vraag": "Vergelijk de nv en de bv op vier punten: karakter, verhandelbaarheid van aandelen, dwingend recht en oprichting.",
+   "modelantwoord": "Karakter: de nv is openbaar (soms beursgenoteerd), de bv besloten (bijvoorbeeld een familiebedrijf). Aandelen: bij de nv vrij verhandelbaar, bij de bv vaak beperkt door een blokkeringsregeling. Dwingend recht: bij de nv meer, bij de bv minder, dus meer vrijheid. Oprichting: beide bij notariële akte met statuten; voor de nv geldt een minimumkapitaal van € 45.000, voor de bv geen minimumkapitaal, zodat de bv makkelijker op te richten is.",
+   "punten": [
+    "Karakter en aandelen juist",
+    "Dwingend recht juist",
+    "Oprichting en minimumkapitaal juist"
+   ],
+   "versie": "B",
+   "toelichting": "De nv en de bv lijken op elkaar, want beide zijn rechtspersonen met aandeelhouders. Het verschil zit in hoe open ze zijn. De nv is gemaakt voor kapitaal van veel beleggers, met vrij verhandelbare aandelen en meer regels. De bv is besloten en flexibeler, zonder minimumkapitaal. Dat maakt de bv geschikter voor familiebedrijven en het mkb."
+  },
+  {
+   "id": "fb5-o3",
+   "week": 5,
+   "onderdeel": "Ondernemingsrecht",
+   "type": "open",
+   "vraag": "Leg uit wanneer een bestuurder van een nv of bv persoonlijk aansprakelijk kan zijn, ondanks de hoofdregel dat de rechtspersoon zelf aansprakelijk is. Noem minstens vier situaties met artikelen.",
+   "modelantwoord": "Hoofdregel: de rechtspersoon is zelf aansprakelijk. Uitzonderingen: (1) handelen namens een nv of bv in oprichting: de handelende persoon is hoofdelijk aansprakelijk tot de vennootschap bekrachtigt (art. 2:93 en 2:203 BW); (2) de vennootschap is niet ingeschreven in het handelsregister: iedere bestuurder hoofdelijk naast de vennootschap (art. 2:69 en 2:180 BW); (3) onbehoorlijk bestuur tegenover de vennootschap (art. 2:9 BW); (4) balansaansprakelijkheid bij een misleidende jaarrekening (bij de bv art. 2:249 BW); (5) bij faillissement door kennelijk onbehoorlijk bestuur (bij de bv art. 2:248 BW).",
+   "punten": [
+    "Hoofdregel genoemd",
+    "Twee situaties met artikel juist",
+    "Nog twee situaties met artikel juist"
+   ],
+   "versie": "C",
+   "toelichting": "De hoofdregel beschermt bestuurders: de rechtspersoon draagt de schulden. Maar als een bestuurder zich niet aan de regels houdt, vervalt die bescherming. Bij handelen vóór de oprichting of zonder inschrijving is er nog geen goede bescherming van de schuldeisers. Bij onbehoorlijk bestuur, een misleidende jaarrekening of faillissement heeft de bestuurder schade veroorzaakt."
+  },
+  {
+   "id": "fb5-c1",
+   "week": 5,
+   "onderdeel": "Bedrijfskunde",
+   "type": "casus",
+   "titel": "Staff-analyse bij Zorggroep Linde",
+   "casus": "Zorggroep Linde (fictief) heeft 900 medewerkers, waarvan 40% ouder dan 55. Er staan 60 vacatures open, vooral voor verpleegkundigen en technische medewerkers. De zorggroep werft alleen via de eigen website. Nieuwe medewerkers krijgen een introductiedag, maar hun laptop en pas zijn vaak pas na twee weken klaar. Functioneringsgesprekken worden 'als er tijd is' gevoerd. Het verloop onder medewerkers jonger dan 30 is hoog; bij exitgesprekken noemen zij vooral 'geen doorgroeimogelijkheden'.",
+   "subvragen": [
+    {
+     "vraag": "Welke risico's ontstaan door de personeelsopbouw van Zorggroep Linde?",
+     "modelantwoord": "Vergrijzing: 40% is ouder dan 55, dus de komende jaren gaan veel medewerkers met pensioen; dat geeft kennisverlies en nog meer vacatures. Moeilijk vervulbare functies (verpleegkundigen, techniek) maken het opvullen lastig. Het hoge verloop onder jongeren zorgt dat er weinig opvolging is. Samen bedreigt dit de continuïteit van de zorg en het facilitaire onderhoud.",
+     "punten": [
+      "Vergrijzing en kennisverlies",
+      "Moeilijk vervulbare functies en verloop jongeren",
+      "Gevolg voor de continuïteit"
+     ],
+     "toelichting": "De personeelsopbouw laat zien waar de risico's voor de toekomst zitten. Veel medewerkers boven de 55 betekent dat er de komende jaren veel vertrekken, met kennis. Als de vacatures nu al moeilijk te vullen zijn en jongeren snel weggaan, wordt dat probleem groter. Een sterk antwoord legt de link met de continuïteit van de organisatie."
+    },
+    {
+     "vraag": "Beoordeel de instroom en de onboarding, en geef twee verbeteringen.",
+     "modelantwoord": "Instroom: werven alleen via de eigen website is beperkt in een krappe arbeidsmarkt; er worden geen andere kanalen gebruikt (sociale media, referral recruitment, samenwerking met opleidingen). Onboarding: er is een introductiedag, maar inwerken en middelen schieten tekort (laptop en pas na twee weken), wat het binden en sneller productief worden belemmert. Verbeteringen: meer wervingskanalen, bijvoorbeeld referral recruitment en stages; en middelen klaar hebben op de eerste dag met een inwerkprogramma en buddy (socialiseren en inwerken).",
+     "punten": [
+      "Instroom beoordeeld met casusfeit",
+      "Onboarding beoordeeld met casusfeit",
+      "Twee passende verbeteringen"
+     ],
+     "toelichting": "In een krappe arbeidsmarkt is werven via één kanaal te weinig. Daarnaast laat de casus zien dat onboarding meer is dan een introductiedag: zonder laptop en pas kan een nieuwe medewerker niet goed beginnen. De verbeteringen moeten precies deze knelpunten aanpakken."
+    },
+    {
+     "vraag": "Welke maatregelen in de doorstroomfase helpen het verloop onder jongeren te verminderen? Koppel aan de drie B's.",
+     "modelantwoord": "Vaste functioneringsgesprekken (niet 'als er tijd is') om ontwikkeling te bespreken, loopbaanontwikkeling met zichtbare doorgroeipaden (bijvoorbeeld van medewerker naar senior of teamleider) en opleidingsmogelijkheden of competentiemanagement. Dit sluit aan bij de vertrekreden uit de exitgesprekken. Het versterkt boeien (perspectief en ontwikkeling) en behouden (minder ongewenst verloop).",
+     "punten": [
+      "Concrete doorstroommaatregelen",
+      "Koppeling met de vertrekreden uit de casus",
+      "Koppeling met boeien en behouden"
+     ],
+     "toelichting": "De exitgesprekken geven de oorzaak van het verloop: geen doorgroeimogelijkheden. De maatregelen moeten die oorzaak aanpakken, en die zitten in de doorstroomfase: gesprekken, loopbaanpaden en opleiding. Zo versterk je boeien en behouden."
+    }
+   ],
+   "versie": "A"
+  },
+  {
+   "id": "fb5-c2",
+   "week": 5,
+   "onderdeel": "Ondernemingsrecht",
+   "type": "casus",
+   "titel": "Rechtsvorm voor de samenwerking van drie scholen",
+   "casus": "Drie scholen in Arnhem (fictief) willen samen een organisatie oprichten voor hun schoonmaak, catering en beveiliging. Ze willen geen winst maken; eventueel overschot moet terugvloeien naar het onderwijs. Ze willen een gebouw kopen voor een centrale keuken. Een van de schoolleiders stelt voor: 'We spreken het gewoon mondeling af en noemen het een vereniging.' Een ander wil een stichting.",
+   "subvragen": [
+    {
+     "vraag": "Wat zijn de juridische gevolgen als ze mondeling een vereniging oprichten, gezien het plan om een gebouw te kopen? Noem het artikel.",
+     "modelantwoord": "Een mondeling opgerichte vereniging is een informele vereniging (zonder notariële akte met statuten). Zo'n vereniging kan geen registergoederen verkrijgen, dus geen gebouw kopen, en kan geen erfgenaam zijn (art. 2:30 lid 1 BW). Daarnaast zijn de bestuurders aansprakelijk: hoofdelijk naast de vereniging zolang die niet is ingeschreven (art. 2:30 lid 2 BW). Voor het gebouw is dus een formele vereniging nodig, opgericht bij notariële akte (art. 2:27 BW).",
+     "punten": [
+      "Informele vereniging herkend",
+      "Geen registergoederen, art. 2:30 BW",
+      "Formele vereniging of andere oplossing als advies"
+     ],
+     "toelichting": "Een mondeling opgerichte vereniging is informeel. Volgens art. 2:30 BW kan zo'n vereniging geen registergoederen krijgen, en een gebouw is een registergoed. De scholen kunnen hun plan dus niet uitvoeren zonder notariële akte. Ook de aansprakelijkheid van de bestuurders is een reden om een formele vereniging op te richten."
+    },
+    {
+     "vraag": "Vergelijk de vereniging en de stichting voor deze situatie en geef een onderbouwd advies.",
+     "modelantwoord": "Vereniging: heeft leden (hier de drie scholen) die via de algemene ledenvergadering invloed hebben, met één stem per lid (art. 2:38 BW); winstuitkering aan leden is niet toegestaan. Stichting: heeft geen leden (art. 2:285 BW), het bestuur heeft veel vrijheid en benoemt vaak zelf nieuwe bestuurders; uitkeringen aan oprichters en bestuurders zijn verboden, uitkeringen met een ideële of sociale strekking mogen (art. 2:285 lid 3 BW). Advies: een formele vereniging past goed, omdat de drie scholen dan als leden zeggenschap houden over de samenwerking. Een stichting is verdedigbaar als de scholen invloed regelen via de statuten (bijvoorbeeld bestuurszetels per school). Beide moeten bij notariële akte, en het overschot kan via de begroting naar het onderwijs.",
+     "punten": [
+      "Kenmerken vereniging juist met artikel",
+      "Kenmerken stichting juist met artikel",
+      "Onderbouwd advies passend bij de wens tot zeggenschap"
+     ],
+     "toelichting": "Het belangrijkste verschil tussen vereniging en stichting is of er leden zijn. Bij een vereniging hebben de scholen als leden invloed via de algemene vergadering. Bij een stichting zijn er geen leden en heeft het bestuur veel vrijheid. Omdat de scholen samen willen beslissen, ligt een vereniging voor de hand."
+    }
+   ],
+   "versie": "B"
+  },
+  {
+   "id": "fb5-c3",
+   "week": 5,
+   "onderdeel": "Ondernemingsrecht",
+   "type": "casus",
+   "titel": "Problemen bij Sportwinkel De Kooi B.V.",
+   "casus": "De Kooi B.V. (fictief) heeft drie bestuurders. Volgens de statuten mag iedere bestuurder de bv zelfstandig vertegenwoordigen tot € 5.000; daarboven moeten twee bestuurders tekenen. Bestuurder Kim koopt zonder overleg voor € 12.000 aan fietsen voor de winkel. Vóór de oprichting van de bv had Kim ook al een huurcontract gesloten namens 'De Kooi B.V. i.o.'. De bv heeft dat contract na de oprichting nooit bekrachtigd.",
+   "subvragen": [
+    {
+     "vraag": "Moet de bv de leverancier van de fietsen het hele bedrag betalen? Onderbouw met het artikel.",
+     "modelantwoord": "Ja. Iedere bestuurder is bevoegd de bv te vertegenwoordigen (art. 2:240 lid 2 BW), en die bevoegdheid is onbeperkt en onvoorwaardelijk; een beperking in de statuten, zoals het grensbedrag, kan alleen de vennootschap inroepen en werkt niet tegenover de leverancier (art. 2:240 lid 3 BW). De bv moet dus € 12.000 betalen. Intern kan de bv Kim aanspreken wegens onbehoorlijke taakvervulling (art. 2:9 BW).",
+     "punten": [
+      "Bv betaalt het hele bedrag",
+      "Art. 2:240 BW juist toegepast (grensbedrag werkt niet extern)",
+      "Interne aansprakelijkheid art. 2:9 BW"
+     ],
+     "toelichting": "Een derde moet erop kunnen vertrouwen dat een bestuurder de bv mag vertegenwoordigen. Daarom bepaalt art. 2:240 BW dat een beperking in de statuten, zoals een grensbedrag, niet tegen de leverancier werkt. De bv moet betalen. Intern kan de bv de bestuurder wel aanspreken, omdat die de afspraken heeft geschonden."
+    },
+    {
+     "vraag": "Wie is aansprakelijk voor het huurcontract van vóór de oprichting? Noem het artikel.",
+     "modelantwoord": "Het contract is gesloten namens een bv in oprichting. De bv is alleen gebonden als ze de handeling na oprichting bekrachtigt. Omdat dat niet is gebeurd, is Kim als handelende persoon hoofdelijk aansprakelijk voor het huurcontract (art. 2:203 BW).",
+     "punten": [
+      "Bv in oprichting herkend",
+      "Geen bekrachtiging: handelende persoon aansprakelijk, art. 2:203 BW"
+     ],
+     "toelichting": "Voor de oprichting bestaat de bv nog niet, dus kan die niet gebonden zijn. Art. 2:203 BW bepaalt dat de handelende persoon aansprakelijk is totdat de bv de handeling na oprichting bekrachtigt. Omdat de bv dat niet heeft gedaan, blijft Kim aansprakelijk."
+    }
+   ],
+   "versie": "C"
+  },
+  {
+   "id": "fb6-m01",
+   "week": 6,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Wat zijn de drie hoofddashboardmeters voor een facilitair manager volgens de les?",
+   "opties": [
+    "Klanttevredenheid, serviceniveau en kosten",
+    "Omzet, winst en marktaandeel van de organisatie",
+    "Verzuim, verloop en openstaande vacatures",
+    "Energieverbruik, afval en CO2-uitstoot"
+   ],
+   "juist": 0,
+   "uitleg": "De les noemt klanttevredenheid, serviceniveau (kwaliteit) en kosten als hoofddashboardmeters voor een FM'er.",
+   "versie": "A"
+  },
+  {
+   "id": "fb6-m02",
+   "week": 6,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Wat is volgens de les de relatieve betekenis van kwaliteit?",
+   "opties": [
+    "Een product is degelijk, duurzaam en betrouwbaar in gebruik",
+    "Een product voldoet aantoonbaar aan de geldende ISO-norm",
+    "Een product is goedkoper dan het product van de concurrent",
+    "Aansluiten bij de verwachting van de klant"
+   ],
+   "juist": 3,
+   "uitleg": "De relatieve betekenis is verwachtingenmanagement: aansluiten bij wat de klant wil, in vergelijking met de concurrentie. Degelijk, duurzaam en betrouwbaar is de technische (traditionele) betekenis.",
+   "versie": "B"
+  },
+  {
+   "id": "fb6-m03",
+   "week": 6,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Wat bedoelt de les met 'de ketting is zo sterk als de zwakste schakel' bij TQM?",
+   "opties": [
+    "Dat alleen de laatste stap van het proces telt voor de kwaliteit",
+    "Dat kwaliteit vooral de verantwoordelijkheid van de kwaliteitsafdeling is",
+    "Dat één zwakke schakel in de keten de kwaliteit van het geheel bepaalt",
+    "Dat kwaliteit alleen bij leveranciers moet worden gecontroleerd"
+   ],
+   "juist": 2,
+   "uitleg": "Bij integrale kwaliteitszorg is iedereen in de hele keten verantwoordelijk voor de kwaliteit richting de eindklant. Eén zwakke schakel bepaalt hoe sterk de hele keten is.",
+   "versie": "C"
+  },
+  {
+   "id": "fb6-m04",
+   "week": 6,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "In welke fase van de PDCA-cirkel formuleer je SMART-doelen en een plan van aanpak?",
+   "opties": [
+    "Plan",
+    "Do",
+    "Check",
+    "Act"
+   ],
+   "juist": 0,
+   "uitleg": "In de Plan-fase bepaal je het doel, breng je het probleem en de oorzaken in kaart en maak je een plan met SMART-doelen.",
+   "versie": "A"
+  },
+  {
+   "id": "fb6-m05",
+   "week": 6,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Waarom is innovatie volgens de notities vaak het 'ondergeschoven kindje' bij het opstellen van een Balanced Scorecard?",
+   "opties": [
+    "Omdat managementteams hun doelen vooral op andere gebieden kiezen",
+    "Omdat innovatie in een scorecard niet meetbaar te maken is",
+    "Omdat innovatie wettelijk geen onderdeel mag zijn van de topcard",
+    "Omdat innovatie alleen bij de afdeling Research and Development hoort"
+   ],
+   "juist": 0,
+   "uitleg": "Een naar binnen gericht team kiest doelen op financiën, processen en personeel; een naar buiten gericht team op financiën, klant en markt. Innovatie schiet er in beide gevallen bij in.",
+   "versie": "B"
+  },
+  {
+   "id": "fb6-m06",
+   "week": 6,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Wat is Kaizen?",
+   "opties": [
+    "Een Europese certificeringsnorm voor kwaliteitsmanagement",
+    "Een meetinstrument voor de tevredenheid van klanten",
+    "Een model om organisatieculturen te typeren",
+    "Japanse filosofie van continu verbeteren door iedereen"
+   ],
+   "juist": 3,
+   "uitleg": "Kaizen is een Japanse filosofie waarin kwaliteit het continue referentiekader is: continu verbeteren door teamwork, discipline, arbeidsmoraal en kwaliteitscirkels.",
+   "versie": "C"
+  },
+  {
+   "id": "fb6-m07",
+   "week": 6,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Welk niveau van Schein bevat de basisveronderstellingen, die vaak onbewust zijn?",
+   "opties": [
+    "Artefacten",
+    "Beleden waarden",
+    "Onderliggende waarden",
+    "Symbolen"
+   ],
+   "juist": 2,
+   "uitleg": "De onderliggende waarden zijn de basisveronderstellingen, zoals opvattingen over de menselijke natuur of over tijd. Ze worden vooral bepaald door de leden en oprichters.",
+   "versie": "A"
+  },
+  {
+   "id": "fb6-m08",
+   "week": 6,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Een advocatenmaatschap met partners die vooral hun eigen cliënten bedienen en weinig samenwerken. Welke cultuur van Handy past?",
+   "opties": [
+    "Machtscultuur",
+    "Personencultuur",
+    "Rolcultuur",
+    "Taakcultuur"
+   ],
+   "juist": 1,
+   "uitleg": "Personencultuur: zelfstandige professionals met veel eigen zeggenschap, zoals maatschappen van vrije beroepen. De manager werkt zelf mee.",
+   "versie": "B"
+  },
+  {
+   "id": "fb6-m09",
+   "week": 6,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Welke cultuur van Handy kenmerkt zich door veel regels en procedures, waarbij de functie bepaalt wat iemand kan?",
+   "opties": [
+    "Rolcultuur",
+    "Machtscultuur",
+    "Personencultuur",
+    "Taakcultuur"
+   ],
+   "juist": 0,
+   "uitleg": "In de rolcultuur houdt iedereen zich aan de formele rol. Niet de persoon, maar de functie bepaalt wat iemand kan.",
+   "versie": "C"
+  },
+  {
+   "id": "fb6-m10",
+   "week": 6,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "In welke mate accepteren minder machtigen in een organisatie of land dat macht ongelijk verdeeld is? Welke dimensie van Hofstede is dit?",
+   "opties": [
+    "Onzekerheidsvermijding",
+    "Individualisme",
+    "Masculiniteit",
+    "Machtsafstand"
+   ],
+   "juist": 3,
+   "uitleg": "Machtsafstand gaat over de acceptatie van ongelijke machtsverdeling. Onzekerheidsvermijding gaat over hoe bedreigend onzekere situaties worden ervaren.",
+   "versie": "A"
+  },
+  {
+   "id": "fb6-m11",
+   "week": 6,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Welke factor noemt Handy niet als factor die de cultuur bepaalt?",
+   "opties": [
+    "Omgeving",
+    "Omvang",
+    "Beurskoers",
+    "Doelstelling"
+   ],
+   "juist": 2,
+   "uitleg": "Handy noemt omgeving, medewerkers, aard van de leiding en de geschiedenis, omvang, beschikbare hulpmiddelen en kennis, en doelstelling.",
+   "versie": "B"
+  },
+  {
+   "id": "fb6-m12",
+   "week": 6,
+   "onderdeel": "Bedrijfskunde",
+   "type": "mc",
+   "vraag": "Welke methode gebruik je volgens de les om de heersende en de gewenste bedrijfscultuur vast te stellen?",
+   "opties": [
+    "De PDCA-cirkel van Deming",
+    "De methode van Cameron en Quinn",
+    "Het INK-managementmodel",
+    "Het veranderingsmodel van Kotter"
+   ],
+   "juist": 1,
+   "uitleg": "Cameron en Quinn bieden een methode om de huidige en gewenste cultuur in kaart te brengen. Kotter beschrijft de fasen van het veranderingsproces.",
+   "versie": "C"
+  },
+  {
+   "id": "fb6-o1",
+   "week": 6,
+   "onderdeel": "Bedrijfskunde",
+   "type": "open",
+   "vraag": "Leg uit wat het INK-managementmodel is, uit welke aandachtsgebieden het bestaat en waarom het een Rijnlands model heet.",
+   "modelantwoord": "Het INK-managementmodel (Instituut Nederlandse Kwaliteit) is een integraal model voor evaluatie, ontwikkeling en sturing van profit- en non-profitorganisaties. Het heeft tien aandachtsgebieden: vijf organisatiegebieden (wat de organisatie doet), vier resultaatgebieden (de waarde voor belanghebbenden) en verbeteren en vernieuwen (leren en veranderen). De gebieden zijn met elkaar verbonden. Het model is open en niet voorschrijvend: best practices zijn inspiratie, geen norm. Het heet Rijnlands omdat het zoekt naar een balans tussen de belangen van alle belanghebbenden, niet alleen die van aandeelhouders. Het is gemoderniseerd tot INK.next.",
+   "punten": [
+    "Doel en integraal karakter",
+    "Tien aandachtsgebieden: vijf, vier en verbeteren en vernieuwen",
+    "Open, niet voorschrijvend",
+    "Rijnlands: balans tussen belanghebbenden"
+   ],
+   "versie": "A",
+   "toelichting": "Het INK-model kijkt naar de hele organisatie, en daarom heet het integraal. Het verbindt wat de organisatie doet met wat het oplevert voor belanghebbenden, en voegt leren en verbeteren toe. Het model schrijft niets voor; het geeft inspiratie. De term Rijnlands geeft aan dat niet alleen de aandeelhouder telt, maar alle belanghebbenden."
+  },
+  {
+   "id": "fb6-o2",
+   "week": 6,
+   "onderdeel": "Bedrijfskunde",
+   "type": "open",
+   "vraag": "Werk voor de schoonmaakdienst van een kantoor één KSF uit met drie bijbehorende KPI's. Leg eerst het verschil tussen een KSF en een KPI uit.",
+   "modelantwoord": "Een KSF (kritische succesfactor) is een doelstelling of doorslaggevend succesgebied: wat is essentieel om het doel te bereiken. Een KPI (kritische prestatie-indicator) is de meetbare waarde, vaak een getal of percentage, waarmee je controleert of je op koers ligt: hoeveel. Voorbeeld KSF: 'schone en hygiënische werkplekken'. KPI's: gemiddelde score bij de maandelijkse kwaliteitsmeting (steekproef van ruimtes) van minimaal 85%; maximaal 5 klachten per maand; gebruikerstevredenheid over schoonmaak minimaal 7,5. Een goede KPI is meetbaar en heeft een norm.",
+   "punten": [
+    "KSF juist uitgelegd",
+    "KPI juist uitgelegd",
+    "Passende KSF",
+    "Drie meetbare KPI's met norm"
+   ],
+   "versie": "B",
+   "toelichting": "Een KSF zegt wat belangrijk is, een KPI maakt het meetbaar. Zonder KPI weet je niet of je doel gehaald wordt, en zonder KSF weet je niet waarom je iets meet. Een goede KPI heeft een getal en een norm, zoals 'maximaal 5 klachten per maand'. Daarom moeten de drie KPI's meetbaar zijn."
+  },
+  {
+   "id": "fb6-o3",
+   "week": 6,
+   "onderdeel": "Bedrijfskunde",
+   "type": "open",
+   "vraag": "Beschrijf de drie cultuurniveaus van Schein en geef bij elk niveau een voorbeeld uit een organisatie die je kent of uit de facilitaire praktijk.",
+   "modelantwoord": "Artefacten: de zichtbare uitingen, zoals kleding, inrichting van het kantoor, deuren open of dicht, vaste plekken in het restaurant, symbolen, slogans en ceremonies. Voorbeeld: een open kantoortuin zonder eigen kamers voor managers. Beleden waarden: wat de organisatie uitdraagt, zoals kernwaarden op de website ('wij zijn open en toegankelijk'). Onderliggende waarden: de basisveronderstellingen, vaak onbewust, zoals 'iedereen is gelijkwaardig' of juist 'mensen moeten gecontroleerd worden'. Ze gaan over de aard van menselijk handelen, tijd, de menselijke natuur, menselijke relaties en homogeniteit tegenover diversiteit. Sterk antwoord: laat zien of de niveaus met elkaar kloppen.",
+   "punten": [
+    "Artefacten juist met voorbeeld",
+    "Beleden waarden juist met voorbeeld",
+    "Onderliggende waarden juist met voorbeeld"
+   ],
+   "versie": "C",
+   "toelichting": "Schein laat zien dat cultuur lagen heeft, van zichtbaar tot onbewust. Artefacten kun je zien, beleden waarden kun je lezen, maar de onderliggende waarden moet je achterhalen. In een analyse is het sterk om te laten zien of de lagen met elkaar kloppen. Een organisatie die openheid belooft maar overal deuren dicht heeft, zegt iets over haar echte waarden."
+  },
+  {
+   "id": "fb6-c1",
+   "week": 6,
+   "onderdeel": "Bedrijfskunde",
+   "type": "casus",
+   "titel": "Skills bij Cateraar Puur",
+   "casus": "Cateraar Puur (fictief) levert lunch aan 25 kantoren. Puur onderscheidt zich met 100% biologische, lokale producten en koks die op locatie koken. Concurrenten werken met kant-en-klare maaltijden uit een centrale keuken en zijn 20% goedkoper. De klanttevredenheid bij Puur is hoog (8,4), maar de kosten stijgen en er zijn steeds meer klachten over wachttijden bij de uitgifte. Puur werkt niet met een kwaliteitssysteem en meet alleen de omzet.",
+   "subvragen": [
+    {
+     "vraag": "Wat is de unieke sleutelpositie van Puur, en welke skills heeft Puur daarvoor nodig?",
+     "modelantwoord": "De sleutelpositie: biologische, lokale producten en koken op locatie, wat een unieke kwaliteit en beleving oplevert (differentiatie, product leadership of customer intimacy). Benodigde skills: vakmanschap van koks (vers koken op locatie), inkoop en relaties met lokale leveranciers, gastvrijheid en klantcontact. De sleutelpositie bepaalt de skills: een concurrent met een centrale keuken heeft vooral logistieke en kostenbeheersingsskills nodig.",
+     "punten": [
+      "Sleutelpositie juist uit de casus",
+      "Passende skills genoemd",
+      "Koppeling tussen sleutelpositie en skills"
+     ],
+     "toelichting": "De sleutelpositie is waar Puur zich in onderscheidt: biologisch, lokaal en vers op locatie. Om dat waar te maken, heeft Puur andere skills nodig dan een concurrent met een centrale keuken. Die koppeling tussen sleutelpositie en skills is de kern van de S van Skills."
+    },
+    {
+     "vraag": "Puur wil de wachttijden bij de uitgifte verminderen. Beschrijf een aanpak met de PDCA-cirkel.",
+     "modelantwoord": "Plan: probleem en oorzaken in kaart brengen (bijvoorbeeld wachttijden meten per tijdstip, oorzaak: alle gasten komen tussen 12.00 en 12.30 uur, één uitgiftepunt), SMART-doel: gemiddelde wachttijd binnen drie maanden onder de 3 minuten. Do: een pilot op één locatie met een tweede uitgiftepunt of een vooraf bestel-app. Check: wachttijden meten en vergelijken met het doel. Act: werkt het, dan uitrollen naar alle locaties als nieuwe standaard; anders bijsturen en opnieuw beginnen.",
+     "punten": [
+      "Plan met SMART-doel en oorzaak",
+      "Do als pilot",
+      "Check met meting tegen het doel",
+      "Act: standaardiseren of bijsturen"
+     ],
+     "toelichting": "De PDCA-cirkel geeft een vaste aanpak voor verbeteren. Door eerst de oorzaak te meten en een SMART-doel te stellen, weet je wat je moet veranderen en wanneer het gelukt is. Een pilot beperkt het risico. Met Check en Act maak je het verbeteren cyclisch, zodat de nieuwe werkwijze de standaard wordt."
+    },
+    {
+     "vraag": "Geef Puur een advies over het meten van kwaliteit met de Balanced Scorecard. Waarom is alleen omzet meten onvoldoende?",
+     "modelantwoord": "Alleen omzet is een financiële maatstaf achteraf; die zegt niets over klanttevredenheid, interne processen (wachttijden) of innovatie. Een Balanced Scorecard verdeelt doelen evenwichtig over financiën, klant en markt, processen en personeel, en innovatie, zowel kort als lang. Voorbeeld voor Puur: klant (tevredenheid ≥ 8), processen (wachttijd ≤ 3 minuten), financieel (kostprijs per maaltijd), innovatie (elk kwartaal een nieuw seizoensconcept). Volgens de notities presteren organisaties met evenwichtige doelen op lange termijn beter.",
+     "punten": [
+      "Kritiek op alleen omzet",
+      "BSC met meerdere perspectieven uitgelegd",
+      "Concrete doelen of KPI's voor Puur"
+     ],
+     "toelichting": "Alleen omzet meten is meten achteraf: je ziet niet waarom het goed of slecht gaat. De Balanced Scorecard verdeelt doelen over meerdere gebieden, ook klanttevredenheid, processen en innovatie. Zo zie je problemen zoals de wachttijden op tijd. Volgens de notities presteren organisaties met evenwichtige doelen op lange termijn beter."
+    }
+   ],
+   "versie": "A"
+  },
+  {
+   "id": "fb6-c2",
+   "week": 6,
+   "onderdeel": "Bedrijfskunde",
+   "type": "casus",
+   "titel": "Cultuur bij Gemeente Dalwijk",
+   "casus": "Bij de facilitaire afdeling van Gemeente Dalwijk (fictief) werken 60 medewerkers, gemiddeld al 18 jaar. Er is voor alles een procedure, en elke afwijking moet via het afdelingshoofd. Medewerkers zeggen: 'Zo doen we het hier nu eenmaal.' Op de website staat dat de gemeente 'wendbaar, innovatief en klantgericht' wil zijn. De gemeentesecretaris wil dat de facilitaire afdeling binnen een jaar een 'innovatieve cultuur' heeft, en wil daarom alle teams een nieuwe naam en nieuwe bedrijfskleding geven.",
+   "subvragen": [
+    {
+     "vraag": "Typeer de cultuur met Schein: noem een artefact, de beleden waarden en een onderliggende waarde.",
+     "modelantwoord": "Artefact: procedures voor alles, afwijkingen via het afdelingshoofd (en straks nieuwe bedrijfskleding en teamnamen). Beleden waarden: 'wendbaar, innovatief en klantgericht' op de website. Onderliggende waarde: 'zo doen we het hier nu eenmaal', stabiliteit en regels gaan voor; mogelijk het idee dat afwijken risico is. De beleden waarden botsen met de artefacten en onderliggende waarden.",
+     "punten": [
+      "Artefact juist uit de casus",
+      "Beleden waarden juist",
+      "Onderliggende waarde juist en botsing benoemd"
+     ],
+     "toelichting": "Met de drie niveaus van Schein maak je de cultuur zichtbaar. De procedures zijn artefacten, de woorden op de website beleden waarden, en 'zo doen we het hier' verraadt de onderliggende waarde. Het opvallende is dat de beleden waarden niet passen bij wat er werkelijk gebeurt."
+    },
+    {
+     "vraag": "Typeer de cultuur volgens Harrison en Handy met de twee assen, en koppel aan Mintzberg.",
+     "modelantwoord": "Rolcultuur: weinig machtsspreiding (beslissingen via het afdelingshoofd) en weinig samenwerking (iedereen volgt de eigen procedure en rol). Veel regels en procedures, de functie bepaalt wat iemand mag. Dat past bij de machinebureaucratie van Mintzberg, met standaardisatie van werkprocessen.",
+     "punten": [
+      "Rolcultuur juist",
+      "Twee assen toegepast",
+      "Koppeling met machinebureaucratie"
+     ],
+     "toelichting": "De twee assen van Handy maken de typering onderbouwd. Beslissingen gaan via het afdelingshoofd (macht weinig gespreid) en iedereen volgt de eigen procedure. Dat past bij de rolcultuur. De koppeling met de machinebureaucratie laat zien dat cultuur en structuur samenhangen."
+    },
+    {
+     "vraag": "Beoordeel kritisch de aanpak van de gemeentesecretaris en geef een beter advies voor de cultuurverandering.",
+     "modelantwoord": "De aanpak verandert alleen artefacten (namen, kleding), terwijl cultuurverandering volgens de les gaat over waarden en normen. Een jaar is bovendien kort: het is een langdurig proces. Een sterke, lang bestaande cultuur (gemiddeld 18 jaar in dienst) verandert moeilijk. Beter: eerst een situatieanalyse van de huidige en gewenste cultuur (bijvoorbeeld met Cameron en Quinn), de noodzaak voelbaar maken, de fasen van Kotter volgen (urgentie, coalitie, visie, korte-termijnsuccessen, verankeren), omgaan met weerstand, en ook structuur en stijl aanpassen (meer bevoegdheden lager in de organisatie), omdat de S'en samenhangen.",
+     "punten": [
+      "Kritiek: alleen artefacten en te kort",
+      "Situatieanalyse en noodzaak voelen",
+      "Kotter of Cameron en Quinn toegepast",
+      "Samenhang met andere S'en"
+     ],
+     "toelichting": "De gemeentesecretaris verandert alleen wat zichtbaar is. Volgens de les gaat cultuurverandering over waarden en normen, en dat kost tijd. Een sterke cultuur met mensen die er al lang werken, verandert extra moeilijk. Een betere aanpak begint met analyse en urgentie, volgt de stappen van Kotter en past ook structuur en stijl aan."
+    }
+   ],
+   "versie": "B"
+  },
+  {
+   "id": "fb6-c3",
+   "week": 6,
+   "onderdeel": "Bedrijfskunde",
+   "type": "casus",
+   "titel": "Toegevoegde waarde van de facilitaire dienst van Bank Noorderlicht",
+   "casus": "De directie van Bank Noorderlicht (fictief) wil 15% bezuinigen op de facilitaire dienst. De facilitair manager moet in een presentatie uitleggen wat de dienst oplevert. Het huidige verhaal begint met: 'Wij doen de schoonmaak, de catering, de beveiliging en het onderhoud van 12 gebouwen.'",
+   "subvragen": [
+    {
+     "vraag": "Leg met de golden circle van Sinek uit waarom de opening van de presentatie zwak is, en herschrijf de opening.",
+     "modelantwoord": "De opening begint bij het wat (de diensten), terwijl Sinek stelt dat je van binnen naar buiten communiceert: eerst waarom, dan hoe, dan wat. Het waarom is de toegevoegde waarde waarin de directie geïnteresseerd is. Herschreven: 'Wij zorgen ervoor dat onze medewerkers veilig, gezond en productief kunnen werken en dat klanten de bank als betrouwbaar ervaren (waarom). Dat doen we met een integrale aanpak van gebouwen en diensten die we sturen op kwaliteit en kosten (hoe). Concreet: schoonmaak, catering, beveiliging en onderhoud van 12 gebouwen (wat).'",
+     "punten": [
+      "Probleem: begint bij het wat",
+      "Golden circle juist uitgelegd",
+      "Herschreven opening met waarom, hoe en wat"
+     ],
+     "toelichting": "De opening begint bij de diensten, maar de directie wil weten wat de dienst oplevert. Volgens Sinek overtuig je pas als je begint met het waarom. Door de opening te herschrijven van waarom naar wat, laat je zien dat je het model kunt gebruiken. Zo verschuift het gesprek van kosten naar waarde."
+    },
+    {
+     "vraag": "Noem drie toegevoegde waarden van de facilitaire dienst voor de bank, met een concreet voorbeeld, en een risico van de bezuiniging.",
+     "modelantwoord": "Bijvoorbeeld: productiviteit (goede werkplekken en klimaat verhogen de productiviteit van medewerkers), risico's beheersen (beveiliging voorkomt incidenten en schade aan de reputatie van een bank), imago (een representatieve ontvangst versterkt het vertrouwen van klanten). Andere waarden uit de twaalf van Drion en Van Sprang zijn ook goed, zoals kosten, tevredenheid of duurzaamheid. Risico van 15% bezuinigen: lagere kwaliteit van schoonmaak of beveiliging kan leiden tot ontevredenheid, verzuim of incidenten, wat uiteindelijk meer kost. Een sterk antwoord stelt voor de bezuiniging gericht te doen met data (bijvoorbeeld minder kantoorruimte bij lage bezetting).",
+     "punten": [
+      "Drie toegevoegde waarden met voorbeeld",
+      "Risico van de bezuiniging",
+      "Kritische of gerichte alternatieve aanpak"
+     ],
+     "toelichting": "Toegevoegde waarde maakt zichtbaar dat FM meer is dan een kostenpost. Bij een bank wegen risico's en imago zwaar, omdat vertrouwen de basis is. Een bezuiniging zonder onderbouwing kan die waarden raken en uiteindelijk meer kosten. Een gerichte bezuiniging op basis van data is daarom sterker dan een vast percentage."
+    }
+   ],
+   "versie": "C"
+  }
+ ],
+ "eindtoetsen": []
+}

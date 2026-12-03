@@ -20,6 +20,8 @@ VAKKEN = {
         accent=("#9a2d6c", "#f6e4ef", "#f095c9", "#3a1a3a"), band=("#8f2a65", "#7a2457")),
     "praktijkproject": dict(bron="praktijkproject", heading="Praktijkproject Business Management", code="BM",
         accent=("#9a520a", "#fbecd8", "#f5b65e", "#3a2b1c"), band=("#9a520a", "#8a4a0a")),
+    "bedrijfskunde": dict(bron="bedrijfskunde", heading="Facilitaire Bedrijfskunde", code="FB",
+        accent=("#3f6b1e", "#e8f0dc", "#a9d47f", "#26331a"), band=("#3f6b1e", "#355a19")),
 }
 
 

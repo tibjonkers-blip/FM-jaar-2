@@ -11,7 +11,7 @@
 import { getStore } from "@netlify/blobs";
 import { createHash, randomUUID, timingSafeEqual } from "node:crypto";
 
-const VAKKEN = new Set(["inkoop-recht", "hrm", "praktijkproject"]);
+const VAKKEN = new Set(["inkoop-recht", "hrm", "praktijkproject", "bedrijfskunde"]);
 const ID = /^[a-z0-9-]{1,90}$/;
 const MAX_BODY = 3_000_000, MAX_TEKST = 500_000;
 

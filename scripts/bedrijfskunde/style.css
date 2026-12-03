@@ -1,8 +1,8 @@
-/* Bewegwijzering van de studieplek: de oker zone van Business management. Bovenaan de zoneband met het bordje BM,
+/* Bewegwijzering van de studieplek: de groene zone van Facilitaire Bedrijfskunde. Bovenaan de zoneband met het bordje FB,
    daaronder de tentamenbundel: een vaste zijbalk (timer, onderwerpen, score) en één leeskolom met casus en vragen. */
 :root {
   --bg: #f3f5f8; --surface: #ffffff; --surface-2: #f4f6fa; --ink: #16202f; --muted: #5a6577; --line: #d9dfe8;
-  --accent: #9a520a; --accent-ink: #ffffff; --accent-soft: #fbecd8; --band: #9a520a;
+  --accent: #3f6b1e; --accent-ink: #ffffff; --accent-soft: #e8f0dc; --band: #3f6b1e;
   --mark: #fde68a; --mark-ink: #16202f;
   --good: #1b7a46; --good-soft: #def2e6; --bad: #b22b20; --bad-soft: #f9e3e0; --warn: #8f5d00; --warn-soft: #f9eed6;
   --f-read: "Archivo", "Segoe UI", system-ui, sans-serif;
@@ -12,12 +12,12 @@
 }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
   --bg: #121b2b; --surface: #1a2539; --surface-2: #142035; --ink: #e8edf5; --muted: #9eabbf; --line: #2a3850;
-  --accent: #f5b65e; --accent-ink: #111a2a; --accent-soft: #3a2b1c; --band: #8a4a0a; --mark: #6b5414; --mark-ink: #fff4cc;
+  --accent: #a9d47f; --accent-ink: #111a2a; --accent-soft: #26331a; --band: #355a19; --mark: #6b5414; --mark-ink: #fff4cc;
   --good: #6fd6a0; --good-soft: #143224; --bad: #ff8f84; --bad-soft: #3d1c1b; --warn: #f0c060; --warn-soft: #342a12;
   color-scheme: dark; } }
 :root[data-theme="dark"] {
   --bg: #121b2b; --surface: #1a2539; --surface-2: #142035; --ink: #e8edf5; --muted: #9eabbf; --line: #2a3850;
-  --accent: #f5b65e; --accent-ink: #111a2a; --accent-soft: #3a2b1c; --band: #8a4a0a; --mark: #6b5414; --mark-ink: #fff4cc;
+  --accent: #a9d47f; --accent-ink: #111a2a; --accent-soft: #26331a; --band: #355a19; --mark: #6b5414; --mark-ink: #fff4cc;
   --good: #6fd6a0; --good-soft: #143224; --bad: #ff8f84; --bad-soft: #3d1c1b; --warn: #f0c060; --warn-soft: #342a12;
   color-scheme: dark; }
 

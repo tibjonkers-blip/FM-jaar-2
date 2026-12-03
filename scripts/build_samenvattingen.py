@@ -1,6 +1,7 @@
 """Zet de samenvattingen (markdown-export van de Claude-documenten) om naar pagina's in site/samenvattingen/<vak>/.
 
-Bron: scripts/samenvattingen/<vak>/overzicht.md en week-1.md t/m week-7.md.
+Bron: scripts/samenvattingen/<vak>/overzicht.md en week-1.md t/m week-7.md. Bedrijfskunde heeft geen Claude-document (doc=None):
+de Markdown in de repo is daar zelf de bron.
 Het tabblad "Logboek portfolio" van Praktijkproject staat bewust niet op de site: dat is persoonlijk en de site is openbaar.
 
 Gebruik: python3 scripts/build_samenvattingen.py
@@ -34,6 +35,13 @@ VAKKEN = {
         chart=(("#a85a0b", "#4a4f9c", "#1b7a46", "#9a2d6c"), ("#cc8122", "#7a82e8", "#2fa870", "#cf5aa2")),
         line="Per week de modellen voor je adviespresentatie, met tips voor je portfolio. Oefenvragen, weektoetsen en een eindtoets staan op de oefenpagina. Je logboek voor het portfolio staat alleen in je Claude-document.",
         quiz=None),
+    "bedrijfskunde": dict(
+        heading="Facilitaire Bedrijfskunde", oefen="../../bedrijfskunde/",
+        doc=None,
+        accent=("#3f6b1e", "#e8f0dc", "#a9d47f", "#26331a"), code="FB", band=("#3f6b1e", "#355a19"), figuren="bedrijfskunde",
+        chart=(("#3f6b1e", "#b8690a", "#4a4f9c", "#9a2d6c"), ("#8cc260", "#c08a1e", "#7a82e8", "#cf5aa2")),
+        line="Herkansing van periode 1: per lesweek het hoorcollege, het werkcollege en de rechtles, met alle modellen van het 7S-model die je in de casustoets moet kunnen toepassen.",
+        quiz=None),
 }
 
 # ---------------------------------------------------------------- eigen notities per les
@@ -43,7 +51,7 @@ VAKKEN = {
 # NOTITIE_SLEUTELS, en stopt de bouw als er een verdwijnt. Zet dan in NOTITIE_ALIASSEN het oude id op het nieuwe; de pagina verhuist
 # de notitie bij het openen. (Een notitie zonder les gaat ook zonder alias niet verloren: ze staat dan onderaan in het notitiepaneel.)
 NOTITIE_SLEUTELS = os.path.join(SRC, "notitie-sleutels.json")
-NOTITIE_ALIASSEN = {"inkoop-recht": {}, "hrm": {}, "praktijkproject": {}}  # oud id -> nieuw id
+NOTITIE_ALIASSEN = {"inkoop-recht": {}, "hrm": {}, "praktijkproject": {}, "bedrijfskunde": {}}  # oud id -> nieuw id
 
 def check_note_ids(found):
     """found: {vak: [ids]}. Stopt als een eerder bekend id verdwenen is zonder alias; werkt daarna de lijst bij."""
@@ -587,7 +595,7 @@ __SITEBAR__<header class="band" id="top">
 <div class="band-in">
   __CRUMBS__
   <div class="title-row"><span class="plate" aria-hidden="true">__CODE__</span><div><span class="kind">Samenvattingen per week</span><h1>__HEADING__</h1></div></div>
-  <p class="lead">__LINE__ <a href="__DOC__" target="_blank" rel="noopener">Bewerkbare versie in Claude</a></p>
+  <p class="lead">__LINE____DOCLINK__</p>
   <div class="search" role="search">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
     <input id="q" type="search" placeholder="Zoek een begrip, model of artikel" autocomplete="off" aria-label="Zoek in de samenvattingen">
@@ -1704,7 +1712,7 @@ def build():
         b1, b2 = c["band"]
         page = PAGE
         assert len(set(note_ids[slug])) == len(note_ids[slug]), f"{slug}: twee lessen met hetzelfde id, hun notities zouden door elkaar lopen"
-        for k, v in dict(HEADING=html.escape(c["heading"]), LINE=html.escape(c["line"]), DOC=c["doc"], WEEKNAV="".join(navs),
+        for k, v in dict(HEADING=html.escape(c["heading"]), LINE=html.escape(c["line"]), DOCLINK=(f' <a href="{c["doc"]}" target="_blank" rel="noopener">Bewerkbare versie in Claude</a>' if c["doc"] else ""), WEEKNAV="".join(navs),
                          VAK=slug, NOTE_ALIAS=html.escape(json.dumps(NOTITIE_ALIASSEN.get(slug, {}))), NOTES_CSS=NOTES_CSS, NOTES_JS=NOTES_JS,
                          SITEBAR=sitenav.bar("../../", slug, "sam"), TABS=sitenav.tabs("../../", slug, "sam"),
                          CRUMBS=sitenav.crumbs("../../", slug, "Samenvatting"), SITEFOOT=sitenav.footer("../../"),

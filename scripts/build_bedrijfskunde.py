@@ -1,7 +1,8 @@
 """Bouwt de casus-proeftoetsen Facilitaire Bedrijfskunde (periode 1) voor de site.
 
 Eén gedeelde motor (scripts/bedrijfskunde/style.css, markup.html, app.js) en per toets een databestand
-met TOPICS, CASES en QUESTIONS. Uitvoer: site/bedrijfskunde/<slug>/index.html.
+met TOPICS, CASES en QUESTIONS. Uitvoer: site/bedrijfskunde/<slug>/index.html (tabblad Casustoetsen van het vak Bedrijfskunde;
+de oefenpagina van het vak zelf staat in site/bedrijfskunde/index.html, gemaakt door build_site.py).
 Nakijken door Claude werkt alleen als de pagina in Claude draait; op de site is zelf nakijken beschikbaar.
 """
 import os, json
@@ -74,8 +75,8 @@ def build():
     for t in TOETSEN:
         switch = "".join(f'<a href="../{o["slug"]}/"' + (' aria-current="page"' if o is t else "") + f'>{o["titel"].replace("Proeftoets ", "")}</a>' for o in TOETSEN)
         m = (markup.replace("__H1__", t["titel"]).replace("__LEAD__", t["lead"]).replace("__SWITCH__", switch)
-                   .replace("__SITEBAR__", sitenav.bar("../../", "praktijkproject", "casus")).replace("__TABS__", sitenav.tabs("../../", "praktijkproject", "casus"))
-                   .replace("__CRUMBS__", sitenav.crumbs("../../", "praktijkproject", "Casustoetsen"))
+                   .replace("__SITEBAR__", sitenav.bar("../../", sitenav.CASUS_VAK, "casus")).replace("__TABS__", sitenav.tabs("../../", sitenav.CASUS_VAK, "casus"))
+                   .replace("__CRUMBS__", sitenav.crumbs("../../", sitenav.CASUS_VAK, "Casustoetsen"))
                    .replace("__HINT__", t["hint"]).replace("__FICTIE__", t["fictie"]))
         a = app.replace("__KEY__", t["key"]).replace("__HINT__", t["hint"])
         html = (PAGE.replace("__TITLE__", t["titel"]).replace("__LEAD__", t["lead"]).replace("__FONTS__", FONTS)
