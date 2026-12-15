@@ -163,6 +163,7 @@ __SITEBAR__<div class="stripe" aria-hidden="true"><i></i><i></i><i></i><i></i></
         __DOOR_SAM_HRM__
         <a class="door" href="hrm/#oefenen">__IC_Q__<b>Oefenvragen per les</b><small>__HRM_VRAGEN__ vragen, met herhaal- en foutenronde</small><span class="prog" id="p-hrm-q" hidden></span><span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></span></a>
         <a class="door" href="hrm/#toetsen">__IC_T__<b>Weektoetsen</b><small>__HRM_TOETSEN__ toetsen (A, B, C per week), mix, proefmondeling__HRM_EIND__</small><span class="prog" id="p-hrm-t" hidden></span><span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></span></a>
+        <a class="door" href="gesprekken/hrm/">__IC_G__<b>Oefengesprekken</b><small>__HRM_GESPREKKEN__ gesprekken als chat: sollicitatie, diversiteit, ontwikkel, slechtnieuws en verzuim</small><span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></span></a>
       </nav>
     </section>
     <section class="vak ochre" aria-labelledby="v3">
@@ -229,8 +230,14 @@ ICONS = {
     "C": '<span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h18v13H3z"/><path d="M8 7V4h8v3"/><path d="M3 12h18"/></svg></span>',
     "B": '<span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="14" height="14" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/><path d="M7 11h6M7 15h4"/></svg></span>',
     "A": '<span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M7 21h10"/><path d="M5 7h14"/><path d="M5 7l-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0z"/></svg></span>',
+    "G": '<span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h11a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H9l-4 3v-3H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/><path d="M19 9h1a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-1v3l-4-3h-3"/></svg></span>',
     "L": '<span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></span>',
 }
+
+def gesprekken():
+    """Aantal oefengesprekken HRM, rechtstreeks uit de databestanden (build_gesprekken.py)."""
+    import build_gesprekken
+    return len(build_gesprekken.load("hrm").GESPREKKEN)
 
 def door_sam(slug, small):
     """De deur naar de samenvatting, met daaronder de deur naar de begrippen (lijst, flitskaarten, dictee)."""
@@ -267,7 +274,7 @@ def build():
         BK=f'<p class="subhead">Proeftentamens: casustoetsen zoals het echte tentamen</p>\n      <nav class="doors">{bk_doors}\n      </nav>',
         DOORS_FB=doors_fb, DOOR_SAM_FB=door_sam("bedrijfskunde", "Week 1 t/m 7: het 7S-model en ondernemingsrecht per les"),
         IR_VRAGEN=ir["vragen"], IR_TOETSEN=ir["toetsen"], HRM_VRAGEN=hrm["vragen"], HRM_TOETSEN=hrm["toetsen"],
-        IC_Q=ICONS["Q"], IC_T=ICONS["T"], IC_L=ICONS["L"],
+        IC_Q=ICONS["Q"], IC_T=ICONS["T"], IC_L=ICONS["L"], IC_G=ICONS["G"], HRM_GESPREKKEN=gesprekken(),
         DOOR_SAM_IR=door_sam("inkoop-recht", "Week 1 t/m 7, inkoop en recht per les"),
         DOOR_SAM_HRM=door_sam("hrm", "Week 1 t/m 7: theorie, arbeidsrecht en gespreksvoering"),
         DOOR_SAM_PP=door_sam("praktijkproject", "Modellen per week, adviespresentatie en portfoliotips"),
