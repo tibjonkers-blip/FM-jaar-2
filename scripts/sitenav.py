@@ -2,7 +2,7 @@
 
 - bar():   de vaste wegwijzerbalk bovenaan elke pagina: Home, de vier vakken (bordjes IR, HRM, BM, FB) en een menu met alle pagina's.
 - tabs():  de tabbladen op de zoneband, op elke pagina van een vak dezelfde: Samenvatting, Begrippen, Oefenen, Weektoetsen (en Casustoetsen bij FB,
-           Wetsartikelen bij IR, HRM en FB).
+           Wetsartikelen bij IR, HRM en FB, Oefengesprekken bij HRM).
 - crumbs(): kruimelpad boven de titel van een vakpagina (Home / vak / onderdeel).
 - footer(): voettekst onderaan elke pagina met alle onderdelen per vak.
 - BAR_CSS (balk, menu en voettekst), TABS_CSS (kop van een vakpagina plus tabbladen), BAR_JS. De Claude-artifactversie krijgt alleen TABS_CSS.
@@ -20,6 +20,7 @@ ZONES = [
 CASUS = [("waalhop", "Waalhop"), ("heidezoom", "Heidezoom")]  # casustoetsen van Facilitaire Bedrijfskunde: /bedrijfskunde/<slug>/
 CASUS_VAK = "bedrijfskunde"
 ARTIKELEN = ("inkoop-recht", "hrm", "bedrijfskunde")  # vakken met een lijst wetsartikelen (/artikelen/<vak>/, build_artikelen.py)
+GESPREKKEN = ("hrm",)  # vakken met oefengesprekken (/gesprekken/<vak>/, build_gesprekken.py)
 
 HOME_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11.5 12 4l8 7.5"/><path d="M6.5 10v9.5h11V10"/><path d="M10 19.5v-5h4v5"/></svg>'
 MENU_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>'
@@ -51,6 +52,8 @@ def bar(root, zone=None, kind="home"):
         out.append(f'<a href="{root}begrippen/{z["slug"]}/">Begrippen</a>')
         out.append(f'<a href="{root}{z["slug"]}/#oefenen" data-default>Oefenvragen</a>')
         out.append(f'<a href="{root}{z["slug"]}/#toetsen">Weektoetsen</a>')
+        if z["slug"] in GESPREKKEN:
+            out.append(f'<a href="{root}gesprekken/{z["slug"]}/">Oefengesprekken</a>')
         if z["slug"] in ARTIKELEN:
             out.append(f'<a href="{root}artikelen/{z["slug"]}/">Wetsartikelen</a>')
         if z["slug"] == CASUS_VAK:
@@ -62,7 +65,7 @@ def bar(root, zone=None, kind="home"):
 
 
 def tabs(root, slug, current, ids=False, doc_ext=None):
-    """Tabbladen van één vak. current: 'sam', 'begrip', 'oefenen', 'toetsen', 'casus' of 'art'.
+    """Tabbladen van één vak. current: 'sam', 'begrip', 'oefenen', 'toetsen', 'gesprek', 'casus' of 'art'.
     ids=True (vakpagina): Oefenen en Weektoetsen wisselen op de pagina zelf en krijgen een teller.
     doc_ext: in de Claude-artifactversie verwijst Samenvatting naar het Claude-document."""
     def tab(key, href, lang, kort, extra=""):
@@ -80,6 +83,8 @@ def tabs(root, slug, current, ids=False, doc_ext=None):
     page = "" if ids else f"{root}{slug}/"
     out.append(tab("oefenen", f"{page}#oefenen", "Oefenen", "Oefenen"))
     out.append(tab("toetsen", f"{page}#toetsen", "Weektoetsen", "Toetsen"))
+    if slug in GESPREKKEN and not doc_ext:
+        out.append(tab("gesprek", f"{root}gesprekken/{slug}/", "Oefengesprekken", "Gesprek"))
     if slug in ARTIKELEN and not doc_ext:
         out.append(tab("art", f"{root}artikelen/{slug}/", "Wetsartikelen", "Artikelen"))
     if slug == CASUS_VAK and not doc_ext:
@@ -114,6 +119,8 @@ def footer(root):
         out.append(f'<a href="{root}begrippen/{z["slug"]}/">Begrippen</a>')
         out.append(f'<a href="{root}{z["slug"]}/#oefenen">Oefenvragen</a>')
         out.append(f'<a href="{root}{z["slug"]}/#toetsen">Weektoetsen</a>')
+        if z["slug"] in GESPREKKEN:
+            out.append(f'<a href="{root}gesprekken/{z["slug"]}/">Oefengesprekken</a>')
         if z["slug"] in ARTIKELEN:
             out.append(f'<a href="{root}artikelen/{z["slug"]}/">Wetsartikelen</a>')
         if z["slug"] == CASUS_VAK:

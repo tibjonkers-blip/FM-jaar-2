@@ -2,7 +2,7 @@
 
 Gebruik:
   python3 scripts/build_site.py                 bouwt site/<vak>/ (index.html, vragen.json, toetsen.json),
-                                                site/samenvattingen/<vak>/, site/begrippen/<vak>/, de casustoetsen site/bedrijfskunde/<toets>/ (onder het vak bedrijfskunde)
+                                                site/samenvattingen/<vak>/, site/begrippen/<vak>/, site/gesprekken/hrm/, de casustoetsen site/bedrijfskunde/<toets>/ (onder het vak bedrijfskunde)
                                                 en de startpagina site/index.html
   python3 scripts/build_site.py --artifact DIR  bouwt daarnaast de Claude-artifactversie in DIR/<vak>/
 """
@@ -87,6 +87,7 @@ def main():
     subprocess.run([sys.executable, os.path.join(SCRIPTS, "build_begrippen.py")], check=True)
     subprocess.run([sys.executable, os.path.join(SCRIPTS, "build_samenvattingen.py")], check=True)
     subprocess.run([sys.executable, os.path.join(SCRIPTS, "build_artikelen.py")], check=True)
+    subprocess.run([sys.executable, os.path.join(SCRIPTS, "build_gesprekken.py")], check=True)
     subprocess.run([sys.executable, os.path.join(SCRIPTS, "build_home.py")], check=True)
     print("site gebouwd in", SITE, "| artifacts in", art or "-")
 

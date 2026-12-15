@@ -4,7 +4,7 @@ Lees dit bestand voordat je iets aanpast. Het legt in het kort uit waar alles st
 zodat je niet de hele code hoeft door te lezen. Werk het bij in dezelfde wijziging als je de werking,
 de structuur of een afspraak verandert (zie `CLAUDE.md`).
 
-Laatst bijgewerkt: 03-12-2026
+Laatst bijgewerkt: 15-12-2026
 
 ## In één alinea
 
@@ -44,6 +44,7 @@ git add -A && git commit -m "..." && git push
 | `scripts/samenvattingen/<vak>/` | Samenvattingen als Markdown (`overzicht.md`, `week-1.md` t/m `week-7.md`), export van de Claude-documenten. |
 | `scripts/artikelen/` | Wetsartikelen per vak (`hrm.py`, `inkoop_recht.py`, `bedrijfskunde.py`): per artikel nummer, titel, inhoud, weken en eventueel een "let op". |
 | `scripts/figuren/` | Figuren in de samenvattingen: componenten in `lib.py`, per vak een lijst `FIGUREN` (bestand mag ontbreken, zoals bij FB). |
+| `scripts/gesprekken/` | Oefengesprekken HRM: `hrm.py` (soorten, helpers `G`/`B`/`O`, `check()`) leest per soort `hrm_<soort>.py` in. |
 | `scripts/bedrijfskunde/` | Casustoetsen Waalhop en Heidezoom: gedeelde motor (`app.js`, `markup.html`, `style.css`) en per toets een databestand (`waalhop.js`, `heidezoom.js`). |
 | `scripts/samenvattingen/notitie-sleutels.json` | Alle les-ids die ooit een notitieveld hadden (door de bouw bijgehouden, zie "Eigen notities"). |
 | `netlify/functions/notities.mjs` | De online opslag van de eigen notities (Netlify Function + Netlify Blobs). |
@@ -57,11 +58,13 @@ git add -A && git commit -m "..." && git push
 | `/samenvattingen/<vak>/` | `build_samenvattingen.py` | `scripts/samenvattingen/<vak>/*.md` + `scripts/figuren/<vak>.py` |
 | `/begrippen/<vak>/` | `build_begrippen.py` | `scripts/begrippen/<vak>.py` + lessen uit de gebouwde `vragen.json` |
 | `/artikelen/<vak>/` (`inkoop-recht`, `hrm`, `bedrijfskunde`) | `build_artikelen.py` | `scripts/artikelen/<vak>.py` |
-| `/bedrijfskunde/<toets>/` (casustoetsen, tabblad van FB) | `build_bedrijfskunde.py` | `scripts/bedrijfskunde/` |
+| `/gesprekken/hrm/` (tabblad Oefengesprekken van HRM) | `build_gesprekken.py` | `scripts/gesprekken/hrm.py` + `hrm_<soort>.py` |
+| `/bedrijfskunde/<toets>/` (casustoetsen, tabblad van FB) | `build_bedrijfskunde.py` | `scripts/gesprekken/` | Oefengesprekken HRM: `hrm.py` (soorten, helpers `G`/`B`/`O`, `check()`) leest per soort `hrm_<soort>.py` in. |
+| `scripts/bedrijfskunde/` |
 | `/api/notities?vak=<vak>` | `netlify/functions/notities.mjs` | Netlify Blobs, store `notities` (GET en PUT, alleen met wachtwoordsleutel) |
 
 Deeplinks: `/<vak>/#oefenen-wN`, `/<vak>/#toetsen-wN`, `/samenvattingen/<vak>/#week-N`, `/begrippen/<vak>/#lijst`, `#kaarten-wN`, `#dictee-wN`,
-`/artikelen/<vak>/#wN` (weekfilter).
+`/artikelen/<vak>/#wN` (weekfilter), `/gesprekken/hrm/#g-<id>` (één gesprek), `#soort-<soort>` (filter).
 BM heet in de code `praktijkproject` (map, slug) en `pp` (toetsen); FB heet `bedrijfskunde` (slug) en `fb` (toetsen, `fb_wN.py`).
 
 ## Bouwvolgorde (`build_site.py`)
@@ -73,7 +76,7 @@ Per vak (instellingen in `VAKKEN` bovenin `build_site.py`: kleuren, titels, `LS_
 4. `add_toelichting.py` zet de uitleg uit `scripts/toelichting/` in beide JSON-bestanden.
 
 Daarna: `build_bedrijfskunde.py`, `build_begrippen.py`, `build_samenvattingen.py` (leest de gebouwde JSON en de begrippen voor de knoppen
-onder elke week), `build_artikelen.py` en als laatste `build_home.py`.
+onder elke week), `build_artikelen.py`, `build_gesprekken.py` en als laatste `build_home.py` (telt de gesprekken voor de knop op de startpagina).
 
 ## Inhoud toevoegen
 
@@ -113,6 +116,14 @@ precies gelijk is aan `kop`. Komt die kop niet precies één keer voor, dan stop
 wordt vanzelf een lijstje. Alleen artikelen uit de samenvattingen, slides en het oefenmateriaal; `let` voor verschillen tussen slide,
 antwoordmodel en wet. Welke vakken een tabblad Wetsartikelen krijgen, staat in `ARTIKELEN` in `sitenav.py`.
 
+**Oefengesprekken** (`scripts/gesprekken/hrm_<soort>.py`, soorten in `SOORTEN` van `hrm.py`). Per gesprek
+`G(id, soort, titel, kort, (naam, wie), rol, situatie, vast, doel, valkuil, binnenkomst, achter, beurten, bron, prep=[(vraag, voorbeeld)])`,
+per beurt `B(fase, vaardigheid, opdracht, [O("goed"|"matig"|"zwak", zin, feedback, reactie) x3], acteur=None)`. `vaardigheid` is Luisteren,
+Regulerend of Zenden; `acteur` is wat de ander zegt vóór jouw beurt; `achter` (de rol van de acteur) zie je pas in de nabespreking.
+`check()` eist unieke ids, 4 tot 7 beurten, precies één goed/matig/zwak per beurt, minstens twee gesprekken per soort en geen hij/zij in de feedback.
+De goede zin is vaak de volledigste; houd de matige zin daarom ongeveer even lang. Een nieuwe soort: regel in `SOORTEN` plus `hrm_<key>.py`.
+Een ander vak: `VAKKEN` in `build_gesprekken.py` en `GESPREKKEN` in `sitenav.py`.
+
 **Casustoetsen bedrijfskunde**: een nieuwe toets = nieuw databestand met `TOPICS`, `CASES`, `QUESTIONS` en een regel in `TOETSEN`
 in `build_bedrijfskunde.py` (plus `CASUS` in `sitenav.py`). Ze horen bij het vak in `CASUS_VAK` (`bedrijfskunde`): dat vak krijgt
 het tabblad Casustoetsen en de toetsen staan in de menukolom van dat vak. FB heeft geen Claude-document (`CLAUDE_DOC` leeg), dus
@@ -128,10 +139,16 @@ geen knop "Claude-document" op de samenvatting.
   flitskaarten (ken ik / nog niet) en dictee (uitleg zien, begrip typen; kleine typfouten tellen goed; of omgekeerd met zelf nakijken).
   Het begrip wordt uit de uitleg weggemaskeerd. Opslag in `localStorage` `fm-begrippen-<vak>`: `{ st: { <id>: { k, t } }, sel: { w, p }, dir, dt }`.
 - **Wetsartikelen**: zoeken en het weekfilter werken in de browser; er wordt niets bewaard (geen `localStorage`).
+- **Oefengesprekken** (`build_gesprekken.py`, alle data als JSON in de pagina): casus en voorbereiding, dan een gescripte chat. Per beurt typ je
+  zelf je zin (of "Ik weet het niet"), kiest welke van de drie aanpakken (geschud) erop lijkt, krijgt feedback en de reactie van de ander.
+  Na matig of zwak kun je de beurt opnieuw doen tot je verder typt. Nabespreking: punten (eerste keuze telt: 2/1/0), per vaardigheid, eigen zin
+  naast de sterkste aanpak, checklist van de beoordelaar en de rol van de acteur. Geen AI en geen server (bewuste keuze van Tibbe: geen kosten).
+  Opslag in `localStorage` `fm-gesprekken-<vak>`: `{ r: { <id>: { b, m, n, d } }, p: { <id>: [voorbereiding] }, h }` (beste score, maximum, aantal keer,
+  datum; antwoorden op de voorbereiding; hints aan/uit). De invoerbalk plakt onderin boven `--nl-badge`.
 - **Casustoetsen**: `app.js` bewaart antwoorden in `localStorage` (sleutel per toets in `TOETSEN`), zelf nakijken met rubric.
 - **Navigatie**: elke pagina krijgt uit `sitenav.py` de balk (`bar`), het kruimelpad (`crumbs`, niet op de startpagina), de tabs (`tabs`)
   en de voettekst met alle onderdelen (`footer`), met `root` als relatief pad naar de startpagina. Een nieuwe pagina gebruikt die vier ook.
-  Tabs per vak: Samenvatting, Begrippen, Oefenen, Weektoetsen (IR, HRM en FB ook Wetsartikelen, FB ook Casustoetsen). Passen ze op een smal scherm niet,
+  Tabs per vak: Samenvatting, Begrippen, Oefenen, Weektoetsen (IR, HRM en FB ook Wetsartikelen, FB ook Casustoetsen, HRM ook Oefengesprekken via `GESPREKKEN` in `sitenav.py`). Passen ze op een smal scherm niet,
   dan schuift de tabrij zijwaarts en zet `BAR_JS` het huidige tabblad in beeld (de pagina zelf schuift nooit opzij).
   Onder 360 px toont de balk bij Home alleen het huisje, zodat vier vakbordjes en Menu op 320 px passen.
 - **`localStorage` lezen**: `lsGet` in `template.html` en de lader in `bedrijfskunde/app.js` controleren het type van een bewaarde

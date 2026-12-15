@@ -1,0 +1,280 @@
+# Gesprekken over diversiteit en inclusie (workshop 3). Gebaseerd op de drie oefencasussen uit de workshop:
+# weinig inbreng, instructies niet altijd begrijpen, en directe feedback ("dat doen we thuis anders").
+# Rode draad: de zeven stappen van verschil naar werkbare afspraak, en eerst begrijpen, dan begrenzen of bijsturen.
+
+G("div-stil", "diversiteit", "Weinig inbreng in het overleg",
+  "Mika werkt goed, maar zegt in overleggen alleen 'Dat is goed'. Collega's zien dat als desinteresse.",
+  ("Mika Wouters", "medewerker facilitaire servicedesk, 34 jaar, sinds acht maanden in je team"),
+  "Jij bent teamleider van de facilitaire servicedesk van een zorginstelling. Je hebt Mika uitgenodigd voor een gesprek van tien minuten.",
+  ["Mika werkt nauwkeurig, klanten zijn tevreden en de meldingen worden snel afgehandeld. In het wekelijkse teamoverleg zegt Mika bijna niets. "
+   "Op voorstellen reageert Mika met 'Dat is goed' of 'Zoals jij wilt'.",
+   "Twee collega's zeiden na het laatste overleg tegen jou: 'Mika vindt het allemaal wel best, geen betrokkenheid.' "
+   "Jij twijfelt: is dit desinteresse, of speelt er iets anders?"],
+  ["Mika heeft in drie overleggen niets ingebracht", "Mika's werk is van goede kwaliteit", "Er komt een nieuw werkproces voor storingsmeldingen, waar het team over moet meedenken"],
+  ["Benoem het gedrag feitelijk en zonder oordeel", "Onderzoek Mika's perspectief zonder aannames", "Kom tot een concrete werkafspraak met een evaluatiemoment"],
+  "Stilte is niet hetzelfde als instemming of desinteresse. Neem het oordeel van de collega's niet over.",
+  "(Mika komt binnen en gaat zitten.) Hoi. Je wilde me spreken?",
+  "Je bent Mika Wouters, 34 jaar, acht maanden medewerker op de facilitaire servicedesk van een zorginstelling. Je werk gaat goed. "
+  "In het teamoverleg zeg je weinig. De reden, die je alleen vertelt als de gespreksvoerder feitelijk en nieuwsgierig vraagt: in je vorige baan bij een hotelketen "
+  "was het gebruikelijk dat de leidinggevende besliste en je de leidinggevende niet tegensprak waar anderen bij waren. Bovendien praten collega's in het overleg "
+  "door elkaar heen en weet je vooraf niet welke onderwerpen aan bod komen. Je hebt wel ideeën, bijvoorbeeld over het meldingenproces, maar je wilt ze eerst rustig uitwerken. "
+  "Wat zou helpen: de agenda een dag van tevoren, en de mogelijkheid om ideeën vooraf schriftelijk in te sturen of in een kort één-op-één gesprek te bespreken. "
+  "Als de gespreksvoerder zegt dat collega's je ongeïnteresseerd vinden, of je een etiket opplakt, schrik je en klap je dicht ('Ik doe toch gewoon mijn werk?'). "
+  "Als de gespreksvoerder je gedrag koppelt aan je vorige werkgever of achtergrond zonder het te vragen, corrigeer je dat voorzichtig.",
+  [
+    B("Openen en gedrag benoemen", "Regulerend", "Open het gesprek en benoem het gedrag feitelijk.", [
+        O("goed", "Fijn dat je er bent. Ik wil het met je hebben over de teamoverleggen. In de laatste drie overleggen heb je niets ingebracht, en ik ben benieuwd hoe jij die momenten ervaart.",
+          "Precies stap 1 en 2: je noemt het doel, beschrijft waarneembaar gedrag ('drie overleggen niets ingebracht') zonder oordeel, en nodigt meteen uit tot het perspectief van Mika.",
+          "O. Ja, dat klopt wel. Ik weet niet zo goed wat ik moet zeggen, eigenlijk."),
+        O("matig", "Fijn dat je er bent. Ik wil het even met je hebben over de teamoverleggen van de laatste weken. Ik merk namelijk dat je je daar een beetje afzijdig houdt.",
+          "Je noemt het onderwerp, maar 'afzijdig houden' is een interpretatie, geen waarneming. Beschrijf wat je zag: hoe vaak, wanneer, wat precies.",
+          "Afzijdig? Ik doe toch gewoon mijn werk? Ik zeg alleen niet zoveel in het overleg."),
+        O("zwak", "Je collega's vinden dat je weinig betrokken bent bij het team. Daar wil ik het met je over hebben.",
+          "Je neemt het oordeel van anderen over en plakt een etiket op ('weinig betrokken'). Mika gaat in de verdediging en jij weet nog niets.",
+          "(schrikt) Wie zegt dat? Ik werk hier gewoon hard. Ik vind het niet eerlijk dat er over mij gepraat wordt."),
+    ]),
+    B("Perspectief onderzoeken", "Luisteren", "Onderzoek hoe Mika de overleggen ervaart.", [
+        O("goed", "Neem gerust de tijd. Hoe ziet zo'n overleg er voor jou uit?",
+          "Open, eerlijk en nieuwsgierig (OEN). Je laat ruimte en vult niets in. Bij een stille medewerker is 'neem de tijd' belangrijk.",
+          "Iedereen praat door elkaar. En ik weet vooraf nooit wat er besproken wordt. Ik denk liever eerst even na voordat ik iets zeg."),
+        O("matig", "Vind je het overleg niet interessant?",
+          "Je vraagt wel naar Mika's ervaring, maar gesloten en met een aanname erin. Zo stuur je het antwoord in de richting van desinteresse.",
+          "Jawel, het is wel interessant. Het gaat alleen erg snel, en ik weet vooraf niet wat er besproken wordt."),
+        O("zwak", "Bij jouw vorige werkgever was het vast heel anders, hè? In de hotellerie zeggen ze ook niet zoveel.",
+          "Je verklaart het gedrag zelf vanuit de achtergrond van Mika en generaliseert over een hele sector. Achtergrond kan meespelen, maar dat vraag je na, je neemt het niet aan (ANNA).",
+          "Nou... in mijn vorige baan besliste de leidinggevende inderdaad veel. Maar dat is niet het hele verhaal. Het gaat hier ook gewoon heel snel en rommelig."),
+    ]),
+    B("Samenvatten en controleren", "Luisteren", "Vat samen wat je hoort en controleer of je het goed begrijpt.", [
+        O("goed", "Als ik je goed begrijp, heb je wel ideeën, maar wil je ze eerst rustig uitwerken, en het overleg gaat daarvoor te snel. Klopt dat?",
+          "Precies LSD en ANNA: je vat inhoud samen en checkt. Mika voelt zich gehoord, en jij controleert je eigen interpretatie.",
+          "Ja, precies. En in mijn vorige baan sprak je de leidinggevende niet tegen waar anderen bij waren. Dat zit er misschien ook nog een beetje in."),
+        O("matig", "Oké, dus als ik het goed hoor, is het overleg gewoon te rommelig. Dan moeten we dat als team beter organiseren.",
+          "Je vat maar half samen (alleen de rommel, niet Mika's behoefte) en springt meteen naar een oplossing. Controleer eerst of je het goed begrijpt.",
+          "Ja, dat ook. Maar het is ook dat ik eerst wil nadenken. En in mijn vorige baan sprak je de leidinggevende niet tegen waar anderen bij waren."),
+        O("zwak", "Iedereen moet wennen aan een nieuw team, hoor. Dat komt vanzelf goed.",
+          "Je bagatelliseert en geeft een mening in plaats van samen te vatten. Mika's verhaal verdwijnt en er verandert niets.",
+          "Misschien. Maar het is nu al acht maanden zo."),
+    ]),
+    B("Organisatiebelang benoemen", "Zenden", "Leg uit waarom de inbreng van Mika belangrijk is voor het team.", [
+        O("goed", "Jouw manier van werken is waardevol, en het team heeft jouw ideeën nodig, juist nu we het meldingenproces gaan aanpassen. Jij ziet elke dag waar het vastloopt.",
+          "Belangen verbinden: je erkent Mika's werkwijze én benoemt concreet waarom het team de inbreng nodig heeft. Dat is stap 4.",
+          "Daar heb ik eigenlijk wel ideeën over. Bijvoorbeeld dat meldingen nu twee keer worden ingevoerd."),
+        O("matig", "Het is gewoon belangrijk dat iedereen meedoet in het overleg, ook jij. Dat verwacht ik van iedereen in het team, hoe lang je er ook werkt.",
+          "Je benoemt een verwachting, maar niet wat het team aan Mika heeft. Zonder het 'waarom' voelt dit als een regel, niet als een gedeeld belang.",
+          "Oké. Ik kan het proberen. Ik heb wel ideeën over het meldingenproces, trouwens."),
+        O("zwak", "Als je niet meer gaat meepraten, moet ik dat meenemen in je beoordeling.",
+          "Je begrenst voordat je samen naar mogelijkheden hebt gekeken. Eerst begrijpen, dan begrenzen. Dreigen maakt Mika's terughoudendheid alleen groter.",
+          "(stil) Oké. Dan zal ik iets zeggen."),
+    ]),
+    B("Mogelijkheden en afspraak", "Regulerend", "Verken samen wat helpt en maak een concrete afspraak.", [
+        O("goed", "Wat zou je helpen om je ideeën wel in te brengen? Ik kan bijvoorbeeld de agenda een dag eerder sturen. Wat denk jij?",
+          "Je vraagt eerst naar Mika's ideeën en doet daarna een voorzet. Zo verken je samen de mogelijkheden (stap 5) in plaats van een oplossing op te leggen.",
+          "De agenda vooraf zou al veel helpen. En misschien mag ik mijn ideeën over de meldingen eerst kort aan jou mailen, dan breng ik ze in het overleg in."),
+        O("matig", "Ik ga vanaf nu de agenda een dag van tevoren rondsturen. Dan weet je wat er komt, en moet het lukken.",
+          "Een goede maatregel, maar je bedenkt die alleen. Mika denkt niet mee en neemt geen eigen verantwoordelijkheid. De afspraak is ook niet concreet over wat Mika doet.",
+          "Dat helpt wel, ja. Misschien kan ik dan mijn ideeën ook vooraf even mailen."),
+        O("zwak", "Zullen we afspreken dat je vanaf nu in elk overleg minstens één punt inbrengt?",
+          "Concreet, maar opgelegd en zonder te kijken naar wat Mika nodig heeft. Je pakt het symptoom aan, niet de oorzaak (geen agenda, snel en rommelig overleg).",
+          "Eh... ik kan het proberen. Maar als ik niet weet wat er besproken wordt, is dat lastig."),
+    ]),
+    B("Evaluatie en afsluiten", "Regulerend", "Plan een evaluatiemoment en sluit af.", [
+        O("goed", "Dan spreken we af: ik stuur de agenda op maandag, jij mailt je ideeën over het meldingenproces vóór het overleg en brengt ze dinsdag in. Over vier weken kijken we samen hoe het gaat.",
+          "Concrete afspraak voor beide kanten, en een evaluatiemoment (stap 6 en 7). Zo eindigt het gesprek met regie en resultaat.",
+          "Ja, dat is goed. Fijn dat we het hierover hebben gehad. Ik dacht eerst dat ik iets fout deed."),
+        O("matig", "Goed, dan proberen we het de komende tijd op deze manier. Ik ben benieuwd hoe het gaat. Laat het me maar weten als er iets is, mijn deur staat open.",
+          "Je sluit vriendelijk af, maar zonder vastgelegde afspraak en zonder evaluatiemoment. Over een maand weet niemand meer wat er is afgesproken.",
+          "Oké. Ja. Dan zie ik de agenda wel verschijnen."),
+        O("zwak", "Mooi, dan is dat opgelost. Ik zeg tegen de anderen dat het goed komt.",
+          "Je spreekt niets concreets af, plant geen evaluatie, en je kondigt aan het gesprek met collega's te bespreken. Dat schaadt het vertrouwen.",
+          "(ongemakkelijk) Hoef je de anderen niet te vertellen wat we besproken hebben, toch?"),
+    ]),
+  ],
+  "Workshop 3, diversiteit en inclusie: oefencasus 1, weinig inbreng.",
+  prep=[("Beschrijf het gedrag van Mika in één zin, zonder oordeel.", "In de laatste drie teamoverleggen heeft Mika niets ingebracht en op voorstellen gereageerd met 'Dat is goed'."),
+        ("Welke aanname wil je controleren?", "Dat stilte desinteresse betekent. Het kan ook gaan om de vorm van het overleg, een andere verwachting van leiderschap of behoefte aan voorbereiding."),
+        ("Wat is het organisatiebelang?", "Het team heeft de praktijkkennis van Mika nodig, zeker nu het meldingenproces verandert.")])
+
+
+G("div-instructie", "diversiteit", "'Ik begrijp de instructies niet altijd'",
+  "Sasha is zorgvuldig en gemotiveerd, maar maakt kleine fouten bij zaalreserveringen. Ligt het aan Sasha, of aan de instructie?",
+  ("Sasha Kovalenko", "facilitair medewerker zalen en reserveringen, uit Oekraïne, anderhalf jaar in Nederland"),
+  "Jij bent coördinator facilitaire dienst van een hogeschool en geeft Sasha dagelijks werkopdrachten. Je hebt tien minuten.",
+  ["Sasha werkt sinds een jaar bij de facilitaire dienst en is zorgvuldig, vriendelijk en gemotiveerd. De laatste weken gingen er een paar dingen mis: "
+   "een zaal stond in de verkeerde opstelling, en bij een externe bijeenkomst ontbrak de koffie. Sasha zei steeds: 'Sorry, ik dacht dat het anders bedoeld werd.'",
+   "Jij geeft de opdrachten meestal mondeling tussen de bedrijven door, met de afkortingen die het team gebruikt."],
+  ["Drie fouten in vier weken bij reserveringen", "Sasha spreekt redelijk Nederlands, maar het is niet de moedertaal", "Opdrachten worden mondeling en snel gegeven, met interne afkortingen"],
+  ["Bespreek de fouten zonder de schuld bij Sasha te leggen", "Onderzoek waar de overdracht misgaat", "Maak een werkafspraak die voor beide kanten werkt"],
+  "De fout zit misschien niet bij Sasha maar bij de overdracht (coderen en decoderen). Gebruik geen jargon en controleer of je begrepen wordt.",
+  "(Sasha komt binnen, wat gespannen.) Hallo. Gaat het over de koffie van vorige week? Het spijt me echt.",
+  "Je bent Sasha Kovalenko, sinds een jaar facilitair medewerker zalen en reserveringen bij een hogeschool, anderhalf jaar in Nederland. "
+  "Je spreekt redelijk Nederlands, maar snelle mondelinge opdrachten met afkortingen ('zet de B-zaal in U met beamer, cat. B na tienen') begrijp je niet altijd. "
+  "Je durft niet te vragen, omdat je bang bent dat het lijkt alsof je je werk niet kunt. Je schaamt je voor de fouten. "
+  "Wat je vertelt als de gespreksvoerder rustig, zonder verwijt en met begrijpelijke taal vraagt: je hoort de opdracht, denkt dat je het snapt, en merkt pas later dat je het anders begreep. "
+  "Je zou graag de opdrachten op schrift hebben, bijvoorbeeld in de werkorder, en een lijstje met de afkortingen. Je vindt het fijn als je even mag herhalen wat je moet doen. "
+  "Als de gespreksvoerder zegt dat je beter moet opletten of je Nederlands moet verbeteren, word je stil en zeg je alleen 'sorry'. "
+  "Als de gespreksvoerder het aan 'jouw cultuur' koppelt, voel je je niet gezien.",
+  [
+    B("Openen en gedrag benoemen", "Regulerend", "Open het gesprek. Sasha begint zelf over de fout.", [
+        O("goed", "Fijn dat je er bent, en je hoeft je niet te verontschuldigen. Er ging de laatste weken drie keer iets anders dan afgesproken bij reserveringen. Ik wil samen kijken hoe dat komt.",
+          "Je haalt de spanning eruit, benoemt het feitelijk ('drie keer iets anders dan afgesproken') en maakt er een gezamenlijk onderzoek van in plaats van een beschuldiging.",
+          "Oké. Dank je. Ik vind het zelf ook heel vervelend. Ik probeer echt alles goed te doen."),
+        O("matig", "Ja, onder andere, maar niet alleen. Er gaan de laatste tijd wat dingen mis bij jou met de reserveringen, en dat moet echt beter, want bezoekers merken het.",
+          "Je bent duidelijk, maar 'dingen mis bij jou' legt de oorzaak al bij Sasha, terwijl je die nog niet kent. 'Moet beter' voelt als een oordeel aan het begin van het gesprek.",
+          "Ja. Sorry. Ik zal beter opletten."),
+        O("zwak", "Ja, dat was echt vervelend tegenover de klant. Hoe kan dat nou gebeuren?",
+          "Een verwijt verpakt als vraag. Bij een medewerker die zich al schaamt, zorgt dat ervoor dat je geen eerlijk verhaal meer hoort.",
+          "(kijkt naar beneden) Sorry. Ik dacht dat het anders bedoeld werd."),
+    ]),
+    B("Perspectief onderzoeken", "Luisteren", "Onderzoek hoe Sasha de opdrachten ontvangt.", [
+        O("goed", "Kun je me meenemen in hoe het bij de koffie ging? Wat hoorde je van mij, en wat dacht je dat je moest doen?",
+          "Een open vraag naar één concrete situatie en naar Sasha's interpretatie. Zo onderzoek je het decoderen in plaats van te oordelen over het resultaat.",
+          "Je zei: 'Cat. B na tienen in de C-zaal.' Ik dacht dat dat ging over de opstelling na tien uur. Ik wist niet dat cat. B koffie en thee betekent."),
+        O("matig", "Even eerlijk tussen ons: begrijp je eigenlijk wel goed wat ik bedoel als ik je 's ochtends de opdrachten geef?",
+          "Gesloten, en voor Sasha een pijnlijke vraag: 'nee' zeggen voelt als falen. Je krijgt dan 'ja', terwijl het antwoord eigenlijk 'niet altijd' is.",
+          "Ja... meestal wel. Soms niet helemaal. Bij de koffie dacht ik dat 'cat. B' over de opstelling ging."),
+        O("zwak", "Misschien is het handig om een cursus Nederlands te volgen?",
+          "Je komt met een oplossing voordat je de oorzaak kent, en je legt het probleem eenzijdig bij Sasha's taal. Mogelijk ligt het juist aan jouw jargon.",
+          "(stil) Ik volg al een cursus. Ik dacht bij de koffie dat 'cat. B' over de opstelling ging."),
+    ]),
+    B("Samenvatten en controleren", "Luisteren", "Vat samen wat er misging en check het.", [
+        O("goed", "Dus als ik het goed begrijp, gaf ik de opdracht snel en met een afkorting die je niet kende, en durfde je niet te vragen wat ik bedoelde. Klopt dat?",
+          "Een sterke samenvatting: je benoemt ook je eigen aandeel (snel, afkorting) en het gevoel achter het niet-vragen. Dat is coderen én decoderen samen bekijken.",
+          "Ja. Ik wil niet dat je denkt dat ik mijn werk niet kan. Daarom vraag ik niet zo snel."),
+        O("matig", "Oké, dus als ik het goed begrijp, kende je die afkorting voor de koffie gewoon niet, en heb je daarom iets anders gedaan.",
+          "Klopt feitelijk, maar je mist het belangrijkste: Sasha durft niet te vragen. Zonder dat stuk los je het niet op.",
+          "Ja. En ik durf het dan ook niet te vragen. Ik wil niet dat je denkt dat ik mijn werk niet kan."),
+        O("zwak", "Dan had je het gewoon moeten vragen. Daar ben ik toch voor?",
+          "Je legt de verantwoordelijkheid helemaal bij Sasha en controleert niets. Dat het lastig is om iets te vragen, is juist de kern.",
+          "(zacht) Ja. Sorry."),
+    ]),
+    B("Organisatiebelang benoemen", "Zenden", "Leg uit wat jij en de organisatie nodig hebben, en erken wat goed gaat.", [
+        O("goed", "Ik vind je zorgvuldig, en dat wil ik graag zo houden. Voor bezoekers moet een reservering in één keer kloppen. Daarom wil ik dat we de overdracht samen beter maken.",
+          "Je erkent Sasha's kwaliteit en benoemt het organisatiebelang (een reservering moet kloppen), en je maakt het een gezamenlijke taak.",
+          "Dat is fijn om te horen. Wat zou helpen: als ik de opdracht op papier heb, kan ik het rustig nalezen."),
+        O("matig", "Bezoekers en docenten moeten er gewoon op kunnen rekenen dat een zaal klaarstaat zoals ze het hebben gevraagd, met koffie erbij als dat besteld is. Dat snap je vast wel.",
+          "Het organisatiebelang is helder, maar je erkent niets van wat goed gaat. Daardoor voelt het als een terechtwijzing.",
+          "Ja, dat snap ik. Misschien helpt het als ik de opdracht op papier heb."),
+        O("zwak", "Als het nog een keer misgaat, moet ik iemand anders op de reserveringen zetten.",
+          "Begrenzen voordat je samen een oplossing hebt gezocht. Je vergroot de angst om fouten te maken, en daarmee de kans dat Sasha opnieuw niets vraagt.",
+          "(geschrokken) Nee, alsjeblieft. Ik wil dit werk graag doen."),
+    ]),
+    B("Mogelijkheden en afspraak", "Regulerend", "Verken mogelijkheden en maak een afspraak die voor beide kanten werkt.", [
+        O("goed", "Wat vind je ervan als ik elke opdracht in de werkorder zet, zonder afkortingen, en jij in je eigen woorden herhaalt wat je gaat doen?",
+          "Een concrete afspraak voor beide kanten: jij codeert duidelijker (op schrift, geen jargon) en Sasha controleert het decoderen door te herhalen. Je vraagt ook om instemming.",
+          "Ja, dat is goed. En mag ik een lijstje met de afkortingen? Die worden in het team zo vaak gebruikt."),
+        O("matig", "Vanaf nu schrijf ik alle opdrachten voor je op, netjes in de werkorder, dan kun je het altijd nalezen. Dan is het probleem opgelost.",
+          "Een goede stap, maar eenzijdig: Sasha heeft geen eigen rol en je checkt niet of het begrepen wordt. Ook geschreven opdrachten kunnen verkeerd worden opgevat.",
+          "Oké, fijn. Mag ik dan ook een lijstje met de afkortingen?"),
+        O("zwak", "Zullen we afspreken dat je voortaan na elke opdracht nog even bij een collega checkt?",
+          "Je verschuift het probleem naar collega's en verandert niets aan de manier waarop jij instrueert. Het blijft een afspraak over Sasha's tekort.",
+          "Dat kan... maar dan lijkt het alsof ik het niet zelf kan."),
+    ]),
+    B("Evaluatie en afsluiten", "Regulerend", "Leg de afspraak vast, plan een evaluatie en sluit af.", [
+        O("goed", "Afgesproken: opdrachten in de werkorder zonder afkortingen, jij herhaalt ze kort, en ik maak deze week een lijstje met afkortingen. Over drie weken kijken we hoe het gaat.",
+          "Concreet, wederzijds en met een evaluatiemoment. Het lijstje laat zien dat je Sasha's wens serieus neemt.",
+          "Ja. Dank je wel. Ik ben blij dat ik het heb kunnen zeggen."),
+        O("matig", "Goed, dan doen we het voortaan zo. En als er iets niet duidelijk is, kom je gewoon naar mij toe. Daar ben ik voor, je hoeft je nergens voor te schamen.",
+          "Je sluit vriendelijk af, maar zonder evaluatiemoment. 'Kom maar naar mij toe' werkt slecht bij iemand die het lastig vindt om iets te vragen.",
+          "Oké. Ja. Ik probeer het."),
+        O("zwak", "Prima. En maak je geen zorgen, in jouw cultuur is het vast ook normaal om niet te veel te vragen.",
+          "Je koppelt het gedrag aan afkomst en generaliseert. Sasha heeft zelf uitgelegd waarom het lastig is; jij maakt er een groepskenmerk van.",
+          "(stil) Het heeft niet met mijn cultuur te maken. Ik wil gewoon mijn werk goed doen."),
+    ]),
+  ],
+  "Workshop 3, diversiteit en inclusie: oefencasus 2, 'Ik begrijp de instructies niet altijd'.",
+  prep=[("Waar in het communicatiemodel gaat het waarschijnlijk mis?", "Bij het coderen en decoderen: de opdracht is snel en met jargon gecodeerd, Sasha decodeert vanuit een ander referentiekader en de taal is niet de moedertaal."),
+        ("Welk deel van de oorzaak ligt mogelijk bij jou?", "De manier van instrueren: mondeling, snel, met afkortingen, en zonder te controleren of het goed is overgekomen."),
+        ("Welke afspraak zou passend zijn?", "Opdrachten op schrift zonder afkortingen, Sasha herhaalt de opdracht kort, een lijstje met afkortingen, en een evaluatie na drie weken.")])
+
+
+G("div-direct", "diversiteit", "'Dat doen we thuis anders'",
+  "Deniz gaf een oudere collega erg directe feedback. De collega voelde zich aangevallen.",
+  ("Deniz Yılmaz", "facilitair medewerker, 23 jaar, Turkse achtergrond, sinds een half jaar in je team"),
+  "Jij bent teamleider van de facilitaire dienst van een gemeentehuis. Je hebt Deniz gevraagd voor een gesprek van tien minuten.",
+  ["Gisteren zag Deniz dat een oudere collega, Ans, een vergaderzaal verkeerd had klaargezet. Waar anderen bij stonden zei Deniz: 'Dit is gewoon fout, zo werkt het niet.' "
+   "Ans voelde zich aangevallen en kwam bij jou. Ans werkt al 25 jaar bij de gemeente.",
+   "Toen jij Deniz er kort op aansprak, zei Deniz: 'Dat doen we thuis anders. Bij ons zeg je gewoon waar het op staat.'"],
+  ["Deniz zei de opmerking waar anderen bij waren", "De zaal stond inderdaad verkeerd", "Ans voelde zich aangevallen", "Deniz is snel, goed en neemt initiatief"],
+  ["Bespreek gedrag en effect zonder het aan afkomst of leeftijd te koppelen", "Erken dat directheid waardevol kan zijn", "Maak een afspraak over hoe en waar Deniz feedback geeft"],
+  "Laat 'dat doen we thuis anders' geen discussie over cultuur worden. Het gaat om concreet gedrag en het effect daarvan.",
+  "(Deniz komt binnen.) Is dit over gisteren? Want ik had wel gelijk, hoor. Die zaal stond echt verkeerd.",
+  "Je bent Deniz Yılmaz, 23 jaar, een half jaar facilitair medewerker bij een gemeentehuis. Je bent snel, goed en neemt initiatief. "
+  "Gisteren zei je tegen een oudere collega, Ans, waar anderen bij stonden: 'Dit is gewoon fout, zo werkt het niet.' De zaal stond echt verkeerd. "
+  "Je vindt dat je gelijk had en begint daar ook mee. Thuis en bij je vorige bijbaan in de horeca was het normaal om direct te zeggen wat er mis is; dat vind je eerlijk. "
+  "Je hebt niet bedoeld Ans te kwetsen en vindt het eigenlijk vervelend dat het zo is overgekomen, maar dat zeg je pas als de gespreksvoerder nieuwsgierig vraagt hoe jij het zag. "
+  "Je ergert je er ook aan dat fouten in dit team vaak niet benoemd worden. "
+  "Als de gespreksvoerder zegt dat het 'aan je cultuur' of 'aan je leeftijd' ligt, word je boos ('Dus omdat ik Turks ben, mag ik niets zeggen?'). "
+  "Als de gespreksvoerder je gelijk erkent en het effect op Ans rustig beschrijft, sta je open voor een afspraak: eerst onder vier ogen, en beginnen met een vraag. "
+  "Je zou ook graag willen dat het team afspreekt hoe je elkaar feedback geeft.",
+  [
+    B("Openen en gedrag benoemen", "Regulerend", "Deniz begint meteen met 'ik had wel gelijk'. Open het gesprek en benoem het gedrag.", [
+        O("goed", "Over de zaal heb je gelijk, die stond verkeerd. Ik wil het hebben over hoe je het zei: 'Dit is gewoon fout', waar anderen bij stonden. Ans voelde zich daardoor aangevallen.",
+          "Sterk: je erkent eerst wat klopt, beschrijft daarna feitelijk het gedrag (letterlijke woorden, waar anderen bij waren) en het effect. Je oordeelt niet over Deniz als persoon.",
+          "Ja, maar het wás ook fout. Ik zeg gewoon eerlijk wat ik zie."),
+        O("matig", "Het gaat er nu even niet om wie er gelijk had over de zaal, Deniz. Het gaat erom dat je te bot was tegen Ans, en zo gaan we hier niet met elkaar om.",
+          "Je wuift Deniz' punt weg en 'te bot' is een oordeel, geen gedragsbeschrijving. Deniz voelt zich niet gehoord en gaat verdedigen.",
+          "Bot? Ik was eerlijk. De zaal stond verkeerd. Moet ik dan niks zeggen?"),
+        O("zwak", "Ik snap dat het bij jou thuis zo gaat, maar hier in Nederland doen we dat anders.",
+          "Je koppelt het gedrag aan afkomst en maakt er een cultuurtegenstelling van. Dat is precies de valkuil van deze casus. Bovendien is direct zijn ook heel Nederlands.",
+          "(boos) Dus omdat ik Turks ben, mag ik niks zeggen? Ik ben hier gewoon opgegroeid."),
+    ]),
+    B("Perspectief onderzoeken", "Luisteren", "Onderzoek hoe Deniz de situatie zag.", [
+        O("goed", "Ik ben benieuwd hoe jij het moment zelf zag. Wat wilde je bereiken met je opmerking?",
+          "Je vraagt naar de bedoeling achter het gedrag, open en nieuwsgierig. Zo komt Deniz' perspectief boven zonder dat je het goedkeurt.",
+          "Ik wilde gewoon dat het goed was voor de vergadering. Ik wilde Ans niet kwetsen. Eigenlijk vind ik het wel vervelend dat het zo is overgekomen."),
+        O("matig", "Snap je waarom Ans boos is?",
+          "Gesloten en een beetje belerend. Je vraagt niet naar Deniz' kant, maar test of Deniz jouw kant ziet.",
+          "Ja, zo'n beetje. Maar ik wilde gewoon dat de zaal goed stond. Het was niet om Ans te kwetsen."),
+        O("zwak", "Jongeren zijn tegenwoordig wel erg direct. Heb je daar weleens over nagedacht?",
+          "Je generaliseert naar leeftijd en plakt een etiket op. Diversiteit gaat ook over leeftijd, en dit is precies het soort aanname die je moet vermijden.",
+          "Wat heeft mijn leeftijd ermee te maken? Ik wilde gewoon dat de zaal goed stond."),
+    ]),
+    B("Samenvatten en controleren", "Luisteren", "Vat samen wat je hoort, ook het gevoel, en controleer het.", [
+        O("goed", "Als ik je goed begrijp, wilde je dat de vergadering goed zou gaan, en vind je het eigenlijk vervelend dat Ans zich gekwetst voelt. Klopt dat?",
+          "Je vat inhoud en gevoel samen en controleert het. Je laat zien dat de bedoeling goed was, zonder het effect weg te poetsen.",
+          "Ja. Maar ik vind ook dat fouten hier vaak niet benoemd worden. Iedereen is zo voorzichtig."),
+        O("matig", "Oké, dus als ik het goed hoor, bedoelde je het helemaal niet zo, en wilde je eigenlijk alleen maar dat de zaal goed stond voor de vergadering.",
+          "Je vat de bedoeling samen, maar je checkt niet of het klopt en je laat het gevoel en het effect op Ans liggen. Zo blijft het halve werk.",
+          "Nee, echt niet. Maar ik vind wel dat fouten hier vaak niet benoemd worden."),
+        O("zwak", "Bedoeld of niet, het effect telt. Dus je biedt je excuses aan.",
+          "Je slaat het samenvatten over en legt meteen een oplossing op. Eerst begrijpen, dan bijsturen. Een opgelegd excuus is weinig waard.",
+          "Excuses? Voor iets wat klopte? Dat vind ik raar."),
+    ]),
+    B("Organisatiebelang verbinden", "Zenden", "Verbind Deniz' directheid met wat het team nodig heeft.", [
+        O("goed", "Ik vind het goed dat je fouten ziet en benoemt, dat heeft het team nodig. En het team heeft ook nodig dat iedereen zich veilig voelt. Hoe kunnen we die twee combineren?",
+          "Belangen verbinden in één zin: Deniz' kwaliteit (fouten benoemen) en het teambelang (veiligheid). De vraag erachter maakt Deniz medeverantwoordelijk.",
+          "Misschien als ik het eerst onder vier ogen zeg. En als ik met een vraag begin in plaats van 'dit is fout'."),
+        O("matig", "Het is belangrijk dat we hier respectvol met elkaar omgaan, wat je ook van iemands werk vindt. Dat geldt voor iedereen in dit team, jong of oud, nieuw of ervaren.",
+          "Klopt, maar je erkent Deniz' kwaliteit niet en het blijft algemeen. Zo voelt Deniz zich niet gezien in wat er goed was.",
+          "Ja, oké. Misschien moet ik het dan eerst onder vier ogen zeggen."),
+        O("zwak", "Je moet je gewoon aanpassen aan hoe het hier gaat. Ans werkt hier al 25 jaar.",
+          "Je kiest partij op basis van anciënniteit en vraagt aanpassing van één kant. Dat is het tegendeel van inclusie: verschillen worden niet benut, maar weggedrukt.",
+          "Dus omdat Ans hier langer werkt, heeft Ans altijd gelijk? Dat vind ik niet eerlijk."),
+    ]),
+    B("Mogelijkheden en afspraak", "Regulerend", "Maak een concrete afspraak over hoe Deniz feedback geeft.", [
+        O("goed", "Zullen we afspreken dat je feedback voortaan eerst onder vier ogen geeft en met een vraag begint, zoals: 'Ik zie dat de zaal anders staat dan gevraagd, zal ik helpen?'",
+          "Concreet en uitvoerbaar, met een voorbeeldzin. De afspraak bouwt voort op wat Deniz zelf voorstelde, dus het is een gezamenlijke afspraak.",
+          "Ja, dat kan ik doen. En misschien kunnen we in het teamoverleg ook afspreken hoe we elkaar feedback geven? Dan geldt het voor iedereen."),
+        O("matig", "Probeer het voortaan gewoon wat vriendelijker te brengen als je ziet dat een collega iets fout doet. Dat scheelt een hoop gedoe, voor jou en voor het team.",
+          "De richting klopt, maar 'wat vriendelijker' is niet concreet. Deniz weet niet wat er precies anders moet.",
+          "Oké... Wat bedoel je precies met vriendelijker? Misschien kunnen we in het teamoverleg afspreken hoe we feedback geven?"),
+        O("zwak", "Laat het vanaf nu aan mij over als je een fout ziet. Dan regel ik het.",
+          "Je neemt Deniz' initiatief weg in plaats van het te richten. Het team verliest juist iemand die fouten benoemt.",
+          "Dus ik mag niks meer zeggen? Dan hou ik voortaan mijn mond wel."),
+    ]),
+    B("Evaluatie en afsluiten", "Regulerend", "Leg de afspraak vast, plan een evaluatie en sluit af.", [
+        O("goed", "Goed idee, dat zet ik op de agenda van het overleg van volgende week. Jij spreekt Ans deze week even onder vier ogen. Over een maand kijken wij samen hoe het gaat.",
+          "Je neemt Deniz' voorstel over (inclusie: inbreng benutten), maakt een concrete vervolgstap en plant een evaluatie.",
+          "Prima. Ik ga vandaag nog even naar Ans toe. Fijn dat je ook mijn kant wilde horen."),
+        O("matig", "Dat is wel een idee, ja, daar ga ik over nadenken. Laten we eerst maar eens kijken hoe het de komende weken gaat met jou en Ans, en dan zien we verder.",
+          "Je laat Deniz' voorstel liggen en spreekt geen evaluatiemoment af. Er is geen vervolg, dus geen controle of de afspraak werkt.",
+          "Oké. Ja. We zien wel."),
+        O("zwak", "Nee, dat hoeft niet. Het probleem ligt niet bij het team, maar bij jou.",
+          "Je wijst de inbreng af en legt het probleem bij één persoon. Daarmee mis je de kans op een betere teamafspraak, en eindigt het gesprek in de verdediging.",
+          "(kortaf) Oké. Duidelijk."),
+    ]),
+  ],
+  "Workshop 3, diversiteit en inclusie: oefencasus 3, 'Dat doen we thuis anders'.",
+  prep=[("Beschrijf het gedrag en het effect, zonder oordeel en zonder afkomst of leeftijd.", "Gisteren zei Deniz waar anderen bij stonden: 'Dit is gewoon fout, zo werkt het niet.' Ans voelde zich daardoor aangevallen."),
+        ("Wat klopt er aan Deniz' punt?", "De zaal stond echt verkeerd, en fouten benoemen is waardevol voor het team."),
+        ("Wat wil je aan het eind afgesproken hebben?", "Feedback eerst onder vier ogen en beginnen met een vraag; eventueel een teamafspraak over feedback; evaluatie na een maand.")])
